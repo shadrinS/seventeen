@@ -9,3 +9,5 @@ The owner (Степан) never edits code by hand; Claude makes all changes. Rep
 - `draft: true` entries show only in `npm run dev`, never in production builds.
 - Don't invent facts, prices or stats: use `[PLACEHOLDER]` text and ask.
 - Before a PR: `npm run build` and `npx astro check` must pass.
+- Hosting: Cloudflare Pages project "seventeen" builds `main` → https://seventeen-4ek.pages.dev. Photos: R2 bucket `seventeen-media`, public URL in `PUBLIC_MEDIA_URL` (set in Pages).
+- R2 free tier is 10 GB storage. Степан must be warned BEFORE usage nears the limit so he is never charged. Compress photos (WebP, ~1600px long side, ~200–300 KB) before upload.
