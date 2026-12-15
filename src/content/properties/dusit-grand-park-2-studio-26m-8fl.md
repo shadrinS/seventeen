@@ -11,7 +11,14 @@ floor: "8"
 view: "На город"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
-images: []
+images:
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/01.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 1" }
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/02.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 2" }
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/03.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 3" }
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/04.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 4" }
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/05.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 5" }
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/06.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 6" }
+  - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/07.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 7" }
 updated: 2026-11-02
 ---
 

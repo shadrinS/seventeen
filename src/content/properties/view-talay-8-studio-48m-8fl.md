@@ -12,7 +12,13 @@ view: "На море"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
-images: []
+images:
+  - { src: "pattaya/resale/view-talay-8-studio-48m-8fl/01.webp", alt: "Студия, 48 м² — View Talay 8 — фото 1" }
+  - { src: "pattaya/resale/view-talay-8-studio-48m-8fl/02.webp", alt: "Студия, 48 м² — View Talay 8 — фото 2" }
+  - { src: "pattaya/resale/view-talay-8-studio-48m-8fl/03.webp", alt: "Студия, 48 м² — View Talay 8 — фото 3" }
+  - { src: "pattaya/resale/view-talay-8-studio-48m-8fl/04.webp", alt: "Студия, 48 м² — View Talay 8 — фото 4" }
+  - { src: "pattaya/resale/view-talay-8-studio-48m-8fl/05.webp", alt: "Студия, 48 м² — View Talay 8 — фото 5" }
+  - { src: "pattaya/resale/view-talay-8-studio-48m-8fl/06.webp", alt: "Студия, 48 м² — View Talay 8 — фото 6" }
 updated: 2026-11-04
 ---
 

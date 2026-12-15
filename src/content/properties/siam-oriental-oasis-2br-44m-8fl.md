@@ -12,7 +12,18 @@ view: "На горы"
 furnishing: "Новая мебель"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
-images: []
+images:
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/01.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 1" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/02.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 2" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/03.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 3" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/04.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 4" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/05.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 5" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/06.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 6" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/07.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 7" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/08.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 8" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/09.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 9" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/10.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 10" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/11.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 11" }
 updated: 2026-11-04
 ---
 

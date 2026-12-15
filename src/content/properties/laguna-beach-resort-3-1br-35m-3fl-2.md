@@ -12,7 +12,19 @@ view: "На бассейн"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
-images: []
+images:
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/01.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 1" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/02.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 2" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/03.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 3" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/04.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 4" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/05.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 5" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/06.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 6" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/07.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 7" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/08.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 8" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/09.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 9" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/10.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 10" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/11.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 11" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-1br-35m-3fl-2/12.webp", alt: "1 спальня, 35 м² — Laguna Beach Resort 3 — фото 12" }
 updated: 2026-11-04
 ---
 

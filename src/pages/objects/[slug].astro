@@ -96,6 +96,14 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
         <p class="muted facts__note">Пришлём планировки, актуальные цены и покажем объект по видео.</p>
       </aside>
     </div>
+    {images.length > 5 && (
+      <section class="section more-photos" aria-label="Все фотографии">
+        <h2 class="h2">Все фото ({images.length})</h2>
+        <div class="more-photos__grid">
+          {images.slice(5).map((img) => <Picture src={img.src} alt={img.alt} ratio="4 / 3" sizes="(max-width: 720px) 50vw, 25vw" />)}
+        </div>
+      </section>
+    )}
   </div>
   <ContactBlock />
 </Base>
@@ -106,6 +114,8 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
     .gallery:has(> :nth-child(3)) :global(.gallery__main) { grid-column: 1; grid-row: span 2; }
     .gallery:has(> :nth-child(3)) { grid-template-columns: 2fr 1fr 1fr; }
   }
+  .more-photos { display: flex; flex-direction: column; gap: 24px; }
+  .more-photos__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
   .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 48px; align-items: start; }
   .facts { position: sticky; top: 24px; background: var(--surface); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
   .facts dl { margin: 0; display: flex; flex-direction: column; }

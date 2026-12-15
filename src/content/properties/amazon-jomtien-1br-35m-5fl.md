@@ -12,7 +12,16 @@ view: "На бассейн"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
-images: []
+images:
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/01.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 1" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/02.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 2" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/03.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 3" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/04.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 4" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/05.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 5" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/06.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 6" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/07.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 7" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/08.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 8" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/09.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 9" }
 updated: 2026-11-04
 ---
 

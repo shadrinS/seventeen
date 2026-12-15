@@ -12,7 +12,13 @@ view: "На бассейн"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
-images: []
+images:
+  - { src: "pattaya/resale/laguna-beach-resort-3-studio-26m-7fl/01.webp", alt: "Студия, 26 м² — Laguna Beach resort 3 — фото 1" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-studio-26m-7fl/02.webp", alt: "Студия, 26 м² — Laguna Beach resort 3 — фото 2" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-studio-26m-7fl/03.webp", alt: "Студия, 26 м² — Laguna Beach resort 3 — фото 3" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-studio-26m-7fl/04.webp", alt: "Студия, 26 м² — Laguna Beach resort 3 — фото 4" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-studio-26m-7fl/05.webp", alt: "Студия, 26 м² — Laguna Beach resort 3 — фото 5" }
+  - { src: "pattaya/resale/laguna-beach-resort-3-studio-26m-7fl/06.webp", alt: "Студия, 26 м² — Laguna Beach resort 3 — фото 6" }
 updated: 2026-11-04
 ---
 

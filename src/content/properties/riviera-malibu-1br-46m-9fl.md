@@ -12,7 +12,12 @@ view: "На море"
 furnishing: "Полностью меблирована"
 ownership: "Тайская квота"
 fees: "Покупатель"
-images: []
+images:
+  - { src: "pattaya/resale/riviera-malibu-1br-46m-9fl/01.webp", alt: "1 спальня, 46 м² — Riviera Malibu — фото 1" }
+  - { src: "pattaya/resale/riviera-malibu-1br-46m-9fl/02.webp", alt: "1 спальня, 46 м² — Riviera Malibu — фото 2" }
+  - { src: "pattaya/resale/riviera-malibu-1br-46m-9fl/03.webp", alt: "1 спальня, 46 м² — Riviera Malibu — фото 3" }
+  - { src: "pattaya/resale/riviera-malibu-1br-46m-9fl/04.webp", alt: "1 спальня, 46 м² — Riviera Malibu — фото 4" }
+  - { src: "pattaya/resale/riviera-malibu-1br-46m-9fl/05.webp", alt: "1 спальня, 46 м² — Riviera Malibu — фото 5" }
 updated: 2026-11-04
 ---
 

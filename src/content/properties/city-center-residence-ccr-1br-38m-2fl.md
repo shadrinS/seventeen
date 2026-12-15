@@ -12,7 +12,15 @@ view: "На сад"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
-images: []
+images:
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/01.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 1" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/02.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 2" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/03.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 3" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/04.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 4" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/05.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 5" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/06.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 6" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/07.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 7" }
+  - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/08.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 8" }
 updated: 2026-11-04
 ---
 
