@@ -30,6 +30,7 @@ export function mediaUrl(src: string) {
 
 const thb = new Intl.NumberFormat('ru-RU', { maximumFractionDigits: 0 });
 export function formatPrice(p: Property['data']) {
+  if (p.priceTHB) return `${thb.format(p.priceTHB)} ฿`;
   if (p.priceFromTHB) return `от ${thb.format(p.priceFromTHB)} ฿`;
   return p.priceNote ?? 'по запросу';
 }

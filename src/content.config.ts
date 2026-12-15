@@ -11,7 +11,14 @@ const properties = defineCollection({
     type: z.enum(['novostroyki', 'vtorichnyy-rynok', 'doma-i-villy']),
     district: z.string(),
     summary: z.string(), // 1–2 предложения для карточки и meta description
-    priceFromTHB: z.number().optional(), // цена от, в батах
+    priceFromTHB: z.number().optional(), // цена от, в батах (проекты)
+    priceTHB: z.number().optional(), // точная цена, в батах (конкретная квартира)
+    bedrooms: z.string().optional(), // "Студия", "1 спальня", "3 спальни"
+    floor: z.string().optional(),
+    view: z.string().optional(),
+    furnishing: z.string().optional(),
+    fees: z.string().optional(), // кто платит налоги и сборы при переоформлении
+    landSqm: z.string().optional(), // площадь участка (дома и виллы)
     priceNote: z.string().optional(), // например "по запросу"
     completion: z.string().optional(), // срок сдачи: "IV кв. 2027" или "Сдан"
     developer: z.string().optional(),

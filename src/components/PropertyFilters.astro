@@ -1,0 +1,66 @@
+---
+import type { Property } from '../lib/content';
+interface Props { items: Property[] }
+const { items } = Astro.props;
+const order = (b: string) => (b === 'Студия' ? 0 : parseInt(b) || 99);
+const beds = [...new Set(items.map((p) => p.data.bedrooms).filter(Boolean) as string[])].sort((a, b) => order(a) - order(b));
+const districts = [...new Set(items.map((p) => p.data.district))].sort((a, b) => a.localeCompare(b, 'ru'));
+const prices = [2_000_000, 3_000_000, 5_000_000, 8_000_000, 15_000_000];
+const thb = new Intl.NumberFormat('ru-RU');
+---
+<form class="filters" data-filters aria-label="Фильтры" onsubmit="return false">
+  <label>Спальни
+    <select name="beds"><option value="">Любые</option>{beds.map((b) => <option value={b}>{b}</option>)}</select>
+  </label>
+  <label>Район
+    <select name="district"><option value="">Все районы</option>{districts.map((d) => <option value={d}>{d}</option>)}</select>
+  </label>
+  <label>Цена до
+    <select name="max"><option value="">Любая</option>{prices.map((p) => <option value={p}>{thb.format(p)} ฿</option>)}</select>
+  </label>
+  <label class="check"><input type="checkbox" name="sea" /> Вид на море</label>
+  <label>Сортировка
+    <select name="sort"><option value="">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="area">По площади</option></select>
+  </label>
+  <p class="filters__count" aria-live="polite">Найдено: <span data-count>{items.length}</span></p>
+</form>
+<p class="filters__empty" data-empty hidden>По этим условиям ничего нет. Напишите нам — подберём вне каталога.</p>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-filters]');
+  const grid = document.querySelector<HTMLElement>('.grid-3');
+  if (form && grid) {
+    const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-card]'));
+    const count = form.querySelector('[data-count]')!;
+    const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+    const apply = () => {
+      const f = new FormData(form);
+      const beds = f.get('beds'), district = f.get('district'), max = Number(f.get('max')) || Infinity, sea = f.get('sea'), sort = f.get('sort');
+      let shown = 0;
+      for (const c of cards) {
+        const ok = (!beds || c.dataset.beds === beds) && (!district || c.dataset.district === district)
+          && (Number(c.dataset.price) || 0) <= max && (!sea || /мор/i.test(c.dataset.view ?? ''));
+        c.hidden = !ok; if (ok) shown++;
+      }
+      const key = sort === 'area' ? 'area' : 'price';
+      const dir = sort === 'desc' || sort === 'area' ? -1 : 1;
+      cards.sort((a, b) => dir * ((Number(a.dataset[key]) || 0) - (Number(b.dataset[key]) || 0))).forEach((c) => grid.appendChild(c));
+      count.textContent = String(shown);
+      empty.hidden = shown > 0;
+    };
+    form.addEventListener('change', apply);
+    apply();
+  }
+</script>
+<style>
+  .filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; padding: 20px; margin-bottom: 36px; background: var(--surface); border-radius: var(--radius); }
+  .filters label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; color: var(--muted); }
+  .filters select { font: inherit; font-size: 16px; font-weight: 500; color: var(--ink); min-height: 44px; padding: 8px 36px 8px 14px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--bg); appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23111' stroke-width='1.8'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+  .filters .check { flex-direction: row; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; font-weight: 500; color: var(--ink); cursor: pointer; }
+  .filters .check input { width: 20px; height: 20px; accent-color: var(--ink); }
+  .filters__count { margin-left: auto; align-self: center; font-weight: 700; }
+  .filters__empty { margin: 0 0 36px; font-size: 18px; color: var(--ink-2); }
+  :global([data-card][hidden]) { display: none; }
+  @media (max-width: 720px) { .filters label { flex: 1 1 140px; } .filters__count { margin-left: 0; } }
+</style>

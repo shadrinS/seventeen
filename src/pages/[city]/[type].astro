@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import PropertyGrid from '../../components/PropertyGrid.astro';
+import PropertyFilters from '../../components/PropertyFilters.astro';
 import ContactBlock from '../../components/ContactBlock.astro';
 import { CITIES, CITY_TYPES, PROPERTY_TYPES, type CityKey, type PropertyTypeKey } from '../../config';
 import { TYPE_COPY } from '../../lib/cityCopy';
@@ -26,6 +27,7 @@ const items = (await getProperties()).filter((p) => p.data.city === city && p.da
       <p class="lead">{TYPE_COPY[type]}</p>
     </header>
     <section class="section">
+      {items.length > 6 && <PropertyFilters items={items} />}
       <PropertyGrid items={items} />
     </section>
   </div>

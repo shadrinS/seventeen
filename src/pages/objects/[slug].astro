@@ -24,12 +24,18 @@ const facts = [
   ['Цена', formatPrice(p)],
   ['Район', p.district],
   ['Тип', t.one],
+  ['Спальни', p.bedrooms],
+  ['Площадь', p.areaSqm],
+  ['Участок', p.landSqm],
+  ['Этаж', p.floor],
+  ['Вид', p.view],
+  ['Мебель', p.furnishing],
   ['Сдача', p.completion],
   ['Застройщик', p.developer],
   ['Планировки', p.units],
-  ['Площадь', p.areaSqm],
   ['До пляжа', p.toBeach],
   ['Собственность', p.ownership],
+  ['Налоги и сборы', p.fees],
 ].filter(([, v]) => v) as [string, string][];
 
 const ld = {
@@ -45,15 +51,17 @@ const ld = {
     '@type': p.type === 'doma-i-villy' ? 'SingleFamilyResidence' : 'Apartment',
     name: p.title,
     address: { '@type': 'PostalAddress', addressLocality: p.city === 'pattaya' ? 'Pattaya' : 'Bangkok', addressRegion: p.district, addressCountry: 'TH' },
+    ...(p.areaSqm ? { floorSize: { '@type': 'QuantitativeValue', value: parseFloat(p.areaSqm), unitCode: 'MTK' } } : {}),
+    ...(p.bedrooms ? { numberOfBedrooms: p.bedrooms === 'Студия' ? 0 : parseInt(p.bedrooms) } : {}),
   },
-  ...(p.priceFromTHB
-    ? { offers: { '@type': 'Offer', price: p.priceFromTHB, priceCurrency: 'THB', availability: 'https://schema.org/InStock', url } }
+  ...((p.priceTHB ?? p.priceFromTHB)
+    ? { offers: { '@type': 'Offer', price: p.priceTHB ?? p.priceFromTHB, priceCurrency: 'THB', availability: 'https://schema.org/InStock', url } }
     : {}),
 };
 const waText = encodeURIComponent(`Здравствуйте! Интересует ${p.title} (${c.name}).`);
 const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kontakty/';
 ---
-<Base title={`${p.title} — ${t.one.toLowerCase()} ${c.in}`} description={p.summary} image={images[0]?.url} jsonLd={[ld]} noindex={p.draft}>
+<Base title={`${p.title}, ${p.district} — купить ${c.in}`} description={p.summary} image={images[0]?.url} jsonLd={[ld]} noindex={p.draft}>
   <div class="wrap">
     <Breadcrumbs items={[{ label: c.name, href: `/${p.city}/` }, { label: t.name, href: `/${p.city}/${p.type}/` }, { label: p.title }]} />
     <header class="page-head">
