@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 26 м² на 8-м этаже в Arcadia Beach Continental, Центр. Вид: бассейн. Полностью меблирована."
-priceTHB: 2150000
+priceTHB: 2330000
 bedrooms: "1 спальня"
 areaSqm: "26 м²"
 floor: "8"

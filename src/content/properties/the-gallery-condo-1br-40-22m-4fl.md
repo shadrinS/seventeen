@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 40.22 м² на 4-м этаже в The Gallery Condo, Джомтьен. Вид: город."
-priceTHB: 3300000
+priceTHB: 3570000
 bedrooms: "1 спальня"
 areaSqm: "40.22 м²"
 floor: "4"

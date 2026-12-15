@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Наклуа"
 summary: "Квартира, 1 спальня площадью 34 м² на 15-м этаже в Lumpini Wongamat, Наклуа. Вид: море. Полностью меблирована."
-priceTHB: 2400000
+priceTHB: 2600000
 bedrooms: "1 спальня"
 areaSqm: "34 м²"
 floor: "15"

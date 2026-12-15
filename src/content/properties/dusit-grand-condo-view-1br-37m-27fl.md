@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 37 м² на 27-м этаже в Dusit Grand Condo View, Джомтьен. Вид: море/город. Полностью меблирована."
-priceTHB: 2590000
+priceTHB: 2800000
 bedrooms: "1 спальня"
 areaSqm: "37 м²"
 floor: "27"

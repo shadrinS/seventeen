@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Студия площадью 49 м² на 5-м этаже в View Talay 3, Пратамнак. Вид: море. Полностью меблирована."
-priceTHB: 3790000
+priceTHB: 4100000
 bedrooms: "Студия"
 areaSqm: "49 м²"
 floor: "5"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Студия площадью 45 м² на 11-м этаже в Markland, Центр. Вид: море. Полностью меблирована."
-priceTHB: 3790000
+priceTHB: 4100000
 bedrooms: "Студия"
 areaSqm: "45 м²"
 floor: "11"

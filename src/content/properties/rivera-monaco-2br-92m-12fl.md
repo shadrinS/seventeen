@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 92 м² на 12-м этаже в Rivera Monaco, Джомтьен. Вид: море."
-priceTHB: 12900000
+priceTHB: 13940000
 bedrooms: "2 спальни"
 areaSqm: "92 м²"
 floor: "12"

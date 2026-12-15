@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Вонгамат"
 summary: "Квартира, 2 спальни площадью 116 м² на 8-м этаже в Club Royal Wongamat, Вонгамат. Вид: море. Полностью меблирована."
-priceTHB: 5990000
+priceTHB: 6470000
 bedrooms: "2 спальни"
 areaSqm: "116 м²"
 floor: "8"

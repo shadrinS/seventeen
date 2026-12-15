@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 38 м² на 23-м этаже в PTY Residence, Центр. Вид: город. Полностью меблирована."
-priceTHB: 8650000
+priceTHB: 9350000
 bedrooms: "1 спальня"
 areaSqm: "38 м²"
 floor: "23"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 41 м² на 6-м этаже в Musselana, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 2750000
+priceTHB: 2970000
 bedrooms: "Студия"
 areaSqm: "41 м²"
 floor: "6"

@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "Хуай Яй"
 summary: "Вилла площадью 150 м² на участке 253 м² в Baan Dusit Pattaya View, Хуай Яй. Без бассейна. Полностью меблирована."
-priceTHB: 3990000
+priceTHB: 4310000
 bedrooms: "3 спальни"
 areaSqm: "150 м²"
 landSqm: "253 м²"

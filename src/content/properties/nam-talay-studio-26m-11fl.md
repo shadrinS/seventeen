@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "На Джомтьен"
 summary: "Студия площадью 26 м² на 11-м этаже в Nam Talay, На Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 1450000
+priceTHB: 1600000
 bedrooms: "Студия"
 areaSqm: "26 м²"
 floor: "11"

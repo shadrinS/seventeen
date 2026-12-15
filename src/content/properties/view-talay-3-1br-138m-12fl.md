@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 138 м² на 12-м этаже в View Talay 3, Пратамнак. Вид: море. Полностью меблирована."
-priceTHB: 12000000
+priceTHB: 12960000
 bedrooms: "1 спальня"
 areaSqm: "138 м²"
 floor: "12"

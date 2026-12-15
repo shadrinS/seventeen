@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "Центр"
 summary: "Вилла площадью 236 м² на участке 320 м² в Central Park 2, Центр. С бассейном. Полностью меблирована."
-priceTHB: 14900000
+priceTHB: 16100000
 bedrooms: "4 спальни"
 areaSqm: "236 м²"
 landSqm: "320 м²"

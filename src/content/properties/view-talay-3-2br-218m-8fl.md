@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Паттайя"
 summary: "Квартира, 2 спальни площадью 218 м² на 8-м этаже в View Talay 3, Паттайя. Вид: море."
-priceTHB: 14000000
+priceTHB: 15130000
 bedrooms: "2 спальни"
 areaSqm: "218 м²"
 floor: "8"

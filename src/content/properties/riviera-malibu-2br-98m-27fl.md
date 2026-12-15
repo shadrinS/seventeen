@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 98 м² на 27-м этаже в Riviera Malibu, Пратамнак. Вид: море/город. Полностью меблирована."
-priceTHB: 25800000
+priceTHB: 27870000
 bedrooms: "2 спальни"
 areaSqm: "98 м²"
 floor: "27"

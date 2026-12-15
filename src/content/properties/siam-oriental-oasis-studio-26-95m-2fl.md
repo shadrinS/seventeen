@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Студия площадью 26.95 м² на 2-м этаже в Siam Oriental Oasis, Пратамнак. Вид: бассейн. Полностью меблирована."
-priceTHB: 2700000
+priceTHB: 2920000
 bedrooms: "Студия"
 areaSqm: "26.95 м²"
 floor: "2"

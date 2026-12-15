@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Наклуа"
 summary: "Квартира, 2 спальни площадью 82 м² на 10-м этаже в Palm Wongamat, Наклуа. Вид: море. Полностью меблирована."
-priceTHB: 17500000
+priceTHB: 18900000
 bedrooms: "2 спальни"
 areaSqm: "82 м²"
 floor: "10"

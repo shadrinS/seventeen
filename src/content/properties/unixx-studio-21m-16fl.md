@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Студия площадью 21 м² на 16-м этаже в Unixx, Пратамнак. Вид: город. Полностью меблирована."
-priceTHB: 1590000
+priceTHB: 1740000
 bedrooms: "Студия"
 areaSqm: "21 м²"
 floor: "16"

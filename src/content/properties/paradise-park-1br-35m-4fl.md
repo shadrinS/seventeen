@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 35 м² на 4-м этаже в Paradise Park, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 1900000
+priceTHB: 2060000
 bedrooms: "1 спальня"
 areaSqm: "35 м²"
 floor: "4"

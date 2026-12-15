@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 101 м² на 17-м этаже в Cosy Beach View, Пратамнак. Вид: море. Полностью меблирована."
-priceTHB: 6500000
+priceTHB: 7020000
 bedrooms: "2 спальни"
 areaSqm: "101 м²"
 floor: "17"

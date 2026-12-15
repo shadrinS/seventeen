@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 78.43 м² на 7-м этаже в Siam Oriental Oasis, Пратамнак. Вид: море/город. Полностью меблирована."
-priceTHB: 10100000
+priceTHB: 10910000
 bedrooms: "2 спальни"
 areaSqm: "78.43 м²"
 floor: "7"

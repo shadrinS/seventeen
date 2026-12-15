@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 34 м² на 20-м этаже в Copacabana Coral Reef, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 5100000
+priceTHB: 5510000
 bedrooms: "1 спальня"
 areaSqm: "34 м²"
 floor: "20"

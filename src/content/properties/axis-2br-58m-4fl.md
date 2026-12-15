@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 58 м² на 4-м этаже в Axis, Пратамнак. Вид: сад. Полностью меблирована."
-priceTHB: 4850000
+priceTHB: 5240000
 bedrooms: "2 спальни"
 areaSqm: "58 м²"
 floor: "4"

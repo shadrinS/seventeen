@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 2 спальни площадью 54 м² на 8-м этаже в City Garden Olympus, Центр. Вид: город. Полностью меблирована."
-priceTHB: 4600000
+priceTHB: 4970000
 bedrooms: "2 спальни"
 areaSqm: "54 м²"
 floor: "8"

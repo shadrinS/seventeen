@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 61 м² на 8-м этаже в One Tower, Пратамнак. Вид: море."
-priceTHB: 6500000
+priceTHB: 7020000
 bedrooms: "1 спальня"
 areaSqm: "61 м²"
 floor: "8"

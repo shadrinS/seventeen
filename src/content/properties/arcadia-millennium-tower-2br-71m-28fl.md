@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 2 спальни площадью 71 м² на 28-м этаже в Arcadia Millennium Tower, Центр. Вид: море. Полностью меблирована."
-priceTHB: 9750000
+priceTHB: 10530000
 bedrooms: "2 спальни"
 areaSqm: "71 м²"
 floor: "28"

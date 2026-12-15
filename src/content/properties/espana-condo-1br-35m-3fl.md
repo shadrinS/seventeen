@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 35 м² на 3-м этаже в Espana Condo, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 2200000
+priceTHB: 2380000
 bedrooms: "1 спальня"
 areaSqm: "35 м²"
 floor: "3"

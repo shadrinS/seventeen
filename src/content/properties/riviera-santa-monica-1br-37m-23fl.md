@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 37 м² на 23-м этаже в Riviera Santa Monica, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 4550000
+priceTHB: 4920000
 bedrooms: "1 спальня"
 areaSqm: "37 м²"
 floor: "23"

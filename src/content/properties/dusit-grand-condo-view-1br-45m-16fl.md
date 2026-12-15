@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Паттайя"
 summary: "Квартира, 1 спальня площадью 45 м² на 16-м этаже в Dusit Grand Condo View, Паттайя. Вид: море."
-priceTHB: 3950000
+priceTHB: 4270000
 bedrooms: "1 спальня"
 areaSqm: "45 м²"
 floor: "16"

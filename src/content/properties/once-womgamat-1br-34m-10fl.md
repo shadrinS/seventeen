@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 34 м² на 10-м этаже в Once Womgamat, Центр. Вид: город. Полностью меблирована."
-priceTHB: 8200000
+priceTHB: 8860000
 bedrooms: "1 спальня"
 areaSqm: "34 м²"
 floor: "10"

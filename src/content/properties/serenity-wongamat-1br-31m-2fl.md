@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Наклуа"
 summary: "Квартира, 1 спальня площадью 31 м² на 2-м этаже в Serenity Wongamat, Наклуа. Вид: город. Полностью меблирована."
-priceTHB: 1700000
+priceTHB: 1850000
 bedrooms: "1 спальня"
 areaSqm: "31 м²"
 floor: "2"

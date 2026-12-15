@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "Саттахип"
 summary: "Вилла площадью 190 м² на участке 220 м² в Mountain Village, Саттахип. С бассейном. Полностью меблирована."
-priceTHB: 8200000
+priceTHB: 8860000
 bedrooms: "3 спальни"
 areaSqm: "190 м²"
 landSqm: "220 м²"

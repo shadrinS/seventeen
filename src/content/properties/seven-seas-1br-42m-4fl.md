@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 42 м² на 4-м этаже в Seven Seas, Джомтьен. Вид: бассейн."
-priceTHB: 2550000
+priceTHB: 2760000
 bedrooms: "1 спальня"
 areaSqm: "42 м²"
 floor: "4"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 33 м² на 7-м этаже в Embassy, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 4850000
+priceTHB: 5240000
 bedrooms: "1 спальня"
 areaSqm: "33 м²"
 floor: "7"

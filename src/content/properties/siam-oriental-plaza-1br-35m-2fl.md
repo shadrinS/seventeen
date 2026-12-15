@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 35 м² на 2-м этаже в Siam Oriental Plaza, Пратамнак. Вид: сад. Полностью меблирована."
-priceTHB: 1590000
+priceTHB: 1740000
 bedrooms: "1 спальня"
 areaSqm: "35 м²"
 floor: "2"

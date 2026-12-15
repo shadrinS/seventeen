@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Паттайя"
 summary: "Квартира, 1 спальня площадью 52 м² на 4-м этаже в Dusit Park 1, Паттайя. Вид: бассейн."
-priceTHB: 3700000
+priceTHB: 4000000
 bedrooms: "1 спальня"
 areaSqm: "52 м²"
 floor: "4"

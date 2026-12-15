@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Вонгамат"
 summary: "Квартира, 2 спальни площадью 72 м² на 14-м этаже в AD Hyatt Wongamat, Вонгамат. Вид: море. Полностью меблирована."
-priceTHB: 8450000
+priceTHB: 9130000
 bedrooms: "2 спальни"
 areaSqm: "72 м²"
 floor: "14"

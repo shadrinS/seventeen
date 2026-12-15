@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 80 м² на 13-м этаже в Copacabana, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 12500000
+priceTHB: 13500000
 bedrooms: "1 спальня"
 areaSqm: "80 м²"
 floor: "13"

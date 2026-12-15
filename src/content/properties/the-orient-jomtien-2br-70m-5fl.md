@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 70 м² на 5-м этаже в The Orient Jomtien, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 4100000
+priceTHB: 4430000
 bedrooms: "2 спальни"
 areaSqm: "70 м²"
 floor: "5"

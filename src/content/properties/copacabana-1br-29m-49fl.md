@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 29 м² на 49-м этаже в Copacabana, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 4500000
+priceTHB: 4860000
 bedrooms: "1 спальня"
 areaSqm: "29 м²"
 floor: "49"

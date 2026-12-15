@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 49.25 м² на 18-м этаже в Aquaros, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 8990000
+priceTHB: 9710000
 bedrooms: "1 спальня"
 areaSqm: "49.25 м²"
 floor: "18"

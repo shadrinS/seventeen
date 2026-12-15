@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 27 м² на 9-м этаже в Edge, Центр. Вид: город. Полностью меблирована."
-priceTHB: 5000000
+priceTHB: 5400000
 bedrooms: "1 спальня"
 areaSqm: "27 м²"
 floor: "9"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 114 м² на 20-м этаже в Reflection Jomtien, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 18600000
+priceTHB: 20090000
 bedrooms: "2 спальни"
 areaSqm: "114 м²"
 floor: "20"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Наклуа"
 summary: "Квартира, 2 спальни площадью 73 м² на 11-м этаже в Baan Plai Haad, Наклуа. Вид: море. Полностью меблирована."
-priceTHB: 10900000
+priceTHB: 11780000
 bedrooms: "2 спальни"
 areaSqm: "73 м²"
 floor: "11"

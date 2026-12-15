@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 22.6 м² на 3-м этаже в Embassy life, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 3150000
+priceTHB: 3410000
 bedrooms: "Студия"
 areaSqm: "22.6 м²"
 floor: "3"

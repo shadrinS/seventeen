@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 21 м² на 5-м этаже в Neo Seaview, Джомтьен. Вид: море/город. Полностью меблирована."
-priceTHB: 1250000
+priceTHB: 1400000
 bedrooms: "Студия"
 areaSqm: "21 м²"
 floor: "5"

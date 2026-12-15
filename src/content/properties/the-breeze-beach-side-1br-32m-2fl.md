@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Банг Сарай"
 summary: "Квартира, 1 спальня площадью 32 м² на 2-м этаже в The Breeze Beach Side, Банг Сарай. Вид: город. Полностью меблирована."
-priceTHB: 2100000
+priceTHB: 2270000
 bedrooms: "1 спальня"
 areaSqm: "32 м²"
 floor: "2"

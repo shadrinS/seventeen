@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 26.5 м² на 8-м этаже в Harmonia City Garden, Центр. Вид: бассейн. Полностью меблирована."
-priceTHB: 2350000
+priceTHB: 2540000
 bedrooms: "1 спальня"
 areaSqm: "26.5 м²"
 floor: "8"

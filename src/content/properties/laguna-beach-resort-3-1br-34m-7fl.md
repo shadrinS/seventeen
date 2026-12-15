@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 34 м² на 7-м этаже в Laguna Beach Resort 3, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 1990000
+priceTHB: 2150000
 bedrooms: "1 спальня"
 areaSqm: "34 м²"
 floor: "7"

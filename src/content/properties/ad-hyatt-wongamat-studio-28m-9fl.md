@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Наклуа"
 summary: "Студия площадью 28 м² на 9-м этаже в AD Hyatt Wongamat, Наклуа. Вид: бассейн. Полностью меблирована."
-priceTHB: 1290000
+priceTHB: 1440000
 bedrooms: "Студия"
 areaSqm: "28 м²"
 floor: "9"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 34 м² на 7-м этаже в Dusit Grand Park 2, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 2900000
+priceTHB: 3140000
 bedrooms: "1 спальня"
 areaSqm: "34 м²"
 floor: "7"

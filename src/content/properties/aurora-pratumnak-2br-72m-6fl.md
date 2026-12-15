@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 72 м² на 6-м этаже в Aurora Pratumnak, Пратамнак. Вид: город."
-priceTHB: 5000000
+priceTHB: 5400000
 bedrooms: "2 спальни"
 areaSqm: "72 м²"
 floor: "6"

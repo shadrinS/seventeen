@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 69.4 м² на 6-м этаже в Espana, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 4600000
+priceTHB: 4970000
 bedrooms: "2 спальни"
 areaSqm: "69.4 м²"
 floor: "6"

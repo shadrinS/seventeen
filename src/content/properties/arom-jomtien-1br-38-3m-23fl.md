@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 38.3 м² на 23-м этаже в Arom Jomtien, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 8900000
+priceTHB: 9620000
 bedrooms: "1 спальня"
 areaSqm: "38.3 м²"
 floor: "23"

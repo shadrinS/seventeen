@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 47 м² на 21-м этаже в Aeras, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 4490000
+priceTHB: 4850000
 bedrooms: "1 спальня"
 areaSqm: "47 м²"
 floor: "21"

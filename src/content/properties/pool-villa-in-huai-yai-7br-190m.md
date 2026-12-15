@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "Хуай Яй"
 summary: "Вилла площадью 190 м² на участке 600 м² в Pool villa in Huai Yai, Хуай Яй. С бассейном. Полностью меблирована."
-priceTHB: 29500000
+priceTHB: 31870000
 bedrooms: "7 спален"
 areaSqm: "190 м²"
 landSqm: "600 м²"

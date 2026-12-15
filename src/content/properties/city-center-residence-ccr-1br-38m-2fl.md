@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 38 м² на 2-м этаже в City Center Residence CCR, Центр. Вид: сад. Полностью меблирована."
-priceTHB: 2590000
+priceTHB: 2800000
 bedrooms: "1 спальня"
 areaSqm: "38 м²"
 floor: "2"

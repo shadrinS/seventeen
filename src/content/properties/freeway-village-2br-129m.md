@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "озеро Мапрачан"
 summary: "Вилла площадью 129 м² на участке 400 м² в Freeway village, озеро Мапрачан. С бассейном. Без мебели."
-priceTHB: 7200000
+priceTHB: 7780000
 bedrooms: "2 спальни"
 areaSqm: "129 м²"
 landSqm: "400 м²"

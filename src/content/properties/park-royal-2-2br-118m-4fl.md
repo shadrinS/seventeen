@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 118 м² на 4-м этаже в Park Royal 2, Пратамнак. Вид: город."
-priceTHB: 6500000
+priceTHB: 7020000
 bedrooms: "2 спальни"
 areaSqm: "118 м²"
 floor: "4"

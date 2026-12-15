@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "На Джомтьен"
 summary: "Квартира, 1 спальня площадью 41 м² на 4-м этаже в Nam Talay, На Джомтьен. Вид: бассейн."
-priceTHB: 2100000
+priceTHB: 2270000
 bedrooms: "1 спальня"
 areaSqm: "41 м²"
 floor: "4"

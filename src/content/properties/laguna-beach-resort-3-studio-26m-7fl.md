@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 26 м² на 7-м этаже в Laguna Beach resort 3, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 1590000
+priceTHB: 1740000
 bedrooms: "Студия"
 areaSqm: "26 м²"
 floor: "7"

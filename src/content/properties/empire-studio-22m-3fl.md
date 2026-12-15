@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 22 м² на 3-м этаже в Empire, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 1600000
+priceTHB: 1750000
 bedrooms: "Студия"
 areaSqm: "22 м²"
 floor: "3"

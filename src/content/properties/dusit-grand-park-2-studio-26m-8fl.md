@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 26 м² на 8-м этаже в Dusit Grand Park 2, Джомтьен. Вид: город."
-priceTHB: 2100000
+priceTHB: 2270000
 bedrooms: "Студия"
 areaSqm: "26 м²"
 floor: "8"

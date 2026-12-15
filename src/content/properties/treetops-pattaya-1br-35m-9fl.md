@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 35 м² на 9-м этаже в Treetops Pattaya, Пратамнак. Вид: город."
-priceTHB: 2000000
+priceTHB: 2160000
 bedrooms: "1 спальня"
 areaSqm: "35 м²"
 floor: "9"

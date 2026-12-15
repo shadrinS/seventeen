@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 28 м² на 27-м этаже в Riviera Jomtien, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 3200000
+priceTHB: 3460000
 bedrooms: "Студия"
 areaSqm: "28 м²"
 floor: "27"

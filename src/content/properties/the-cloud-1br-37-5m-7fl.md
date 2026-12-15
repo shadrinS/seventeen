@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 37.5 м² на 7-м этаже в The Cloud, Пратамнак. Вид: город. Полностью меблирована."
-priceTHB: 2550000
+priceTHB: 2760000
 bedrooms: "1 спальня"
 areaSqm: "37.5 м²"
 floor: "7"

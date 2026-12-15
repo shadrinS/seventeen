@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 35 м² на 14-м этаже в Riviera Ocean Drive, Джомтьен. Вид: море/город. Полностью меблирована."
-priceTHB: 4150000
+priceTHB: 4490000
 bedrooms: "1 спальня"
 areaSqm: "35 м²"
 floor: "14"

@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "Siam Country Club"
 summary: "Вилла площадью 82 м² на участке 250 м² в Park Village, Siam Country Club. С бассейном. Полностью меблирована."
-priceTHB: 8900000
+priceTHB: 9620000
 bedrooms: "3 спальни"
 areaSqm: "82 м²"
 landSqm: "250 м²"

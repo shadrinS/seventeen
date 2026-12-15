@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 48 м² на 8-м этаже в View Talay 8, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 2900000
+priceTHB: 3140000
 bedrooms: "Студия"
 areaSqm: "48 м²"
 floor: "8"

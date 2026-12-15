@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 83 м² на 17-м этаже в View Talay 2B, Джомтьен. Вид: море/город. Полностью меблирована."
-priceTHB: 4600000
+priceTHB: 4970000
 bedrooms: "1 спальня"
 areaSqm: "83 м²"
 floor: "17"

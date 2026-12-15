@@ -4,7 +4,7 @@ city: pattaya
 type: doma-i-villy
 district: "Паттайя"
 summary: "Таунхаус площадью 300 м² в Sunset Estate, Паттайя. Море."
-priceTHB: 9000000
+priceTHB: 9720000
 bedrooms: "3 спальни"
 areaSqm: "300 м²"
 fees: "Платит покупатель"

@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 74 м² на 4-м этаже в Laguna Beach Resort 2, Джомтьен. Вид: город."
-priceTHB: 4200000
+priceTHB: 4540000
 bedrooms: "2 спальни"
 areaSqm: "74 м²"
 floor: "4"

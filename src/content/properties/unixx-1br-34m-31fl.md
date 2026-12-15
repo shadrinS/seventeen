@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 34 м² на 31-м этаже в Unixx, Пратамнак. Вид: море. Полностью меблирована."
-priceTHB: 3250000
+priceTHB: 3510000
 bedrooms: "1 спальня"
 areaSqm: "34 м²"
 floor: "31"

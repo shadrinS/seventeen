@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 29 м² на 39-м этаже в Arcadia Millennium Tower, Центр. Вид: город. Полностью меблирована."
-priceTHB: 3390000
+priceTHB: 3670000
 bedrooms: "1 спальня"
 areaSqm: "29 м²"
 floor: "39"

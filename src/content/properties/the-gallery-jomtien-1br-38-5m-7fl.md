@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 38.5 м² на 7-м этаже в The Gallery Jomtien, Джомтьен. Полностью меблирована, с техникой."
-priceTHB: 2300000
+priceTHB: 2490000
 bedrooms: "1 спальня"
 areaSqm: "38.5 м²"
 floor: "7"

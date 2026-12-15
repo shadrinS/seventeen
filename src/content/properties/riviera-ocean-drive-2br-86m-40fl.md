@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 86 м² на 40-м этаже в Riviera Ocean Drive, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 14900000
+priceTHB: 16100000
 bedrooms: "2 спальни"
 areaSqm: "86 м²"
 floor: "40"

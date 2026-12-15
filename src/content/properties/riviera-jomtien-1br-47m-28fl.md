@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 47 м² на 28-м этаже в Riviera Jomtien, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 5650000
+priceTHB: 6110000
 bedrooms: "1 спальня"
 areaSqm: "47 м²"
 floor: "28"

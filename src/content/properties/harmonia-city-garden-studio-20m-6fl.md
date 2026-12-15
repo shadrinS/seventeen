@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Студия площадью 20 м² на 6-м этаже в Harmonia City Garden, Центр. Вид: бассейн. Полностью меблирована."
-priceTHB: 2370000
+priceTHB: 2560000
 bedrooms: "Студия"
 areaSqm: "20 м²"
 floor: "6"

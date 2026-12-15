@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Студия площадью 32 м² на 3-м этаже в Panora Estuaria Pana, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 4500000
+priceTHB: 4860000
 bedrooms: "Студия"
 areaSqm: "32 м²"
 floor: "3"

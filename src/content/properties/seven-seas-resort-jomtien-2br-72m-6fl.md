@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 72 м² на 6-м этаже в Seven Seas Resort Jomtien, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 4700000
+priceTHB: 5080000
 bedrooms: "2 спальни"
 areaSqm: "72 м²"
 floor: "6"

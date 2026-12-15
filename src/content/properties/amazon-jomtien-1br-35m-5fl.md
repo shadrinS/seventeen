@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 35 м² на 5-м этаже в Amazon Jomtien, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 1890000
+priceTHB: 2050000
 bedrooms: "1 спальня"
 areaSqm: "35 м²"
 floor: "5"

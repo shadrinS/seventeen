@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 73 м² на 4-м этаже в Atlantis, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 4250000
+priceTHB: 4590000
 bedrooms: "2 спальни"
 areaSqm: "73 м²"
 floor: "4"

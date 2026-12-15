@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 2 спальни площадью 49 м² на 5-м этаже в Arcadia Beach Resort, Центр. Вид: город. Полностью меблирована."
-priceTHB: 3500000
+priceTHB: 3790000
 bedrooms: "2 спальни"
 areaSqm: "49 м²"
 floor: "5"

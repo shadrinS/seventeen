@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 94 м² на 9-м этаже в The Grand Condotel, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 10500000
+priceTHB: 11340000
 bedrooms: "1 спальня"
 areaSqm: "94 м²"
 floor: "9"

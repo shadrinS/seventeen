@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 2 спальни площадью 41 м² на 9-м этаже в Grand Solaire, Пратамнак. Вид: город. Новая мебель."
-priceTHB: 4700000
+priceTHB: 5080000
 bedrooms: "2 спальни"
 areaSqm: "41 м²"
 floor: "9"

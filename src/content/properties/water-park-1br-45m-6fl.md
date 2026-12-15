@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 45 м² на 6-м этаже в Water Park, Джомтьен. Вид: город."
-priceTHB: 3500000
+priceTHB: 3790000
 bedrooms: "1 спальня"
 areaSqm: "45 м²"
 floor: "6"

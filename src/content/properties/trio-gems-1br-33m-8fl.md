@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 33 м² на 8-м этаже в Trio Gems, Джомтьен. Вид: город. Полностью меблирована."
-priceTHB: 1750000
+priceTHB: 1900000
 bedrooms: "1 спальня"
 areaSqm: "33 м²"
 floor: "8"

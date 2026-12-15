@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 126 м² на 20-м этаже в Jomtien Plaza Condotel, Джомтьен. Вид: море. Полностью меблирована."
-priceTHB: 9990000
+priceTHB: 10790000
 bedrooms: "2 спальни"
 areaSqm: "126 м²"
 floor: "20"

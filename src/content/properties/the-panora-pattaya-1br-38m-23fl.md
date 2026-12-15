@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 38 м² на 23-м этаже в The Panora Pattaya, Пратамнак. Вид: море."
-priceTHB: 7700000
+priceTHB: 8320000
 bedrooms: "1 спальня"
 areaSqm: "38 м²"
 floor: "23"

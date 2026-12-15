@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
 summary: "Квартира, 1 спальня площадью 32 м² на 23-м этаже в Supalai Mare, Центр. Вид: море. Полностью меблирована."
-priceTHB: 2050000
+priceTHB: 2220000
 bedrooms: "1 спальня"
 areaSqm: "32 м²"
 floor: "23"

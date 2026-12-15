@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 23 м² на 20-м этаже в Lunpini Jomtien, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 1490000
+priceTHB: 1640000
 bedrooms: "1 спальня"
 areaSqm: "23 м²"
 floor: "20"

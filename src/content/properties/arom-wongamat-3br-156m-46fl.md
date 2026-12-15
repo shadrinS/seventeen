@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Вонгамат"
 summary: "Квартира, 3 спальни площадью 156 м² на 46-м этаже в Arom Wongamat, Вонгамат. Вид: море, личный лифт. Полностью меблирована."
-priceTHB: 56000000
+priceTHB: 60490000
 bedrooms: "3 спальни"
 areaSqm: "156 м²"
 floor: "46"

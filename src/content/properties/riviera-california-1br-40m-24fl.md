@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 40 м² на 24-м этаже в Riviera California, Пратамнак. Вид: море. Полностью меблирована."
-priceTHB: 8130000
+priceTHB: 8790000
 bedrooms: "1 спальня"
 areaSqm: "40 м²"
 floor: "24"

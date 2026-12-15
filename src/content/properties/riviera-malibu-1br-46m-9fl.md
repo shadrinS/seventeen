@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Квартира, 1 спальня площадью 46 м² на 9-м этаже в Riviera Malibu, Пратамнак. Вид: море. Полностью меблирована."
-priceTHB: 5570000
+priceTHB: 6020000
 bedrooms: "1 спальня"
 areaSqm: "46 м²"
 floor: "9"

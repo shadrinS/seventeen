@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 51 м² на 6-м этаже в Acqua Condo, Джомтьен. Вид: море."
-priceTHB: 4400000
+priceTHB: 4760000
 bedrooms: "1 спальня"
 areaSqm: "51 м²"
 floor: "6"

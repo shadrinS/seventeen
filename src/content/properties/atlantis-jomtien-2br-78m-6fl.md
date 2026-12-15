@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 78 м² на 6-м этаже в Atlantis Jomtien, Джомтьен. Вид: бассейн. Полностью меблирована."
-priceTHB: 4300000
+priceTHB: 4650000
 bedrooms: "2 спальни"
 areaSqm: "78 м²"
 floor: "6"

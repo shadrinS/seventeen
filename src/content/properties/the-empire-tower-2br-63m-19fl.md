@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
 summary: "Квартира, 2 спальни площадью 63 м² на 19-м этаже в The Empire Tower, Джомтьен. Вид: море / город."
-priceTHB: 6600000
+priceTHB: 7130000
 bedrooms: "2 спальни"
 areaSqm: "63 м²"
 floor: "19"

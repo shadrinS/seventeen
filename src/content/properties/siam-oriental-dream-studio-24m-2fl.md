@@ -4,7 +4,7 @@ city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
 summary: "Студия площадью 24 м² на 2-м этаже в Siam Oriental Dream, Пратамнак. Вид: бассейн. Новая мебель."
-priceTHB: 2200000
+priceTHB: 2380000
 bedrooms: "Студия"
 areaSqm: "24 м²"
 floor: "2"
