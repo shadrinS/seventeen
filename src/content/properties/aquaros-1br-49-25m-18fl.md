@@ -13,11 +13,11 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/01.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 1" }
-  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/02.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 2" }
-  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/03.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 3" }
-  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/04.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 4" }
-  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/05.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 5" }
+  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/05.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 1" }
+  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/01.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 2" }
+  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/02.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 3" }
+  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/03.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 4" }
+  - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/04.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 5" }
   - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/06.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 6" }
   - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/07.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 7" }
   - { src: "pattaya/resale/aquaros-1br-49-25m-18fl/08.webp", alt: "1 спальня, 49.25 м² — Aquaros — фото 8" }

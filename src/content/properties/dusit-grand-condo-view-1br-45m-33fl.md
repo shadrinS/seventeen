@@ -13,9 +13,9 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/01.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 1" }
-  - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/02.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 2" }
-  - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/03.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 3" }
+  - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/03.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 1" }
+  - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/01.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 2" }
+  - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/02.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 3" }
   - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/04.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 4" }
   - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/05.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 5" }
   - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-33fl/06.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 6" }

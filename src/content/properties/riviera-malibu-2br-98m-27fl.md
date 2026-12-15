@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/01.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 1" }
-  - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/02.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 2" }
+  - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/02.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 1" }
+  - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/01.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 2" }
   - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/03.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 3" }
   - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/04.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 4" }
   - { src: "pattaya/resale/riviera-malibu-2br-98m-27fl/05.webp", alt: "2 спальни, 98 м² — Riviera Malibu — фото 5" }

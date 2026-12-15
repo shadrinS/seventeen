@@ -13,9 +13,9 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/embassy-2br-58m-5fl/01.webp", alt: "2 спальни, 58 м² — Embassy — фото 1" }
-  - { src: "pattaya/resale/embassy-2br-58m-5fl/02.webp", alt: "2 спальни, 58 м² — Embassy — фото 2" }
-  - { src: "pattaya/resale/embassy-2br-58m-5fl/03.webp", alt: "2 спальни, 58 м² — Embassy — фото 3" }
+  - { src: "pattaya/resale/embassy-2br-58m-5fl/03.webp", alt: "2 спальни, 58 м² — Embassy — фото 1" }
+  - { src: "pattaya/resale/embassy-2br-58m-5fl/01.webp", alt: "2 спальни, 58 м² — Embassy — фото 2" }
+  - { src: "pattaya/resale/embassy-2br-58m-5fl/02.webp", alt: "2 спальни, 58 м² — Embassy — фото 3" }
   - { src: "pattaya/resale/embassy-2br-58m-5fl/04.webp", alt: "2 спальни, 58 м² — Embassy — фото 4" }
   - { src: "pattaya/resale/embassy-2br-58m-5fl/05.webp", alt: "2 спальни, 58 м² — Embassy — фото 5" }
   - { src: "pattaya/resale/embassy-2br-58m-5fl/06.webp", alt: "2 спальни, 58 м² — Embassy — фото 6" }

@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/01.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 1" }
-  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/02.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 2" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/02.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 1" }
+  - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/01.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 2" }
   - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/03.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 3" }
   - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/04.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 4" }
   - { src: "pattaya/resale/amazon-jomtien-1br-35m-5fl/05.webp", alt: "1 спальня, 35 м² — Amazon Jomtien — фото 5" }

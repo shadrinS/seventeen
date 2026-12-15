@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/01.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 1" }
-  - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/02.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 2" }
+  - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/02.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 1" }
+  - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/01.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 2" }
   - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/03.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 3" }
   - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/04.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 4" }
   - { src: "pattaya/resale/the-cloud-1br-37-5m-7fl/05.webp", alt: "1 спальня, 37.5 м² — The Cloud — фото 5" }

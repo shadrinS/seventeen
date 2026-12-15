@@ -13,9 +13,9 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/espana-2br-69-4m-6fl/01.webp", alt: "2 спальни, 69.4 м² — Espana — фото 1" }
-  - { src: "pattaya/resale/espana-2br-69-4m-6fl/02.webp", alt: "2 спальни, 69.4 м² — Espana — фото 2" }
-  - { src: "pattaya/resale/espana-2br-69-4m-6fl/03.webp", alt: "2 спальни, 69.4 м² — Espana — фото 3" }
+  - { src: "pattaya/resale/espana-2br-69-4m-6fl/03.webp", alt: "2 спальни, 69.4 м² — Espana — фото 1" }
+  - { src: "pattaya/resale/espana-2br-69-4m-6fl/01.webp", alt: "2 спальни, 69.4 м² — Espana — фото 2" }
+  - { src: "pattaya/resale/espana-2br-69-4m-6fl/02.webp", alt: "2 спальни, 69.4 м² — Espana — фото 3" }
   - { src: "pattaya/resale/espana-2br-69-4m-6fl/04.webp", alt: "2 спальни, 69.4 м² — Espana — фото 4" }
   - { src: "pattaya/resale/espana-2br-69-4m-6fl/05.webp", alt: "2 спальни, 69.4 м² — Espana — фото 5" }
   - { src: "pattaya/resale/espana-2br-69-4m-6fl/06.webp", alt: "2 спальни, 69.4 м² — Espana — фото 6" }

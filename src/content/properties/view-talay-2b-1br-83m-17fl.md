@@ -13,14 +13,14 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/01.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 1" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/02.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 2" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/03.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 3" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/04.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 4" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/05.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 5" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/06.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 6" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/07.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 7" }
-  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/08.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 8" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/08.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 1" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/01.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 2" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/02.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 3" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/03.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 4" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/04.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 5" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/05.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 6" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/06.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 7" }
+  - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/07.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 8" }
   - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/09.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 9" }
   - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/10.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 10" }
   - { src: "pattaya/resale/view-talay-2b-1br-83m-17fl/11.webp", alt: "1 спальня, 83 м² — View Talay 2B — фото 11" }

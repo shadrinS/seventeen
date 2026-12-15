@@ -11,16 +11,16 @@ landSqm: "600 м²"
 furnishing: "Полностью меблирована"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/01.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 1" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/02.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 2" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/03.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 3" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/04.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 4" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/05.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 5" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/06.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 6" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/07.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 7" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/08.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 8" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/09.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 9" }
-  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/10.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 10" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/10.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 1" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/01.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 2" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/02.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 3" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/03.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 4" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/04.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 5" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/05.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 6" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/06.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 7" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/07.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 8" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/08.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 9" }
+  - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/09.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 10" }
   - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/11.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 11" }
   - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/12.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 12" }
   - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/13.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 13" }

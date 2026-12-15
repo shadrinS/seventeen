@@ -13,12 +13,12 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/01.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 1" }
-  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/02.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 2" }
-  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/03.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 3" }
-  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/04.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 4" }
-  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/05.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 5" }
-  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/06.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 6" }
+  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/06.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 1" }
+  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/01.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 2" }
+  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/02.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 3" }
+  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/03.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 4" }
+  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/04.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 5" }
+  - { src: "pattaya/resale/santa-monica-1br-35m-24fl/05.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 6" }
   - { src: "pattaya/resale/santa-monica-1br-35m-24fl/07.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 7" }
   - { src: "pattaya/resale/santa-monica-1br-35m-24fl/08.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 8" }
   - { src: "pattaya/resale/santa-monica-1br-35m-24fl/09.webp", alt: "1 спальня, 35 м² — Santa Monica — фото 9" }

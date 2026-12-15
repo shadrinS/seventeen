@@ -13,11 +13,11 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/01.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 1" }
-  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/02.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 2" }
-  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/03.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 3" }
-  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/04.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 4" }
-  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/05.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 5" }
+  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/05.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 1" }
+  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/01.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 2" }
+  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/02.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 3" }
+  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/03.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 4" }
+  - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/04.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 5" }
   - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/06.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 6" }
   - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/07.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 7" }
   - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-39fl/08.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 8" }

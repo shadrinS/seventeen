@@ -13,10 +13,10 @@ furnishing: "Новая мебель"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/01.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 1" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/02.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 2" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/03.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 3" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/04.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 4" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/04.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 1" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/01.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 2" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/02.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 3" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/03.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 4" }
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/05.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 5" }
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/06.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 6" }
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-17fl-2/07.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 7" }

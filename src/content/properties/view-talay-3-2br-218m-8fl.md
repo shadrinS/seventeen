@@ -12,16 +12,16 @@ view: "На море"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/01.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 1" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/02.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 2" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/03.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 3" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/04.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 4" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/05.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 5" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/06.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 6" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/07.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 7" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/08.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 8" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/09.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 9" }
-  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/10.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 10" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/10.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 1" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/01.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 2" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/02.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 3" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/03.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 4" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/04.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 5" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/05.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 6" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/06.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 7" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/07.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 8" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/08.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 9" }
+  - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/09.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 10" }
   - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/11.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 11" }
   - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/12.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 12" }
   - { src: "pattaya/resale/view-talay-3-2br-218m-8fl/13.webp", alt: "2 спальни, 218 м² — View Talay 3 — фото 13" }

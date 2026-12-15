@@ -12,9 +12,9 @@ view: "На город"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/01.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 1" }
-  - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/02.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 2" }
-  - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/03.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 3" }
+  - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/03.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 1" }
+  - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/01.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 2" }
+  - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/02.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 3" }
   - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/04.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 4" }
   - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/05.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 5" }
   - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/06.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 6" }

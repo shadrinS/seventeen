@@ -13,18 +13,18 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/01.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 1" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/02.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 2" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/03.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 3" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/04.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 4" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/05.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 5" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/06.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 6" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/07.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 7" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/08.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 8" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/09.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 9" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/10.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 10" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/11.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 11" }
-  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/12.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 12" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/12.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 1" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/01.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 2" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/02.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 3" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/03.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 4" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/04.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 5" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/05.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 6" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/06.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 7" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/07.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 8" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/08.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 9" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/09.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 10" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/10.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 11" }
+  - { src: "pattaya/resale/seven-seas-2br-75m-1fl/11.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 12" }
   - { src: "pattaya/resale/seven-seas-2br-75m-1fl/13.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 13" }
   - { src: "pattaya/resale/seven-seas-2br-75m-1fl/14.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 14" }
   - { src: "pattaya/resale/seven-seas-2br-75m-1fl/15.webp", alt: "2 спальни, 75 м² — Seven Seas — фото 15" }

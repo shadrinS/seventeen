@@ -12,9 +12,9 @@ view: "На море / город"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/01.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 1" }
-  - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/02.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 2" }
-  - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/03.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 3" }
+  - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/03.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 1" }
+  - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/01.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 2" }
+  - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/02.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 3" }
   - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/04.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 4" }
   - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/05.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 5" }
   - { src: "pattaya/resale/the-empire-tower-2br-63m-19fl/06.webp", alt: "2 спальни, 63 м² — The Empire Tower — фото 6" }

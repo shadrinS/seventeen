@@ -13,14 +13,14 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/01.webp", alt: "1 спальня, 34 м² — Unixx — фото 1" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/02.webp", alt: "1 спальня, 34 м² — Unixx — фото 2" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/03.webp", alt: "1 спальня, 34 м² — Unixx — фото 3" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/04.webp", alt: "1 спальня, 34 м² — Unixx — фото 4" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/05.webp", alt: "1 спальня, 34 м² — Unixx — фото 5" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/06.webp", alt: "1 спальня, 34 м² — Unixx — фото 6" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/07.webp", alt: "1 спальня, 34 м² — Unixx — фото 7" }
-  - { src: "pattaya/resale/unixx-1br-34m-31fl/08.webp", alt: "1 спальня, 34 м² — Unixx — фото 8" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/08.webp", alt: "1 спальня, 34 м² — Unixx — фото 1" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/01.webp", alt: "1 спальня, 34 м² — Unixx — фото 2" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/02.webp", alt: "1 спальня, 34 м² — Unixx — фото 3" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/03.webp", alt: "1 спальня, 34 м² — Unixx — фото 4" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/04.webp", alt: "1 спальня, 34 м² — Unixx — фото 5" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/05.webp", alt: "1 спальня, 34 м² — Unixx — фото 6" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/06.webp", alt: "1 спальня, 34 м² — Unixx — фото 7" }
+  - { src: "pattaya/resale/unixx-1br-34m-31fl/07.webp", alt: "1 спальня, 34 м² — Unixx — фото 8" }
   - { src: "pattaya/resale/unixx-1br-34m-31fl/09.webp", alt: "1 спальня, 34 м² — Unixx — фото 9" }
   - { src: "pattaya/resale/unixx-1br-34m-31fl/10.webp", alt: "1 спальня, 34 м² — Unixx — фото 10" }
 updated: 2026-11-04

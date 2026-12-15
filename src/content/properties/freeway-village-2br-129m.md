@@ -11,16 +11,16 @@ landSqm: "400 м²"
 furnishing: "Без мебели"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/freeway-village-2br-129m/01.webp", alt: "Вилла 129 м² — Freeway village — фото 1" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/02.webp", alt: "Вилла 129 м² — Freeway village — фото 2" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/03.webp", alt: "Вилла 129 м² — Freeway village — фото 3" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/04.webp", alt: "Вилла 129 м² — Freeway village — фото 4" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/05.webp", alt: "Вилла 129 м² — Freeway village — фото 5" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/06.webp", alt: "Вилла 129 м² — Freeway village — фото 6" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/07.webp", alt: "Вилла 129 м² — Freeway village — фото 7" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/08.webp", alt: "Вилла 129 м² — Freeway village — фото 8" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/09.webp", alt: "Вилла 129 м² — Freeway village — фото 9" }
-  - { src: "pattaya/resale/freeway-village-2br-129m/10.webp", alt: "Вилла 129 м² — Freeway village — фото 10" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/10.webp", alt: "Вилла 129 м² — Freeway village — фото 1" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/01.webp", alt: "Вилла 129 м² — Freeway village — фото 2" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/02.webp", alt: "Вилла 129 м² — Freeway village — фото 3" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/03.webp", alt: "Вилла 129 м² — Freeway village — фото 4" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/04.webp", alt: "Вилла 129 м² — Freeway village — фото 5" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/05.webp", alt: "Вилла 129 м² — Freeway village — фото 6" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/06.webp", alt: "Вилла 129 м² — Freeway village — фото 7" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/07.webp", alt: "Вилла 129 м² — Freeway village — фото 8" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/08.webp", alt: "Вилла 129 м² — Freeway village — фото 9" }
+  - { src: "pattaya/resale/freeway-village-2br-129m/09.webp", alt: "Вилла 129 м² — Freeway village — фото 10" }
   - { src: "pattaya/resale/freeway-village-2br-129m/11.webp", alt: "Вилла 129 м² — Freeway village — фото 11" }
   - { src: "pattaya/resale/freeway-village-2br-129m/12.webp", alt: "Вилла 129 м² — Freeway village — фото 12" }
   - { src: "pattaya/resale/freeway-village-2br-129m/13.webp", alt: "Вилла 129 м² — Freeway village — фото 13" }

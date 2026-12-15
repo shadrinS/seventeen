@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/trio-gems-1br-33m-8fl/01.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 1" }
-  - { src: "pattaya/resale/trio-gems-1br-33m-8fl/02.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 2" }
+  - { src: "pattaya/resale/trio-gems-1br-33m-8fl/02.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 1" }
+  - { src: "pattaya/resale/trio-gems-1br-33m-8fl/01.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 2" }
   - { src: "pattaya/resale/trio-gems-1br-33m-8fl/03.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 3" }
   - { src: "pattaya/resale/trio-gems-1br-33m-8fl/04.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 4" }
   - { src: "pattaya/resale/trio-gems-1br-33m-8fl/05.webp", alt: "1 спальня, 33 м² — Trio Gems — фото 5" }

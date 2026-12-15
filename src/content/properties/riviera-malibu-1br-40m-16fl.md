@@ -13,11 +13,11 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/01.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 1" }
-  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/02.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 2" }
-  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/03.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 3" }
-  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/04.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 4" }
-  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/05.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 5" }
-  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/06.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 6" }
+  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/06.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 1" }
+  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/01.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 2" }
+  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/02.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 3" }
+  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/03.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 4" }
+  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/04.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 5" }
+  - { src: "pattaya/resale/riviera-malibu-1br-40m-16fl/05.webp", alt: "1 спальня, 40 м² — Riviera Malibu — фото 6" }
 updated: 2026-11-04
 ---

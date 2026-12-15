@@ -11,13 +11,13 @@ landSqm: "220 м²"
 furnishing: "Полностью меблирована"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/mountain-village-3br-190m/01.webp", alt: "Вилла 190 м² — Mountain Village — фото 1" }
-  - { src: "pattaya/resale/mountain-village-3br-190m/02.webp", alt: "Вилла 190 м² — Mountain Village — фото 2" }
-  - { src: "pattaya/resale/mountain-village-3br-190m/03.webp", alt: "Вилла 190 м² — Mountain Village — фото 3" }
-  - { src: "pattaya/resale/mountain-village-3br-190m/04.webp", alt: "Вилла 190 м² — Mountain Village — фото 4" }
-  - { src: "pattaya/resale/mountain-village-3br-190m/05.webp", alt: "Вилла 190 м² — Mountain Village — фото 5" }
-  - { src: "pattaya/resale/mountain-village-3br-190m/06.webp", alt: "Вилла 190 м² — Mountain Village — фото 6" }
-  - { src: "pattaya/resale/mountain-village-3br-190m/07.webp", alt: "Вилла 190 м² — Mountain Village — фото 7" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/07.webp", alt: "Вилла 190 м² — Mountain Village — фото 1" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/01.webp", alt: "Вилла 190 м² — Mountain Village — фото 2" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/02.webp", alt: "Вилла 190 м² — Mountain Village — фото 3" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/03.webp", alt: "Вилла 190 м² — Mountain Village — фото 4" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/04.webp", alt: "Вилла 190 м² — Mountain Village — фото 5" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/05.webp", alt: "Вилла 190 м² — Mountain Village — фото 6" }
+  - { src: "pattaya/resale/mountain-village-3br-190m/06.webp", alt: "Вилла 190 м² — Mountain Village — фото 7" }
   - { src: "pattaya/resale/mountain-village-3br-190m/08.webp", alt: "Вилла 190 м² — Mountain Village — фото 8" }
   - { src: "pattaya/resale/mountain-village-3br-190m/09.webp", alt: "Вилла 190 м² — Mountain Village — фото 9" }
   - { src: "pattaya/resale/mountain-village-3br-190m/10.webp", alt: "Вилла 190 м² — Mountain Village — фото 10" }

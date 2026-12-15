@@ -13,12 +13,12 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/01.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 1" }
-  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/02.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 2" }
-  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/03.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 3" }
-  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/04.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 4" }
-  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/05.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 5" }
-  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/06.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 6" }
+  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/06.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 1" }
+  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/01.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 2" }
+  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/02.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 3" }
+  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/03.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 4" }
+  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/04.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 5" }
+  - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/05.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 6" }
   - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/07.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 7" }
   - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/08.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 8" }
   - { src: "pattaya/resale/lunpini-jomtien-1br-23m-20fl/09.webp", alt: "1 спальня, 23 м² — Lunpini Jomtien — фото 9" }

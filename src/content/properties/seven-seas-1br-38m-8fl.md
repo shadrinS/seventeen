@@ -12,9 +12,9 @@ view: "На бассейн"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Платит покупатель"
 images:
-  - { src: "pattaya/resale/seven-seas-1br-38m-8fl/01.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 1" }
-  - { src: "pattaya/resale/seven-seas-1br-38m-8fl/02.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 2" }
-  - { src: "pattaya/resale/seven-seas-1br-38m-8fl/03.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 3" }
+  - { src: "pattaya/resale/seven-seas-1br-38m-8fl/03.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 1" }
+  - { src: "pattaya/resale/seven-seas-1br-38m-8fl/01.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 2" }
+  - { src: "pattaya/resale/seven-seas-1br-38m-8fl/02.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 3" }
   - { src: "pattaya/resale/seven-seas-1br-38m-8fl/04.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 4" }
   - { src: "pattaya/resale/seven-seas-1br-38m-8fl/05.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 5" }
   - { src: "pattaya/resale/seven-seas-1br-38m-8fl/06.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 6" }

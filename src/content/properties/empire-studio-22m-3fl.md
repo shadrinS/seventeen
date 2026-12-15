@@ -13,9 +13,9 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/empire-studio-22m-3fl/01.webp", alt: "Студия, 22 м² — Empire — фото 1" }
-  - { src: "pattaya/resale/empire-studio-22m-3fl/02.webp", alt: "Студия, 22 м² — Empire — фото 2" }
-  - { src: "pattaya/resale/empire-studio-22m-3fl/03.webp", alt: "Студия, 22 м² — Empire — фото 3" }
+  - { src: "pattaya/resale/empire-studio-22m-3fl/03.webp", alt: "Студия, 22 м² — Empire — фото 1" }
+  - { src: "pattaya/resale/empire-studio-22m-3fl/01.webp", alt: "Студия, 22 м² — Empire — фото 2" }
+  - { src: "pattaya/resale/empire-studio-22m-3fl/02.webp", alt: "Студия, 22 м² — Empire — фото 3" }
   - { src: "pattaya/resale/empire-studio-22m-3fl/04.webp", alt: "Студия, 22 м² — Empire — фото 4" }
   - { src: "pattaya/resale/empire-studio-22m-3fl/05.webp", alt: "Студия, 22 м² — Empire — фото 5" }
   - { src: "pattaya/resale/empire-studio-22m-3fl/06.webp", alt: "Студия, 22 м² — Empire — фото 6" }

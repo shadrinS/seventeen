@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/01.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 1" }
-  - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/02.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 2" }
+  - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/02.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 1" }
+  - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/01.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 2" }
   - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/03.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 3" }
   - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/04.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 4" }
   - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/05.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 5" }

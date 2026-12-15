@@ -13,11 +13,11 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/zenith-2br-60m-5fl/01.webp", alt: "2 спальни, 60 м² — Zenith — фото 1" }
-  - { src: "pattaya/resale/zenith-2br-60m-5fl/02.webp", alt: "2 спальни, 60 м² — Zenith — фото 2" }
-  - { src: "pattaya/resale/zenith-2br-60m-5fl/03.webp", alt: "2 спальни, 60 м² — Zenith — фото 3" }
-  - { src: "pattaya/resale/zenith-2br-60m-5fl/04.webp", alt: "2 спальни, 60 м² — Zenith — фото 4" }
-  - { src: "pattaya/resale/zenith-2br-60m-5fl/05.webp", alt: "2 спальни, 60 м² — Zenith — фото 5" }
+  - { src: "pattaya/resale/zenith-2br-60m-5fl/05.webp", alt: "2 спальни, 60 м² — Zenith — фото 1" }
+  - { src: "pattaya/resale/zenith-2br-60m-5fl/01.webp", alt: "2 спальни, 60 м² — Zenith — фото 2" }
+  - { src: "pattaya/resale/zenith-2br-60m-5fl/02.webp", alt: "2 спальни, 60 м² — Zenith — фото 3" }
+  - { src: "pattaya/resale/zenith-2br-60m-5fl/03.webp", alt: "2 спальни, 60 м² — Zenith — фото 4" }
+  - { src: "pattaya/resale/zenith-2br-60m-5fl/04.webp", alt: "2 спальни, 60 м² — Zenith — фото 5" }
   - { src: "pattaya/resale/zenith-2br-60m-5fl/06.webp", alt: "2 спальни, 60 м² — Zenith — фото 6" }
   - { src: "pattaya/resale/zenith-2br-60m-5fl/07.webp", alt: "2 спальни, 60 м² — Zenith — фото 7" }
   - { src: "pattaya/resale/zenith-2br-60m-5fl/08.webp", alt: "2 спальни, 60 м² — Zenith — фото 8" }

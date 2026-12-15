@@ -13,10 +13,10 @@ furnishing: "Полностью меблирована"
 ownership: "Тайская квота"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/copacabana-1br-29m-15fl/01.webp", alt: "1 спальня, 29 м² — Copacabana — фото 1" }
-  - { src: "pattaya/resale/copacabana-1br-29m-15fl/02.webp", alt: "1 спальня, 29 м² — Copacabana — фото 2" }
-  - { src: "pattaya/resale/copacabana-1br-29m-15fl/03.webp", alt: "1 спальня, 29 м² — Copacabana — фото 3" }
-  - { src: "pattaya/resale/copacabana-1br-29m-15fl/04.webp", alt: "1 спальня, 29 м² — Copacabana — фото 4" }
+  - { src: "pattaya/resale/copacabana-1br-29m-15fl/04.webp", alt: "1 спальня, 29 м² — Copacabana — фото 1" }
+  - { src: "pattaya/resale/copacabana-1br-29m-15fl/01.webp", alt: "1 спальня, 29 м² — Copacabana — фото 2" }
+  - { src: "pattaya/resale/copacabana-1br-29m-15fl/02.webp", alt: "1 спальня, 29 м² — Copacabana — фото 3" }
+  - { src: "pattaya/resale/copacabana-1br-29m-15fl/03.webp", alt: "1 спальня, 29 м² — Copacabana — фото 4" }
   - { src: "pattaya/resale/copacabana-1br-29m-15fl/05.webp", alt: "1 спальня, 29 м² — Copacabana — фото 5" }
   - { src: "pattaya/resale/copacabana-1br-29m-15fl/06.webp", alt: "1 спальня, 29 м² — Copacabana — фото 6" }
   - { src: "pattaya/resale/copacabana-1br-29m-15fl/07.webp", alt: "1 спальня, 29 м² — Copacabana — фото 7" }

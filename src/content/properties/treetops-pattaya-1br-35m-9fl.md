@@ -12,13 +12,13 @@ view: "На город"
 ownership: "Тайская квота"
 fees: "Платит покупатель"
 images:
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/01.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 1" }
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/02.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 2" }
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/03.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 3" }
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/04.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 4" }
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/05.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 5" }
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/06.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 6" }
-  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/07.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 7" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/07.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 1" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/01.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 2" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/02.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 3" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/03.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 4" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/04.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 5" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/05.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 6" }
+  - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/06.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 7" }
   - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/08.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 8" }
   - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/09.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 9" }
   - { src: "pattaya/resale/treetops-pattaya-1br-35m-9fl/10.webp", alt: "1 спальня, 35 м² — Treetops Pattaya — фото 10" }

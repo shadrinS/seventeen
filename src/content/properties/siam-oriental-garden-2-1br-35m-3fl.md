@@ -13,12 +13,12 @@ furnishing: "Полностью меблирована"
 ownership: "Тайская квота"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/01.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 1" }
-  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/02.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 2" }
-  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/03.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 3" }
-  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/04.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 4" }
-  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/05.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 5" }
-  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/06.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 6" }
+  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/06.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 1" }
+  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/01.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 2" }
+  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/02.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 3" }
+  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/03.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 4" }
+  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/04.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 5" }
+  - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/05.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 6" }
   - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/07.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 7" }
   - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/08.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 8" }
   - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/09.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 9" }

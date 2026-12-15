@@ -13,10 +13,10 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/01.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 1" }
-  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/02.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 2" }
-  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/03.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 3" }
-  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/04.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 4" }
+  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/04.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 1" }
+  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/01.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 2" }
+  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/02.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 3" }
+  - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/03.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 4" }
   - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/05.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 5" }
   - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/06.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 6" }
   - { src: "pattaya/resale/arom-wongamat-3br-156m-46fl/07.webp", alt: "3 спальни, 156 м² — Arom Wongamat — фото 7" }

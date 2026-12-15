@@ -13,10 +13,10 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/01.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 1" }
-  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/02.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 2" }
-  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/03.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 3" }
-  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/04.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 4" }
+  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/04.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 1" }
+  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/01.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 2" }
+  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/02.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 3" }
+  - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/03.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 4" }
   - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/05.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 5" }
   - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/06.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 6" }
   - { src: "pattaya/resale/riviera-malibu-2br-75m-9fl/07.webp", alt: "2 спальни, 75 м² — Riviera Malibu — фото 7" }

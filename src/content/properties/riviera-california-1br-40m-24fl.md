@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/riviera-california-1br-40m-24fl/01.webp", alt: "1 спальня, 40 м² — Riviera California — фото 1" }
-  - { src: "pattaya/resale/riviera-california-1br-40m-24fl/02.webp", alt: "1 спальня, 40 м² — Riviera California — фото 2" }
+  - { src: "pattaya/resale/riviera-california-1br-40m-24fl/02.webp", alt: "1 спальня, 40 м² — Riviera California — фото 1" }
+  - { src: "pattaya/resale/riviera-california-1br-40m-24fl/01.webp", alt: "1 спальня, 40 м² — Riviera California — фото 2" }
   - { src: "pattaya/resale/riviera-california-1br-40m-24fl/03.webp", alt: "1 спальня, 40 м² — Riviera California — фото 3" }
   - { src: "pattaya/resale/riviera-california-1br-40m-24fl/04.webp", alt: "1 спальня, 40 м² — Riviera California — фото 4" }
   - { src: "pattaya/resale/riviera-california-1br-40m-24fl/05.webp", alt: "1 спальня, 40 м² — Riviera California — фото 5" }

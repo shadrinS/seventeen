@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/01.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 1" }
-  - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/02.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 2" }
+  - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/02.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 1" }
+  - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/01.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 2" }
   - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/03.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 3" }
   - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/04.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 4" }
   - { src: "pattaya/resale/siam-oriental-elegance-1-1br-49m-7fl/05.webp", alt: "1 спальня, 49 м² — Siam Oriental Elegance 1 — фото 5" }

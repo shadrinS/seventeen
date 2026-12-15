@@ -12,14 +12,14 @@ view: "На море"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/01.webp", alt: "1 спальня, 61 м² — One Tower — фото 1" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/02.webp", alt: "1 спальня, 61 м² — One Tower — фото 2" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/03.webp", alt: "1 спальня, 61 м² — One Tower — фото 3" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/04.webp", alt: "1 спальня, 61 м² — One Tower — фото 4" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/05.webp", alt: "1 спальня, 61 м² — One Tower — фото 5" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/06.webp", alt: "1 спальня, 61 м² — One Tower — фото 6" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/07.webp", alt: "1 спальня, 61 м² — One Tower — фото 7" }
-  - { src: "pattaya/resale/one-tower-1br-61m-8fl/08.webp", alt: "1 спальня, 61 м² — One Tower — фото 8" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/08.webp", alt: "1 спальня, 61 м² — One Tower — фото 1" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/01.webp", alt: "1 спальня, 61 м² — One Tower — фото 2" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/02.webp", alt: "1 спальня, 61 м² — One Tower — фото 3" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/03.webp", alt: "1 спальня, 61 м² — One Tower — фото 4" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/04.webp", alt: "1 спальня, 61 м² — One Tower — фото 5" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/05.webp", alt: "1 спальня, 61 м² — One Tower — фото 6" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/06.webp", alt: "1 спальня, 61 м² — One Tower — фото 7" }
+  - { src: "pattaya/resale/one-tower-1br-61m-8fl/07.webp", alt: "1 спальня, 61 м² — One Tower — фото 8" }
   - { src: "pattaya/resale/one-tower-1br-61m-8fl/09.webp", alt: "1 спальня, 61 м² — One Tower — фото 9" }
   - { src: "pattaya/resale/one-tower-1br-61m-8fl/10.webp", alt: "1 спальня, 61 м² — One Tower — фото 10" }
   - { src: "pattaya/resale/one-tower-1br-61m-8fl/11.webp", alt: "1 спальня, 61 м² — One Tower — фото 11" }

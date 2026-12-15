@@ -13,8 +13,8 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/01.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 1" }
-  - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/02.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 2" }
+  - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/02.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 1" }
+  - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/01.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 2" }
   - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/03.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 3" }
   - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/04.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 4" }
   - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/05.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 5" }

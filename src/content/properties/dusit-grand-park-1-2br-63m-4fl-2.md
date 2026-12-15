@@ -12,9 +12,9 @@ view: "На город"
 ownership: "Тайская квота"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/01.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 1" }
-  - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/02.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 2" }
-  - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/03.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 3" }
+  - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/03.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 1" }
+  - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/01.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 2" }
+  - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/02.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 3" }
   - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/04.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 4" }
   - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/05.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 5" }
   - { src: "pattaya/resale/dusit-grand-park-1-2br-63m-4fl-2/06.webp", alt: "2 спальни, 63 м² — Dusit Grand Park 1 — фото 6" }

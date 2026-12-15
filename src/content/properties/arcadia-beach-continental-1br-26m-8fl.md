@@ -13,10 +13,10 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/01.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 1" }
-  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/02.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 2" }
-  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/03.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 3" }
-  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/04.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 4" }
+  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/04.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 1" }
+  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/01.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 2" }
+  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/02.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 3" }
+  - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/03.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 4" }
   - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/05.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 5" }
   - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/06.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 6" }
   - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/07.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 7" }

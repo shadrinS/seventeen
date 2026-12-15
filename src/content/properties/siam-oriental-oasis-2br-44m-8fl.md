@@ -13,8 +13,8 @@ furnishing: "Новая мебель"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
 images:
-  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/01.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 1" }
-  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/02.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 2" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/02.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 1" }
+  - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/01.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 2" }
   - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/03.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 3" }
   - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/04.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 4" }
   - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/05.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 5" }

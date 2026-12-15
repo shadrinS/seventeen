@@ -13,10 +13,10 @@ furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
 images:
-  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/01.webp", alt: "Студия, 26 м² — Nam Talay — фото 1" }
-  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/02.webp", alt: "Студия, 26 м² — Nam Talay — фото 2" }
-  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/03.webp", alt: "Студия, 26 м² — Nam Talay — фото 3" }
-  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/04.webp", alt: "Студия, 26 м² — Nam Talay — фото 4" }
+  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/04.webp", alt: "Студия, 26 м² — Nam Talay — фото 1" }
+  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/01.webp", alt: "Студия, 26 м² — Nam Talay — фото 2" }
+  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/02.webp", alt: "Студия, 26 м² — Nam Talay — фото 3" }
+  - { src: "pattaya/resale/nam-talay-studio-26m-11fl/03.webp", alt: "Студия, 26 м² — Nam Talay — фото 4" }
   - { src: "pattaya/resale/nam-talay-studio-26m-11fl/05.webp", alt: "Студия, 26 м² — Nam Talay — фото 5" }
   - { src: "pattaya/resale/nam-talay-studio-26m-11fl/06.webp", alt: "Студия, 26 м² — Nam Talay — фото 6" }
 updated: 2026-11-04
