@@ -21,6 +21,3 @@ images:
   - { src: "pattaya/resale/dusit-grand-park-2-studio-26m-8fl/07.webp", alt: "Студия, 26 м² — Dusit Grand Park 2 — фото 7" }
 updated: 2026-11-02
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

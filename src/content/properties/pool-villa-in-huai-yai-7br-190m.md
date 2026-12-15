@@ -48,6 +48,3 @@ images:
   - { src: "pattaya/resale/pool-villa-in-huai-yai-7br-190m/35.webp", alt: "Вилла 190 м² — Pool villa in Huai Yai — фото 35" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем дом вживую или по видеосвязи и проверим документы перед сделкой.

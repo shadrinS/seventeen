@@ -24,6 +24,3 @@ images:
   - { src: "pattaya/resale/harmonia-city-garden-studio-20m-6fl/09.webp", alt: "Студия, 20 м² — Harmonia City Garden — фото 9" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

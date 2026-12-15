@@ -35,6 +35,3 @@ images:
   - { src: "pattaya/resale/riviera-ocean-drive-2br-86m-40fl/20.webp", alt: "2 спальни, 86 м² — Riviera Ocean Drive — фото 20" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

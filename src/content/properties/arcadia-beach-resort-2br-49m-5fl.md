@@ -31,6 +31,3 @@ images:
   - { src: "pattaya/resale/arcadia-beach-resort-2br-49m-5fl/16.webp", alt: "2 спальни, 49 м² — Arcadia Beach Resort — фото 16" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

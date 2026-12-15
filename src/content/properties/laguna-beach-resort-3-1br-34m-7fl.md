@@ -24,6 +24,3 @@ images:
   - { src: "pattaya/resale/laguna-beach-resort-3-1br-34m-7fl/09.webp", alt: "1 спальня, 34 м² — Laguna Beach Resort 3 — фото 9" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

@@ -26,6 +26,3 @@ images:
   - { src: "pattaya/resale/siam-oriental-oasis-2br-44m-8fl/11.webp", alt: "2 спальни, 44 м² — Siam Oriental Oasis — фото 11" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

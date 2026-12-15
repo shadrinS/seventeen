@@ -23,6 +23,3 @@ images:
   - { src: "pattaya/resale/seven-seas-cote-d-azur-1br-32m-7fl/08.webp", alt: "1 спальня, 32 м² — Seven Seas Cote D'Azur — фото 8" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

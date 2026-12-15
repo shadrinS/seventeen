@@ -29,6 +29,3 @@ images:
   - { src: "pattaya/resale/harmonia-city-garden-1br-26-5m-8fl/14.webp", alt: "1 спальня, 26.5 м² — Harmonia City Garden — фото 14" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

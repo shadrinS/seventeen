@@ -44,6 +44,3 @@ images:
   - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/31.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 31" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем дом вживую или по видеосвязи и проверим документы перед сделкой.

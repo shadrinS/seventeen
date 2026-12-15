@@ -23,6 +23,3 @@ images:
   - { src: "pattaya/resale/city-garden-olympus-2br-54m-8fl/08.webp", alt: "2 спальни, 54 м² — City Garden Olympus — фото 8" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

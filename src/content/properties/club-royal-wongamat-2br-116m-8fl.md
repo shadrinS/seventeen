@@ -41,6 +41,3 @@ images:
   - { src: "pattaya/resale/club-royal-wongamat-2br-116m-8fl/26.webp", alt: "2 спальни, 116 м² — Club Royal Wongamat — фото 26" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

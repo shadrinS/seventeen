@@ -39,6 +39,3 @@ images:
   - { src: "pattaya/resale/the-saint-senate-residence-1br-49m-3fl/24.webp", alt: "1 спальня, 49 м² — The Saint Senate Residence — фото 24" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

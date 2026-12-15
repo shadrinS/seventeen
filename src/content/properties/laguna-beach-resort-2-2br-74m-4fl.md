@@ -35,6 +35,3 @@ images:
   - { src: "pattaya/resale/laguna-beach-resort-2-2br-74m-4fl/21.webp", alt: "2 спальни, 74 м² — Laguna Beach Resort 2 — фото 21" }
 updated: 2026-11-02
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

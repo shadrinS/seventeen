@@ -23,6 +23,3 @@ images:
   - { src: "pattaya/resale/dusit-grand-condo-view-1br-45m-26fl-2/09.webp", alt: "1 спальня, 45 м² — Dusit Grand Condo View — фото 9" }
 updated: 2026-11-02
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

@@ -22,6 +22,3 @@ images:
   - { src: "pattaya/resale/angket-hip-residence-studio-36m-11fl/07.webp", alt: "Студия, 36 м² — Angket Hip Residence — фото 7" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

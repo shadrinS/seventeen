@@ -32,6 +32,3 @@ images:
   - { src: "pattaya/resale/siam-oriental-oasis-studio-26-95m-2fl/17.webp", alt: "Студия, 26.95 м² — Siam Oriental Oasis — фото 17" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

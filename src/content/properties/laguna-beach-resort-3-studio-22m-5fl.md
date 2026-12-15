@@ -25,6 +25,3 @@ images:
   - { src: "pattaya/resale/laguna-beach-resort-3-studio-22m-5fl/10.webp", alt: "Студия, 22 м² — Laguna Beach Resort 3 — фото 10" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

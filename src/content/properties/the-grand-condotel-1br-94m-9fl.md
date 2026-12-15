@@ -30,6 +30,3 @@ images:
   - { src: "pattaya/resale/the-grand-condotel-1br-94m-9fl/15.webp", alt: "1 спальня, 94 м² — The Grand Condotel — фото 15" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

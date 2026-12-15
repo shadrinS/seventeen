@@ -26,6 +26,3 @@ images:
   - { src: "pattaya/resale/jomtien-plaza-condotel-2br-126m-20fl/11.webp", alt: "2 спальни, 126 м² — Jomtien Plaza Condotel — фото 11" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

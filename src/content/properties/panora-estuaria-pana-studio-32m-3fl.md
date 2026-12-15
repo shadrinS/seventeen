@@ -27,6 +27,3 @@ images:
   - { src: "pattaya/resale/panora-estuaria-pana-studio-32m-3fl/12.webp", alt: "Студия, 32 м² — Panora Estuaria Pana — фото 12" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

@@ -46,6 +46,3 @@ images:
   - { src: "pattaya/resale/sunshine-beach-condotel-studio-58m-26fl-2/32.webp", alt: "Студия, 58 м² — Sunshine Beach Condotel — фото 32" }
 updated: 2026-11-02
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

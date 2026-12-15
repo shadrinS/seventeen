@@ -27,6 +27,3 @@ images:
   - { src: "pattaya/resale/siam-oriental-dream-studio-25-2m-5fl/12.webp", alt: "Студия, 25.2 м² — Siam Oriental Dream — фото 12" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

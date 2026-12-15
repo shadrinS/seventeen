@@ -28,6 +28,3 @@ images:
   - { src: "pattaya/resale/riviera-jomtien-studio-28m-27fl/13.webp", alt: "Студия, 28 м² — Riviera Jomtien — фото 13" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

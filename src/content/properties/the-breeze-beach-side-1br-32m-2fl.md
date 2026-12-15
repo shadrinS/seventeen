@@ -25,6 +25,3 @@ images:
   - { src: "pattaya/resale/the-breeze-beach-side-1br-32m-2fl/10.webp", alt: "1 спальня, 32 м² — The Breeze Beach Side — фото 10" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

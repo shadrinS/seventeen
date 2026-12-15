@@ -33,6 +33,3 @@ images:
   - { src: "pattaya/resale/arcadia-beach-continental-1br-26m-8fl/18.webp", alt: "1 спальня, 26 м² — Arcadia Beach Continental — фото 18" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

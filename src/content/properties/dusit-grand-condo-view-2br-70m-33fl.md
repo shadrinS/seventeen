@@ -44,6 +44,3 @@ images:
   - { src: "pattaya/resale/dusit-grand-condo-view-2br-70m-33fl/29.webp", alt: "2 спальни, 70 м² — Dusit Grand Condo View — фото 29" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

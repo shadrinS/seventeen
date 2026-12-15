@@ -29,6 +29,3 @@ images:
   - { src: "pattaya/resale/seven-seas-resort-jomtien-2br-72m-6fl/14.webp", alt: "2 спальни, 72 м² — Seven Seas Resort Jomtien — фото 14" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

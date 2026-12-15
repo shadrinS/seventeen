@@ -38,6 +38,3 @@ images:
   - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/23.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 23" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

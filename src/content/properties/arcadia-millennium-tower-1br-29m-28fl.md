@@ -27,6 +27,3 @@ images:
   - { src: "pattaya/resale/arcadia-millennium-tower-1br-29m-28fl/12.webp", alt: "1 спальня, 29 м² — Arcadia Millennium Tower — фото 12" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

@@ -28,6 +28,3 @@ images:
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-23fl/13.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 13" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

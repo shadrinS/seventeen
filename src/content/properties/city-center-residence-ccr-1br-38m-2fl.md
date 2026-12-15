@@ -23,6 +23,3 @@ images:
   - { src: "pattaya/resale/city-center-residence-ccr-1br-38m-2fl/08.webp", alt: "1 спальня, 38 м² — City Center Residence CCR — фото 8" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

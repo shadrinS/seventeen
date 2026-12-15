@@ -25,6 +25,3 @@ images:
   - { src: "pattaya/resale/jomtien-beach-condo-studio-27m-27fl/10.webp", alt: "Студия, 27 м² — Jomtien Beach Condo — фото 10" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

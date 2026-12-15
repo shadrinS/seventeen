@@ -34,6 +34,3 @@ images:
   - { src: "pattaya/resale/siam-oriental-garden-2-1br-35m-3fl/19.webp", alt: "1 спальня, 35 м² — Siam Oriental Garden 2 — фото 19" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

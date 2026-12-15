@@ -24,6 +24,3 @@ images:
   - { src: "pattaya/resale/serenity-wongamat-1br-31m-2fl/09.webp", alt: "1 спальня, 31 м² — Serenity Wongamat — фото 9" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.

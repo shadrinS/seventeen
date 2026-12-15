@@ -27,6 +27,3 @@ images:
   - { src: "pattaya/resale/mountain-village-3br-190m/14.webp", alt: "Вилла 190 м² — Mountain Village — фото 14" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем дом вживую или по видеосвязи и проверим документы перед сделкой.

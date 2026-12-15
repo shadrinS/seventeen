@@ -33,6 +33,3 @@ images:
   - { src: "pattaya/resale/baan-dusit-pattaya-hill-5-5br-164m/20.webp", alt: "Вилла 164 м² — Baan Dusit Pattaya Hill 5 — фото 20" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем дом вживую или по видеосвязи и проверим документы перед сделкой.

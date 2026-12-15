@@ -14,6 +14,7 @@ export async function getStaticPaths() {
 const { property } = Astro.props as { property: Property };
 const p = property.data;
 const { Content } = await render(property);
+const hasText = Boolean(property.body?.trim()) || p.features.length > 0;
 const c = CITIES[p.city];
 const t = PROPERTY_TYPES[p.type];
 const site = Astro.site!.href.replace(/\/$/, '');
@@ -94,8 +95,8 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
       )}
     </section>
 
-    <div class="layout section">
-      <article class="prose">
+    <div class:list={['layout section', { 'layout--solo': !hasText }]}>
+      {hasText && <article class="prose">
         <Content />
         {p.features.length > 0 && (
           <>
@@ -103,7 +104,7 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
             <ul>{p.features.map((f) => <li>{f}</li>)}</ul>
           </>
         )}
-      </article>
+      </article>}
       <aside class="facts">
         <dl>
           {facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
@@ -164,5 +165,6 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
   .facts dt { color: var(--muted); }
   .facts dd { margin: 0; font-weight: 700; text-align: right; }
   .facts__note { font-size: 14px; }
+  .layout--solo { grid-template-columns: minmax(0, 560px); }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .facts { position: static; } }
 </style>

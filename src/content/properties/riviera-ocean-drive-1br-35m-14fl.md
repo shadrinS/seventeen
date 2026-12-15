@@ -32,6 +32,3 @@ images:
   - { src: "pattaya/resale/riviera-ocean-drive-1br-35m-14fl/17.webp", alt: "1 спальня, 35 м² — Riviera Ocean Drive — фото 17" }
 updated: 2026-11-04
 ---
-
-
-Пришлём больше фото и видео, покажем квартиру вживую или по видеосвязи и проверим документы перед сделкой.
