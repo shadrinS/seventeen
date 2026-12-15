@@ -1,7 +1,8 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { MEDIA_URL } from '../config';
 
-const showDrafts = import.meta.env.DEV;
+// SHOW_DRAFTS=1 — показать черновики в сборке (для предпросмотра)
+const showDrafts = import.meta.env.DEV || process.env.SHOW_DRAFTS === '1';
 
 export async function getProperties() {
   const all = await getCollection('properties', ({ data }) => showDrafts || !data.draft);
