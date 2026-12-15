@@ -12,6 +12,7 @@ view: "На море/город"
 furnishing: "Полностью меблирована"
 ownership: "Тайская квота"
 fees: "Пополам с продавцом"
+featured: true
 images:
   - { src: "pattaya/resale/riviera-ocean-drive-1br-35m-14fl/12.webp", alt: "1 спальня, 35 м² — Riviera Ocean Drive — фото 1" }
   - { src: "pattaya/resale/riviera-ocean-drive-1br-35m-14fl/01.webp", alt: "1 спальня, 35 м² — Riviera Ocean Drive — фото 2" }

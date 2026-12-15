@@ -12,6 +12,7 @@ view: "На море"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
+featured: true
 images:
   - { src: "pattaya/resale/dusit-grand-condo-view-2br-52m-16fl/05.webp", alt: "2 спальни, 52 м² — Dusit Grand Condo View — фото 1" }
   - { src: "pattaya/resale/dusit-grand-condo-view-2br-52m-16fl/01.webp", alt: "2 спальни, 52 м² — Dusit Grand Condo View — фото 2" }

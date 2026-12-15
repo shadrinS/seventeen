@@ -12,6 +12,7 @@ view: "На море"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
+featured: true
 images:
   - { src: "pattaya/resale/markland-studio-45m-11fl/07.webp", alt: "Студия, 45 м² — Markland — фото 1" }
   - { src: "pattaya/resale/markland-studio-45m-11fl/01.webp", alt: "Студия, 45 м² — Markland — фото 2" }

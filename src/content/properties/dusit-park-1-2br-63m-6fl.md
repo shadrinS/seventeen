@@ -12,6 +12,7 @@ view: "На бассейн"
 furnishing: "Меблирована, с ремонтом"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Пополам с продавцом"
+featured: true
 images:
   - { src: "pattaya/resale/dusit-park-1-2br-63m-6fl/04.webp", alt: "2 спальни, 63 м² — Dusit Park 1 — фото 1" }
   - { src: "pattaya/resale/dusit-park-1-2br-63m-6fl/01.webp", alt: "2 спальни, 63 м² — Dusit Park 1 — фото 2" }

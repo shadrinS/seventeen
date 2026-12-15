@@ -12,6 +12,7 @@ view: "На море"
 furnishing: "Полностью меблирована"
 ownership: "Иностранная квота (фрихолд)"
 fees: "Покупатель"
+featured: true
 images:
   - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/01.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 1" }
   - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/02.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 2" }

@@ -12,6 +12,7 @@ view: "На сад"
 furnishing: "Полностью меблирована"
 ownership: "Тайская квота"
 fees: "Покупатель"
+featured: true
 images:
   - { src: "pattaya/resale/the-saint-senate-residence-1br-49m-3fl/16.webp", alt: "1 спальня, 49 м² — The Saint Senate Residence — фото 1" }
   - { src: "pattaya/resale/the-saint-senate-residence-1br-49m-3fl/01.webp", alt: "1 спальня, 49 м² — The Saint Senate Residence — фото 2" }

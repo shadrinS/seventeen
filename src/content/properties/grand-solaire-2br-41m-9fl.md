@@ -12,6 +12,7 @@ view: "На город"
 furnishing: "Новая мебель"
 ownership: "Иностранная квота (фрихолд)"
 fees: "2% контракт — покупатель"
+featured: true
 images:
   - { src: "pattaya/resale/grand-solaire-2br-41m-9fl/05.webp", alt: "2 спальни, 41 м² — Grand Solaire — фото 1" }
   - { src: "pattaya/resale/grand-solaire-2br-41m-9fl/01.webp", alt: "2 спальни, 41 м² — Grand Solaire — фото 2" }

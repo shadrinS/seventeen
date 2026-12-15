@@ -10,6 +10,7 @@ areaSqm: "150 м²"
 landSqm: "253 м²"
 furnishing: "Полностью меблирована"
 fees: "Пополам с продавцом"
+featured: true
 images:
   - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/29.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 1" }
   - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/01.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 2" }

@@ -2,7 +2,7 @@
 title: "1 спальня, 34 м² — Seven Seas Cote D'Azur"
 city: pattaya
 type: vtorichnyy-rynok
-district: "На Джомтьен"
+district: "Джомтьен"
 summary: "Квартира, 1 спальня площадью 34 м² на 2-м этаже в Seven Seas Cote D'Azur, На Джомтьен. Вид: бассейн. Полностью меблирована."
 priceTHB: 2110000
 bedrooms: "1 спальня"

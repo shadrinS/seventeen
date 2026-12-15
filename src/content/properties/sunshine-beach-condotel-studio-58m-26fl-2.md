@@ -2,7 +2,7 @@
 title: "Студия, 58 м² — Sunshine Beach Condotel"
 city: pattaya
 type: vtorichnyy-rynok
-district: "На Джомтьен"
+district: "Джомтьен"
 summary: "Студия площадью 58 м² на 26-м этаже в Sunshine Beach Condotel, На Джомтьен. Вид: море."
 priceTHB: 3240000
 bedrooms: "Студия"

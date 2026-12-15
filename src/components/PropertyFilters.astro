@@ -20,7 +20,7 @@ const thb = new Intl.NumberFormat('ru-RU');
   </label>
   <label class="check"><input type="checkbox" name="sea" /> Вид на море</label>
   <label>Сортировка
-    <select name="sort"><option value="">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="area">По площади</option></select>
+    <select name="sort"><option value="">Рекомендуемые</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="area">По площади</option></select>
   </label>
   <p class="filters__count" aria-live="polite">Найдено: <span data-count>{items.length}</span></p>
 </form>
@@ -31,6 +31,7 @@ const thb = new Intl.NumberFormat('ru-RU');
   const grid = document.querySelector<HTMLElement>('.grid-3');
   if (form && grid) {
     const cards = Array.from(grid.querySelectorAll<HTMLElement>('[data-card]'));
+    cards.forEach((c, i) => (c.dataset.rank = String(i)));
     const count = form.querySelector('[data-count]')!;
     const empty = document.querySelector<HTMLElement>('[data-empty]')!;
     const apply = () => {
@@ -42,7 +43,7 @@ const thb = new Intl.NumberFormat('ru-RU');
           && (Number(c.dataset.price) || 0) <= max && (!sea || /мор/i.test(c.dataset.view ?? ''));
         c.hidden = !ok; if (ok) shown++;
       }
-      const key = sort === 'area' ? 'area' : 'price';
+      const key = sort === 'area' ? 'area' : sort ? 'price' : 'rank';
       const dir = sort === 'desc' || sort === 'area' ? -1 : 1;
       cards.sort((a, b) => dir * ((Number(a.dataset[key]) || 0) - (Number(b.dataset[key]) || 0))).forEach((c) => grid.appendChild(c));
       count.textContent = String(shown);
