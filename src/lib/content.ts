@@ -10,11 +10,14 @@ export async function getProperties() {
 }
 
 const POPULAR = ['Пратамнак', 'Вонгамат', 'Джомтьен'];
+/** Комплексы, которые Степан попросил не показывать вверху списка. */
+const LOWER = ['Copacabana Coral Reef', 'Grand Solaire'];
 /** Оценка «рекомендуемых»: фото, вид на море, популярный район, средняя цена. */
 function score({ data: p }: Property) {
   const price = p.priceTHB ?? p.priceFromTHB ?? 0;
   let s = 0;
   if (p.featured) s += 100;
+  if (LOWER.some((c) => p.title.includes(c))) s -= 8;
   s += p.images.length ? 4 + Math.min(p.images.length, 15) / 5 : -50;
   if (/мор/i.test(p.view ?? '')) s += 2;
   if (POPULAR.some((d) => p.district.includes(d))) s += 1.5;
