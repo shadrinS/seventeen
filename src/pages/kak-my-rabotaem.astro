@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Steps from '../components/Steps.astro';
+import ContactBlock from '../components/ContactBlock.astro';
+---
+<Base title="Как мы работаем" description="Как Seventeen ведёт сделку с недвижимостью в Таиланде: знакомство, подбор, проверка, сделка и ключи. Лично или дистанционно.">
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Услуги', href: '/uslugi/' }, { label: 'Как мы работаем' }]} />
+    <header class="page-head">
+      <h1>Как мы работаем</h1>
+      <p class="lead">Работаем с каждым клиентом индивидуально: вас ведёт один брокер, от первого разговора до ключей. Всё можно сделать лично или дистанционно.</p>
+    </header>
+  </div>
+  <Steps title="Четыре шага до ключей" />
+  <div class="wrap section principles">
+    <h2 class="h2">Наши принципы</h2>
+    <div class="grid">
+      <div><h3>Честные цифры</h3><p>Считаем доходность и расходы без рекламных обещаний и говорим о рисках до оплаты, а не после.</p></div>
+      <div><h3>Мы на вашей стороне</h3><p>Советуем проекты, которые сами бы купили, и отговариваем, если объект не подходит под вашу задачу.</p></div>
+      <div><h3>Всегда на связи</h3><p>Отвечаем на русском в удобном мессенджере и остаёмся на связи после покупки.</p></div>
+    </div>
+  </div>
+  <ContactBlock />
+</Base>
+<style>
+  .principles { padding-top: 96px; display: flex; flex-direction: column; gap: 36px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 24px; }
+  .grid div { display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 2px solid var(--ink); color: var(--ink-2); }
+  .grid h3 { font-size: 20px; color: var(--ink); }
+</style>

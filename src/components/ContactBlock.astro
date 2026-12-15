@@ -1,0 +1,26 @@
+---
+import { CONTACTS } from '../config';
+interface Props { title?: string; text?: string }
+const { title = 'Расскажите, что ищете, — пришлём подборку', text = 'Напишите в удобный мессенджер. Ответим на русском.' } = Astro.props;
+const wa = CONTACTS.whatsapp || '/kontakty/';
+const tg = CONTACTS.telegram || '/kontakty/';
+---
+<section class="dark" id="contact">
+  <div class="wrap contact">
+    <div class="contact__num" aria-hidden="true">17</div>
+    <div class="contact__body">
+      <h2 class="h2">{title}</h2>
+      <p class="contact__text">{text}</p>
+      <div class="btns">
+        <a href={wa} class="btn btn--light" rel={CONTACTS.whatsapp ? 'noopener' : undefined}>WhatsApp</a>
+        <a href={tg} class="btn btn--ghost-light" rel={CONTACTS.telegram ? 'noopener' : undefined}>Telegram</a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .contact { padding-top: 80px; padding-bottom: 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 64px; }
+  .contact__num { font-family: var(--display); font-size: clamp(110px, 15vw, 210px); font-weight: 700; line-height: 0.9; color: var(--accent); }
+  .contact__body { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+  .contact__text { font-size: 18px; color: var(--dark-muted); }
+</style>

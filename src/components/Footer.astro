@@ -1,0 +1,44 @@
+---
+import { SITE, CONTACTS, NAV } from '../config';
+import Logo from './Logo.astro';
+const year = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="wrap footer__top">
+    <div class="footer__brand">
+      <Logo />
+      <p class="muted">{SITE.tagline}. Работаем с каждым клиентом индивидуально, в том числе дистанционно.</p>
+    </div>
+    {NAV.filter((n) => n.children).map((n) => (
+      <div class="footer__col">
+        <a href={n.href} class="footer__head">{n.label}</a>
+        {n.children!.filter((c) => !c.strong).map((c) => <a href={c.href}>{c.label}</a>)}
+      </div>
+    ))}
+    <div class="footer__col">
+      <a href="/gaidy/" class="footer__head">Гайды</a>
+      <a href="/o-nas/">О нас</a>
+      <a href="/kak-my-rabotaem/">Как мы работаем</a>
+      <a href="/kontakty/">Контакты</a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© {year} {SITE.legalName} · {CONTACTS.address}</span>
+    <span>
+      {CONTACTS.phone && <a href={`tel:${CONTACTS.phone.replace(/\s/g, '')}`}>{CONTACTS.phone}</a>}
+      {CONTACTS.phone && CONTACTS.email && ' · '}
+      {CONTACTS.email && <a href={`mailto:${CONTACTS.email}`}>{CONTACTS.email}</a>}
+    </span>
+  </div>
+</footer>
+<style>
+  .footer { border-top: 1px solid var(--line); margin-top: 0; }
+  .footer__top { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 32px; padding-top: 56px; padding-bottom: 40px; }
+  .footer__brand { display: flex; flex-direction: column; gap: 12px; max-width: 320px; font-size: 15px; }
+  .footer__col { display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
+  .footer__col a { color: var(--ink-2); }
+  .footer__col a:hover { color: var(--ink); }
+  .footer__col .footer__head { font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+  .footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-top: 24px; padding-bottom: 28px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line-soft); }
+  @media (max-width: 900px) { .footer__top { grid-template-columns: 1fr 1fr; } .footer__brand { grid-column: 1 / -1; } }
+</style>

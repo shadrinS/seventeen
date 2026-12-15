@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+import Seo from '../components/Seo.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE, CONTACTS } from '../config';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown>[];
+}
+const props = Astro.props;
+const site = Astro.site!.href.replace(/\/$/, '');
+
+// Карточка агентства для поисковиков — на каждой странице.
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'RealEstateAgent',
+  '@id': `${site}/#agency`,
+  name: SITE.name,
+  legalName: SITE.legalName,
+  url: `${site}/`,
+  logo: `${site}/favicon.svg`,
+  description: SITE.description,
+  areaServed: [
+    { '@type': 'City', name: 'Pattaya' },
+    { '@type': 'City', name: 'Bangkok' },
+  ],
+  address: { '@type': 'PostalAddress', addressLocality: 'Pattaya', addressCountry: 'TH' },
+  knowsLanguage: ['ru', 'en'],
+  ...(CONTACTS.phone ? { telephone: CONTACTS.phone } : {}),
+  ...(CONTACTS.email ? { email: CONTACTS.email } : {}),
+  sameAs: [CONTACTS.telegram, CONTACTS.whatsapp].filter(Boolean),
+};
+---
+<!doctype html>
+<html lang={SITE.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta name="theme-color" content="#F5F5F3" />
+    <Seo {...props} jsonLd={[organization, ...(props.jsonLd ?? [])]} />
+  </head>
+  <body>
+    <a class="visually-hidden" href="#main">Перейти к содержанию</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Страница не найдена" description="Такой страницы нет на сайте Seventeen." noindex>
+  <section class="wrap page-head nf">
+    <div class="nf__num" aria-hidden="true">404</div>
+    <h1>Такой страницы нет</h1>
+    <p class="lead">Возможно, объект уже продан или ссылка устарела. Начните с главной или напишите нам.</p>
+    <div class="btns"><a href="/" class="btn">На главную</a><a href="/kontakty/" class="btn btn--ghost">Написать нам</a></div>
+  </section>
+</Base>
+<style>
+  .nf { padding-bottom: 120px; }
+  .nf__num { font-family: var(--display); font-size: clamp(90px, 14vw, 180px); font-weight: 700; line-height: 0.9; color: var(--accent); }
+</style>

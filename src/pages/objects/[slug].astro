@@ -1,0 +1,109 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Picture from '../../components/Picture.astro';
+import ContactBlock from '../../components/ContactBlock.astro';
+import { CITIES, PROPERTY_TYPES, CONTACTS } from '../../config';
+import { getProperties, formatPrice, mediaUrl, type Property } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const all = await getProperties();
+  return all.map((property) => ({ params: { slug: property.id }, props: { property } }));
+}
+const { property } = Astro.props as { property: Property };
+const p = property.data;
+const { Content } = await render(property);
+const c = CITIES[p.city];
+const t = PROPERTY_TYPES[p.type];
+const site = Astro.site!.href.replace(/\/$/, '');
+const url = `${site}/objects/${property.id}/`;
+const images = p.images.map((i) => ({ ...i, url: mediaUrl(i.src) })).filter((i) => i.url);
+
+const facts = [
+  ['Цена', formatPrice(p)],
+  ['Район', p.district],
+  ['Тип', t.one],
+  ['Сдача', p.completion],
+  ['Застройщик', p.developer],
+  ['Планировки', p.units],
+  ['Площадь', p.areaSqm],
+  ['До пляжа', p.toBeach],
+  ['Собственность', p.ownership],
+].filter(([, v]) => v) as [string, string][];
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'RealEstateListing',
+  name: p.title,
+  description: p.summary,
+  url,
+  ...(p.updated ? { dateModified: p.updated.toISOString().slice(0, 10) } : {}),
+  ...(images.length ? { image: images.map((i) => i.url) } : {}),
+  provider: { '@id': `${site}/#agency` },
+  about: {
+    '@type': p.type === 'doma-i-villy' ? 'SingleFamilyResidence' : 'Apartment',
+    name: p.title,
+    address: { '@type': 'PostalAddress', addressLocality: p.city === 'pattaya' ? 'Pattaya' : 'Bangkok', addressRegion: p.district, addressCountry: 'TH' },
+  },
+  ...(p.priceFromTHB
+    ? { offers: { '@type': 'Offer', price: p.priceFromTHB, priceCurrency: 'THB', availability: 'https://schema.org/InStock', url } }
+    : {}),
+};
+const waText = encodeURIComponent(`Здравствуйте! Интересует ${p.title} (${c.name}).`);
+const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kontakty/';
+---
+<Base title={`${p.title} — ${t.one.toLowerCase()} ${c.in}`} description={p.summary} image={images[0]?.url} jsonLd={[ld]} noindex={p.draft}>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: c.name, href: `/${p.city}/` }, { label: t.name, href: `/${p.city}/${p.type}/` }, { label: p.title }]} />
+    <header class="page-head">
+      <div class="eyebrow">{c.name} · {p.district}</div>
+      <h1>{p.title}</h1>
+      <p class="lead">{p.summary}</p>
+    </header>
+
+    <section class="gallery section" aria-label="Фотографии">
+      {images.length ? (
+        images.slice(0, 5).map((img, i) => <Picture class={i === 0 ? 'gallery__main' : ''} src={img.src} alt={img.alt} ratio={i === 0 ? '4 / 3' : '1 / 1'} eager={i === 0} />)
+      ) : (
+        <Picture class="gallery__main" alt={p.title} label="Фото объекта" ratio="16 / 9" />
+      )}
+    </section>
+
+    <div class="layout section">
+      <article class="prose">
+        <Content />
+        {p.features.length > 0 && (
+          <>
+            <h2>Что есть в проекте</h2>
+            <ul>{p.features.map((f) => <li>{f}</li>)}</ul>
+          </>
+        )}
+      </article>
+      <aside class="facts">
+        <dl>
+          {facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
+        </dl>
+        <a href={waHref} class="btn">Узнать подробности</a>
+        <p class="muted facts__note">Пришлём планировки, актуальные цены и покажем объект по видео.</p>
+      </aside>
+    </div>
+  </div>
+  <ContactBlock />
+</Base>
+<style>
+  .gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; }
+  .gallery :global(.gallery__main) { grid-column: 1 / -1; }
+  @media (min-width: 900px) {
+    .gallery:has(> :nth-child(3)) :global(.gallery__main) { grid-column: 1; grid-row: span 2; }
+    .gallery:has(> :nth-child(3)) { grid-template-columns: 2fr 1fr 1fr; }
+  }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 48px; align-items: start; }
+  .facts { position: sticky; top: 24px; background: var(--surface); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+  .facts dl { margin: 0; display: flex; flex-direction: column; }
+  .facts dl div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line-soft); }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 700; text-align: right; }
+  .facts__note { font-size: 14px; }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .facts { position: static; } }
+</style>

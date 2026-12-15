@@ -1,0 +1,18 @@
+---
+import PropertyCard from './PropertyCard.astro';
+import type { Property } from '../lib/content';
+interface Props { items: Property[]; emptyText?: string }
+const { items, emptyText = 'Сейчас готовим подборку для этого раздела. Напишите нам — пришлём актуальные варианты лично.' } = Astro.props;
+---
+{items.length ? (
+  <div class="grid-3">{items.map((p) => <PropertyCard property={p} />)}</div>
+) : (
+  <div class="empty">
+    <p>{emptyText}</p>
+    <a href="/kontakty/" class="btn">Получить подборку</a>
+  </div>
+)}
+<style>
+  .empty { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; padding: 32px; background: var(--surface); border-radius: var(--radius); font-size: 18px; color: var(--ink-2); }
+  .empty p { max-width: 620px; }
+</style>

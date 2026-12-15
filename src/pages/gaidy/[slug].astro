@@ -1,0 +1,59 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ContactBlock from '../../components/ContactBlock.astro';
+import { getGuides, formatDate, mediaUrl, type Guide } from '../../lib/content';
+import { SITE } from '../../config';
+
+export async function getStaticPaths() {
+  const all = await getGuides();
+  return all.map((guide) => ({ params: { slug: guide.id }, props: { guide } }));
+}
+const { guide } = Astro.props as { guide: Guide };
+const g = guide.data;
+const { Content, headings } = await render(guide);
+const site = Astro.site!.href.replace(/\/$/, '');
+const cover = g.cover ? mediaUrl(g.cover.src) : undefined;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: g.title,
+  description: g.description,
+  datePublished: g.published.toISOString().slice(0, 10),
+  dateModified: (g.updated ?? g.published).toISOString().slice(0, 10),
+  inLanguage: 'ru',
+  mainEntityOfPage: `${site}/gaidy/${guide.id}/`,
+  author: { '@type': 'Organization', name: SITE.name, url: `${site}/` },
+  publisher: { '@id': `${site}/#agency` },
+  ...(cover ? { image: cover } : {}),
+};
+const toc = headings.filter((h) => h.depth === 2);
+---
+<Base title={g.title} description={g.description} type="article" image={cover} jsonLd={[ld]} noindex={g.draft}>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Гайды', href: '/gaidy/' }, { label: g.title }]} />
+    <header class="page-head">
+      <div class="eyebrow">{formatDate(g.published)}{g.updated && ` · обновлено ${formatDate(g.updated)}`}</div>
+      <h1>{g.title}</h1>
+      <p class="lead">{g.description}</p>
+    </header>
+    <div class="layout section">
+      <article class="prose"><Content /></article>
+      {toc.length > 2 && (
+        <aside class="toc">
+          <div class="eyebrow">Содержание</div>
+          {toc.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
+        </aside>
+      )}
+    </div>
+  </div>
+  <ContactBlock title="Остались вопросы? Ответим лично" />
+</Base>
+<style>
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 48px; align-items: start; }
+  .toc { position: sticky; top: 24px; display: flex; flex-direction: column; gap: 10px; padding: 24px; background: var(--surface); border-radius: var(--radius); font-size: 15px; }
+  .toc a { color: var(--ink-2); }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .toc { display: none; } }
+</style>

@@ -1,0 +1,21 @@
+---
+import { mediaUrl } from '../lib/content';
+interface Props {
+  src?: string;
+  alt: string;
+  label?: string; // подпись-заглушка, пока фото нет
+  ratio?: string; // "4 / 3"
+  eager?: boolean;
+  class?: string;
+  sizes?: string;
+}
+const { src, alt, label, ratio = '4 / 3', eager = false, class: cls, sizes = '(max-width: 720px) 100vw, 50vw' } = Astro.props;
+const url = src ? mediaUrl(src) : '';
+---
+<div class:list={['slot', cls]} style={`aspect-ratio: ${ratio}`}>
+  {url ? (
+    <img src={url} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} sizes={sizes} />
+  ) : (
+    <span aria-hidden="true">{label ?? alt}</span>
+  )}
+</div>

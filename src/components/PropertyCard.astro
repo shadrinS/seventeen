@@ -1,0 +1,34 @@
+---
+import Picture from './Picture.astro';
+import { CITIES } from '../config';
+import { formatPrice, type Property } from '../lib/content';
+interface Props { property: Property }
+const { property } = Astro.props;
+const p = property.data;
+const cover = p.images[0];
+---
+<article class="card">
+  <a href={`/objects/${property.id}/`} class="card__link">
+    <Picture src={cover?.src} alt={cover?.alt ?? p.title} label="Фото объекта" />
+    <div class="eyebrow card__place">{CITIES[p.city].name} · {p.district}</div>
+    <h3 class="card__title">{p.title}{p.draft && <span class="card__draft"> · черновик</span>}</h3>
+  </a>
+  <dl class="card__facts">
+    <div><dt>Цена</dt><dd>{formatPrice(p)}</dd></div>
+    {p.completion && <div><dt>Сдача</dt><dd>{p.completion}</dd></div>}
+  </dl>
+</article>
+<style>
+  .card { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .card__link { display: flex; flex-direction: column; gap: 14px; }
+  .card__link:hover .card__title { text-decoration: underline; text-underline-offset: 4px; }
+  .card__link :global(.slot img) { transition: transform 0.4s ease; }
+  .card__link:hover :global(.slot img) { transform: scale(1.03); }
+  .card__place { font-size: 13px; letter-spacing: 0.12em; }
+  .card__title { font-size: 18px; line-height: 1.3; overflow-wrap: anywhere; }
+  .card__draft { color: var(--accent-text); font-family: var(--body); font-size: 14px; }
+  .card__facts { margin: 0; display: flex; flex-direction: column; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+  .card__facts div { display: flex; justify-content: space-between; gap: 16px; }
+  .card__facts dt { color: var(--muted); }
+  .card__facts dd { margin: 0; font-weight: 700; text-align: right; }
+</style>
