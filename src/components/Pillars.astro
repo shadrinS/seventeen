@@ -1,0 +1,23 @@
+---
+const pillars = [
+  { tag: 'Лично', title: 'Один брокер от начала до конца', text: 'Работаем с каждым клиентом индивидуально: вас ведёт один человек, от первого разговора до ключей.' },
+  { tag: 'Дистанционно', title: 'Сделка без обязательного перелёта', text: 'Показы по видео в прямом эфире, проверка застройщика и документов, помощь с оплатой и подписанием.' },
+  { tag: 'Два города', title: 'Паттайя и Бангкок в одном агентстве', text: 'Честно сравним оба города под вашу задачу: жить, сдавать или перепродать.' },
+];
+---
+<section class="wrap section pillars" aria-label="Почему Seventeen">
+  {pillars.map((p) => (
+    <div class="pillar">
+      <span class="pillar__tag">{p.tag}</span>
+      <h2 class="pillar__title">{p.title}</h2>
+      <p class="pillar__text">{p.text}</p>
+    </div>
+  ))}
+</section>
+<style>
+  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px 24px; }
+  .pillar { display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 2px solid var(--ink); }
+  .pillar__tag { font-size: 15px; font-weight: 700; color: var(--accent-text); }
+  .pillar__title { font-size: 22px; line-height: 1.25; }
+  .pillar__text { color: var(--ink-2); }
+</style>

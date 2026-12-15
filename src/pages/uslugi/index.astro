@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ContactBlock from '../../components/ContactBlock.astro';
+import { getServices } from '../../lib/content';
+const services = await getServices();
+---
+<Base title="Услуги" description="Услуги агентства Seventeen в Паттайе и Бангкоке: дистанционная покупка, проверка объекта и документов, сдача в аренду и управление, продажа вашей недвижимости.">
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Услуги' }]} />
+    <header class="page-head">
+      <h1>Услуги</h1>
+      <p class="lead">Ведём сделку под ключ: от подбора до ключей и дальше — сдача в аренду, управление и продажа.</p>
+    </header>
+    <section class="section list">
+      {services.map((s, i) => (
+        <a href={`/uslugi/${s.id}/`} class="item">
+          <span class="item__num">{String(i + 1).padStart(2, '0')}</span>
+          <h2 class="item__title">{s.data.title}</h2>
+          <p class="item__text">{s.data.lead}</p>
+          <span class="item__more" aria-hidden="true">→</span>
+        </a>
+      ))}
+      <a href="/kak-my-rabotaem/" class="item">
+        <span class="item__num">{String(services.length + 1).padStart(2, '0')}</span>
+        <h2 class="item__title">Как мы работаем</h2>
+        <p class="item__text">Этапы покупки, что входит в нашу работу и как устроена оплата.</p>
+        <span class="item__more" aria-hidden="true">→</span>
+      </a>
+    </section>
+  </div>
+  <ContactBlock />
+</Base>
+<style>
+  .list { display: flex; flex-direction: column; }
+  .item { display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1.2fr) 32px; gap: 8px 24px; align-items: baseline; padding: 28px 0; border-top: 1px solid var(--line); }
+  .item:last-child { border-bottom: 1px solid var(--line); }
+  .item:hover { color: var(--ink); }
+  .item:hover .item__more { color: var(--accent); transform: translateX(4px); }
+  .item__num { font-family: var(--display); font-weight: 700; color: var(--accent-text); }
+  .item__title { font-size: 22px; line-height: 1.25; }
+  .item__text { color: var(--ink-2); }
+  .item__more { font-size: 22px; font-weight: 700; transition: transform 0.2s; }
+  @media (max-width: 800px) { .item { grid-template-columns: 48px minmax(0, 1fr); } .item__text { grid-column: 2; } .item__more { display: none; } }
+</style>

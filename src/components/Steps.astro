@@ -1,0 +1,34 @@
+---
+interface Props { title?: string; headingLevel?: 'h2' | 'h1' }
+const { title = 'Как проходит покупка' } = Astro.props;
+const steps = [
+  { title: 'Знакомство', text: 'Обсуждаем задачу, бюджет и сроки.' },
+  { title: 'Подбор', text: 'Присылаем варианты с цифрами и показываем их вживую или по видео.' },
+  { title: 'Сделка', text: 'Проверяем документы, сопровождаем договор и оплату.' },
+  { title: 'Ключи', text: 'Принимаем квартиру вместе с вами и остаёмся на связи после покупки.' },
+];
+---
+<section class="dark steps-section" id="steps">
+  <div class="wrap steps-inner">
+    <h2 class="h2">{title}</h2>
+    <ol class="steps">
+      {steps.map((s, i) => (
+        <li class="step">
+          <span class="step__num">{String(i + 1).padStart(2, '0')}</span>
+          <h3 class="step__title">{s.title}</h3>
+          <p class="step__text">{s.text}</p>
+        </li>
+      ))}
+    </ol>
+    <slot />
+  </div>
+</section>
+<style>
+  .steps-inner { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 48px; }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px 24px; }
+  .step { display: flex; flex-direction: column; gap: 12px; padding-top: 20px; border-top: 1px solid #4a4a4a; }
+  .step__num { font-family: var(--display); font-size: 26px; line-height: 1.1; font-weight: 700; color: var(--accent); }
+  .step__title { font-size: 18px; line-height: 1.3; }
+  .step__text { color: var(--dark-muted); }
+  @media (max-width: 720px) { .steps-inner { padding-top: 64px; padding-bottom: 64px; } }
+</style>

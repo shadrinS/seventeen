@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { CONTACTS } from '../config';
+const channels = [
+  { name: 'WhatsApp', href: CONTACTS.whatsapp, value: CONTACTS.whatsapp ? 'Написать в WhatsApp' : '[НОМЕР WHATSAPP]' },
+  { name: 'Telegram', href: CONTACTS.telegram, value: CONTACTS.telegram ? 'Написать в Telegram' : '[TELEGRAM]' },
+  { name: 'Телефон', href: CONTACTS.phone ? `tel:${CONTACTS.phone.replace(/\s/g, '')}` : '', value: CONTACTS.phone || '[ТЕЛЕФОН]' },
+  { name: 'Email', href: CONTACTS.email ? `mailto:${CONTACTS.email}` : '', value: CONTACTS.email || '[EMAIL]' },
+];
+---
+<Base title="Контакты" description="Свяжитесь с агентством недвижимости Seventeen в Паттайе и Бангкоке: WhatsApp, Telegram, телефон. Отвечаем на русском.">
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Контакты' }]} />
+    <header class="page-head">
+      <h1>Расскажите, что ищете, — пришлём подборку</h1>
+      <p class="lead">Напишите в удобный мессенджер: город, бюджет и задачу — жить, сдавать или перепродать. Ответим на русском.</p>
+    </header>
+    <section class="section channels">
+      {channels.map((c) => (
+        c.href ? (
+          <a href={c.href} class="ch" rel="noopener"><span class="eyebrow">{c.name}</span><span class="ch__v">{c.value} →</span></a>
+        ) : (
+          <div class="ch"><span class="eyebrow">{c.name}</span><span class="ch__v">{c.value}</span></div>
+        )
+      ))}
+    </section>
+    <p class="muted section">{CONTACTS.address}</p>
+  </div>
+</Base>
+<style>
+  .channels { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; padding-bottom: 32px; }
+  .ch { display: flex; flex-direction: column; gap: 10px; padding: 28px; background: var(--surface); border-radius: var(--radius); }
+  a.ch:hover { background: var(--ink); color: #fff; }
+  a.ch:hover .eyebrow { color: #ccc; }
+  .ch__v { font-family: var(--display); font-size: 20px; font-weight: 700; overflow-wrap: anywhere; }
+</style>

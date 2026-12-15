@@ -1,0 +1,81 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ContactBlock from '../../components/ContactBlock.astro';
+import { getServices } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const all = await getServices();
+  return all.map((service) => ({ params: { slug: service.id }, props: { service, all } }));
+}
+const { service, all } = Astro.props as { service: CollectionEntry<'services'>; all: CollectionEntry<'services'>[] };
+const s = service.data;
+const { Content } = await render(service);
+const site = Astro.site!.href.replace(/\/$/, '');
+const ld: Record<string, unknown>[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: s.title,
+    description: s.description,
+    provider: { '@id': `${site}/#agency` },
+    areaServed: ['Pattaya', 'Bangkok'],
+    url: `${site}/uslugi/${service.id}/`,
+  },
+];
+if (s.faq.length) {
+  ld.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: s.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+const others = all.filter((o) => o.id !== service.id);
+---
+<Base title={s.title} description={s.description} jsonLd={ld}>
+  <div class="wrap">
+    <Breadcrumbs items={[{ label: 'Услуги', href: '/uslugi/' }, { label: s.menuTitle }]} />
+    <header class="page-head">
+      <div class="eyebrow">Услуги</div>
+      <h1>{s.title}</h1>
+      <p class="lead">{s.lead}</p>
+      <div class="btns"><a href="/kontakty/" class="btn">Обсудить задачу</a></div>
+    </header>
+    <div class="layout section">
+      <article class="prose">
+        <Content />
+        {s.faq.length > 0 && (
+          <>
+            <h2>Частые вопросы</h2>
+            {s.faq.map((f) => (
+              <details class="faq">
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </>
+        )}
+      </article>
+      <aside class="side">
+        <div class="eyebrow">Другие услуги</div>
+        {others.map((o) => <a href={`/uslugi/${o.id}/`}>{o.data.menuTitle}</a>)}
+        <a href="/kak-my-rabotaem/">Как мы работаем</a>
+      </aside>
+    </div>
+  </div>
+  <ContactBlock />
+</Base>
+<style>
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; align-items: start; }
+  .side { display: flex; flex-direction: column; gap: 4px; padding: 24px; background: var(--surface); border-radius: var(--radius); }
+  .side .eyebrow { margin-bottom: 8px; }
+  .side a { padding: 10px 0; border-bottom: 1px solid var(--line-soft); font-weight: 500; }
+  .faq { border-top: 1px solid var(--line); padding: 4px 0; }
+  .faq summary { cursor: pointer; font-weight: 700; color: var(--ink); padding: 14px 0; list-style: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; float: right; font-weight: 700; color: var(--accent-text); }
+  .faq[open] summary::after { content: '–'; }
+  .faq p { padding-bottom: 16px; }
+  @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+</style>

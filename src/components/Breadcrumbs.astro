@@ -1,0 +1,25 @@
+---
+interface Props { items: { label: string; href?: string }[] }
+const { items } = Astro.props;
+const site = Astro.site!.href.replace(/\/$/, '');
+const all = [{ label: 'Главная', href: '/' }, ...items];
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: all.map((it, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: it.label,
+    item: it.href ? `${site}${it.href}` : `${site}${Astro.url.pathname}`,
+  })),
+};
+---
+<nav class="breadcrumbs" aria-label="Навигационная цепочка">
+  {all.map((it, i) => (
+    <>
+      {i > 0 && <span aria-hidden="true">/</span>}
+      {it.href && i < all.length - 1 ? <a href={it.href}>{it.label}</a> : <span aria-current="page">{it.label}</span>}
+    </>
+  ))}
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
