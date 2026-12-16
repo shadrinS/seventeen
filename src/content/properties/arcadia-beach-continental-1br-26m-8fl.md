@@ -3,6 +3,7 @@ title: "1 спальня, 26 м² — Arcadia Beach Continental"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
+mapQuery: "Arcadia Beach Continental, Pattaya"
 summary: "Квартира, 1 спальня площадью 26 м² на 8-м этаже в Arcadia Beach Continental, Центр. Вид: бассейн. Полностью меблирована."
 priceTHB: 2330000
 bedrooms: "1 спальня"

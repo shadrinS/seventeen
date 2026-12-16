@@ -3,6 +3,7 @@ title: "1 спальня Plus, 36,55–38,9 м² — Nue Coast Khu Khot Station"
 city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
+mapQuery: "Nue Coast Khu Khot Station"
 summary: "1 спальня Plus в проекте Nue Coast Khu Khot Station, 36,55–38,9 м², от 3 080 000 ฿ до 3 350 000 ฿."
 priceFromTHB: 3080000
 bedrooms: "1 спальня"

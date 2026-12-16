@@ -3,6 +3,7 @@ title: "2 спальни, 60 м² — Zenith"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
+mapQuery: "12.9125155,100.8705396"
 summary: "Квартира, 2 спальни площадью 60 м² на 5-м этаже в Zenith, Пратамнак. Вид: бассейн. Полностью меблирована."
 priceTHB: 7550000
 bedrooms: "2 спальни"

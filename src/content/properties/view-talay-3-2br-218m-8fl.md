@@ -3,6 +3,7 @@ title: "2 спальни, 218 м² — View Talay 3"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Паттайя"
+mapQuery: "View Talay Condo 3A, Pattaya"
 summary: "Квартира, 2 спальни площадью 218 м² на 8-м этаже в View Talay 3, Паттайя. Вид: море."
 priceTHB: 15130000
 bedrooms: "2 спальни"

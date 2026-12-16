@@ -3,6 +3,7 @@ title: "1 спальня, 138 м² — View Talay 3"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
+mapQuery: "View Talay Condo 3A, Pattaya"
 summary: "Квартира, 1 спальня площадью 138 м² на 12-м этаже в View Talay 3, Пратамнак. Вид: море. Полностью меблирована."
 priceTHB: 12960000
 bedrooms: "1 спальня"

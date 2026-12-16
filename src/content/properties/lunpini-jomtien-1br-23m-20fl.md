@@ -3,6 +3,7 @@ title: "1 спальня, 23 м² — Lunpini Jomtien"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Lumpini Park Beach Jomtien, Pattaya"
 summary: "Квартира, 1 спальня площадью 23 м² на 20-м этаже в Lunpini Jomtien, Джомтьен. Вид: бассейн. Полностью меблирована."
 priceTHB: 1640000
 bedrooms: "1 спальня"

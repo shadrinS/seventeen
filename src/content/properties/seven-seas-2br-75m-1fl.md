@@ -3,6 +3,7 @@ title: "2 спальни, 75 м² — Seven Seas"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Seven Seas Condo Resort Jomtien, Pattaya"
 summary: "Квартира, 2 спальни площадью 75 м² на 1-м этаже в Seven Seas, Джомтьен. Вид: бассейн, выход к бассейну. Полностью меблирована."
 priceTHB: 7020000
 bedrooms: "2 спальни"

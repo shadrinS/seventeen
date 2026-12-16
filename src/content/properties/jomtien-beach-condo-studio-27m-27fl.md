@@ -3,6 +3,7 @@ title: "Студия, 27 м² — Jomtien Beach Condo"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Jomtien Beach Condo A1 Pattaya"
 summary: "Студия площадью 27 м² на 27-м этаже в Jomtien Beach Condo, Джомтьен. Вид: море. Полностью меблирована."
 priceTHB: 1440000
 bedrooms: "Студия"

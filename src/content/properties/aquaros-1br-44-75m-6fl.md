@@ -3,6 +3,7 @@ title: "1 спальня, 44.75 м² — Aquaros"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Aquarous Condominium Jomtien"
 summary: "Квартира, 1 спальня площадью 44.75 м² на 6-м этаже в Aquaros, Джомтьен. Вид: море. Полностью меблирована."
 priceTHB: 7020000
 bedrooms: "1 спальня"

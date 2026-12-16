@@ -3,6 +3,7 @@ title: "Студия, 25 м² — Dusit Grand Park 1"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Dusit Grand Park 1"
 summary: "Студия площадью 25 м² на 1-м этаже в Dusit Grand Park 1, Джомтьен. Вид: город. Полностью меблирована."
 priceTHB: 1740000
 bedrooms: "Студия"

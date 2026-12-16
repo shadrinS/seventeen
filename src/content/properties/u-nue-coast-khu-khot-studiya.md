@@ -3,6 +3,7 @@ title: "Студия, 22,85–23,75 м² — Nue Coast Khu Khot Station"
 city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
+mapQuery: "Nue Coast Khu Khot Station"
 summary: "Студия в проекте Nue Coast Khu Khot Station, 22,85–23,75 м², от 1 880 000 ฿ до 2 090 000 ฿."
 priceFromTHB: 1880000
 bedrooms: "Студия"

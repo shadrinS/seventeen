@@ -4,6 +4,7 @@ city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
 summary: "Малоэтажный комплекс с «пляжным клубом» в 30 м от BTS Khu Khot и в 10 минутах от аэропорта Дон Муанг."
+mapQuery: "Nue Coast Khu Khot Station"
 priceFromTHB: 1880000
 completion: "III кв. 2027"
 developer: "Noble Development"

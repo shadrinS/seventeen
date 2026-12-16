@@ -3,6 +3,7 @@ title: "2 спальни, 47,3–48,15 м² — Nue Coast Khu Khot Station"
 city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
+mapQuery: "Nue Coast Khu Khot Station"
 summary: "2 спальни в проекте Nue Coast Khu Khot Station, 47,3–48,15 м², от 4 020 000 ฿ до 4 320 000 ฿."
 priceFromTHB: 4020000
 bedrooms: "2 спальни"

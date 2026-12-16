@@ -3,6 +3,7 @@ title: "1 спальня, 35 м² — Santa Monica"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "The Riviera Santa Monica, Jomtien, Pattaya"
 summary: "Квартира, 1 спальня площадью 35 м² на 24-м этаже в Santa Monica, Джомтьен. Вид: море. Полностью меблирована."
 priceTHB: 5180000
 bedrooms: "1 спальня"

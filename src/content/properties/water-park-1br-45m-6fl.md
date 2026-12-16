@@ -3,6 +3,7 @@ title: "1 спальня, 45 м² — Water Park"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Water Park Condominium Pattaya"
 summary: "Квартира, 1 спальня площадью 45 м² на 6-м этаже в Water Park, Джомтьен. Вид: город."
 priceTHB: 3790000
 bedrooms: "1 спальня"

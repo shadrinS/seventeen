@@ -3,6 +3,7 @@ title: "1 спальня, 35 м² — Copacabana"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Copacabana Beach Jomtien, Pattaya"
 summary: "Квартира, 1 спальня площадью 35 м² на 24-м этаже в Copacabana, Джомтьен. Вид: море/город. Полностью меблирована."
 priceTHB: 6210000
 bedrooms: "1 спальня"

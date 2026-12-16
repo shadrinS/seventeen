@@ -3,6 +3,7 @@ title: "1 спальня, 35 м² — Amazon Jomtien"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Amazon Residence, Jomtien, Pattaya"
 summary: "Квартира, 1 спальня площадью 35 м² на 5-м этаже в Amazon Jomtien, Джомтьен. Вид: бассейн. Полностью меблирована."
 priceTHB: 2050000
 bedrooms: "1 спальня"
