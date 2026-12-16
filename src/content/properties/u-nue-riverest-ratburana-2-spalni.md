@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 47,16–54,31 м² — Nue Riverest Ratburana"
+title: "2 спальни, 47,2–54,3 м² — Nue Riverest Ratburana"
 city: bangkok
 type: novostroyki
 district: "Ратбурана (река Чао Прайя)"
-summary: "2 спальни в проекте Nue Riverest Ratburana, 47,16–54,31 м², от 5 780 000 ฿ до 7 530 000 ฿."
+summary: "2 спальни в проекте Nue Riverest Ratburana, 47,2–54,3 м², от 5 780 000 ฿ до 7 530 000 ฿."
 priceFromTHB: 5780000
 bedrooms: "2 спальни"
-areaSqm: "47,16–54,31 м²"
+areaSqm: "47,2–54,3 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 47,16–54,31 м² в проекте [Nue Riverest Ratburana](/objects/nue-riverest-ratburana/). Цена от 5 780 000 ฿ до 7 530 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 47,2–54,3 м² в проекте [Nue Riverest Ratburana](/objects/nue-riverest-ratburana/). Цена от 5 780 000 ฿ до 7 530 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 

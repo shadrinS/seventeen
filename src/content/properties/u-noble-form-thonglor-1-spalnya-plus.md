@@ -1,12 +1,12 @@
 ---
-title: "1 спальня Plus, 52,46–53,68 м² — Noble Form Thonglor"
+title: "1 спальня Plus, 52,5–53,7 м² — Noble Form Thonglor"
 city: bangkok
 type: novostroyki
 district: "Тонглор (Сукхумвит 55)"
-summary: "1 спальня Plus в проекте Noble Form Thonglor, 52,46–53,68 м², от 10 478 000 ฿ до 12 940 000 ฿."
+summary: "1 спальня Plus в проекте Noble Form Thonglor, 52,5–53,7 м², от 10 478 000 ฿ до 12 940 000 ฿."
 priceFromTHB: 10478000
 bedrooms: "1 спальня"
-areaSqm: "52,46–53,68 м²"
+areaSqm: "52,5–53,7 м²"
 furnishing: "Отделка, встроенная кухня и шкафы"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня Plus» площадью 52,46–53,68 м² в проекте [Noble Form Thonglor](/objects/noble-form-thonglor/). Цена от 10 478 000 ฿ до 12 940 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня Plus» площадью 52,5–53,7 м² в проекте [Noble Form Thonglor](/objects/noble-form-thonglor/). Цена от 10 478 000 ฿ до 12 940 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Отделка, встроенная кухня и шкафы. Дом уже сдан.
 

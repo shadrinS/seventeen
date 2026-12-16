@@ -1,12 +1,12 @@
 ---
-title: "3 спальни, 99,04 м² — Noble Emmerse Phrom Phong"
+title: "3 спальни, 99 м² — Noble Emmerse Phrom Phong"
 city: bangkok
 type: novostroyki
 district: "Пхромпонг (Сукхумвит 30)"
-summary: "3 спальни в проекте Noble Emmerse Phrom Phong, 99,04 м², от 26 275 000 ฿ до 31 220 000 ฿."
+summary: "3 спальни в проекте Noble Emmerse Phrom Phong, 99 м², от 26 275 000 ฿ до 31 220 000 ฿."
 priceFromTHB: 26275000
 bedrooms: "3 спальни"
-areaSqm: "99,04 м²"
+areaSqm: "99 м²"
 furnishing: "Полная отделка"
 completion: "II–III кв. 2030"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «3 спальни» площадью 99,04 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 26 275 000 ฿ до 31 220 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «3 спальни» площадью 99 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 26 275 000 ฿ до 31 220 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Срок сдачи: II–III кв. 2030.
 

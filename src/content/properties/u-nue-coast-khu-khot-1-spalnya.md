@@ -1,13 +1,13 @@
 ---
-title: "1 спальня, 27,05–27,4 м² — Nue Coast Khu Khot Station"
+title: "1 спальня, 27,1–27,4 м² — Nue Coast Khu Khot Station"
 city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
 mapQuery: "Nue Coast Khu Khot Station"
-summary: "1 спальня в проекте Nue Coast Khu Khot Station, 27,05–27,4 м², от 2 170 000 ฿ до 2 490 000 ฿."
+summary: "1 спальня в проекте Nue Coast Khu Khot Station, 27,1–27,4 м², от 2 170 000 ฿ до 2 490 000 ฿."
 priceFromTHB: 2170000
 bedrooms: "1 спальня"
-areaSqm: "27,05–27,4 м²"
+areaSqm: "27,1–27,4 м²"
 furnishing: "С мебелью"
 completion: "III кв. 2027"
 developer: "Noble Development"
@@ -55,7 +55,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 27,05–27,4 м² в проекте [Nue Coast Khu Khot Station](/objects/nue-coast-khu-khot/). Цена от 2 170 000 ฿ до 2 490 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 27,1–27,4 м² в проекте [Nue Coast Khu Khot Station](/objects/nue-coast-khu-khot/). Цена от 2 170 000 ฿ до 2 490 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Срок сдачи: III кв. 2027.
 

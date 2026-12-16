@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 28,04 м² — Nue Z-Square Suan Luang"
+title: "1 спальня, 28 м² — Nue Z-Square Suan Luang"
 city: bangkok
 type: novostroyki
 district: "Суан Луанг / Рама 9"
-summary: "1 спальня в проекте Nue Z-Square Suan Luang, 28,04 м², от 1 803 000 ฿."
+summary: "1 спальня в проекте Nue Z-Square Suan Luang, 28 м², от 1 803 000 ฿."
 priceFromTHB: 1803000
 bedrooms: "1 спальня"
-areaSqm: "28,04 м²"
+areaSqm: "28 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 28,04 м² в проекте [Nue Z-Square Suan Luang](/objects/nue-z-square-suan-luang/). Цена от 1 803 000 ฿.
+Квартира «1 спальня» площадью 28 м² в проекте [Nue Z-Square Suan Luang](/objects/nue-z-square-suan-luang/). Цена от 1 803 000 ฿.
 
 С мебелью. Дом уже сдан.
 

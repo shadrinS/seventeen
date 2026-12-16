@@ -1,12 +1,12 @@
 ---
-title: "2 спальни Plus, 53,17 м² — Nue Z-Square Suan Luang"
+title: "2 спальни Plus, 53,2 м² — Nue Z-Square Suan Luang"
 city: bangkok
 type: novostroyki
 district: "Суан Луанг / Рама 9"
-summary: "2 спальни Plus в проекте Nue Z-Square Suan Luang, 53,17 м², от 3 836 000 ฿."
+summary: "2 спальни Plus в проекте Nue Z-Square Suan Luang, 53,2 м², от 3 836 000 ฿."
 priceFromTHB: 3836000
 bedrooms: "2 спальни"
-areaSqm: "53,17 м²"
+areaSqm: "53,2 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни Plus» площадью 53,17 м² в проекте [Nue Z-Square Suan Luang](/objects/nue-z-square-suan-luang/). Цена от 3 836 000 ฿.
+Квартира «2 спальни Plus» площадью 53,2 м² в проекте [Nue Z-Square Suan Luang](/objects/nue-z-square-suan-luang/). Цена от 3 836 000 ฿.
 
 С мебелью. Дом уже сдан.
 

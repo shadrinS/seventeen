@@ -1,12 +1,12 @@
 ---
-title: "Студия, 33,85 м² — Park Origin Phrom Phong"
+title: "Студия, 33,9 м² — Park Origin Phrom Phong"
 city: bangkok
 type: novostroyki
 district: "Пхромпонг (Сукхумвит 24)"
-summary: "Студия в проекте Park Origin Phrom Phong, 33,85 м², от 5 103 000 ฿."
+summary: "Студия в проекте Park Origin Phrom Phong, 33,9 м², от 5 103 000 ฿."
 priceFromTHB: 5103000
 bedrooms: "Студия"
-areaSqm: "33,85 м²"
+areaSqm: "33,9 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Origin Property"
@@ -46,7 +46,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 33,85 м² в проекте [Park Origin Phrom Phong](/objects/park-origin-phrom-phong/). Цена от 5 103 000 ฿.
+Квартира «студия» площадью 33,9 м² в проекте [Park Origin Phrom Phong](/objects/park-origin-phrom-phong/). Цена от 5 103 000 ฿.
 
 С мебелью. Дом уже сдан.
 

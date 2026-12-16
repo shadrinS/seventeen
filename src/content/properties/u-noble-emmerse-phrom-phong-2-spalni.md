@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 71,03–72,96 м² — Noble Emmerse Phrom Phong"
+title: "2 спальни, 71–73 м² — Noble Emmerse Phrom Phong"
 city: bangkok
 type: novostroyki
 district: "Пхромпонг (Сукхумвит 30)"
-summary: "2 спальни в проекте Noble Emmerse Phrom Phong, 71,03–72,96 м², от 19 112 000 ฿ до 23 781 000 ฿."
+summary: "2 спальни в проекте Noble Emmerse Phrom Phong, 71–73 м², от 19 112 000 ฿ до 23 781 000 ฿."
 priceFromTHB: 19112000
 bedrooms: "2 спальни"
-areaSqm: "71,03–72,96 м²"
+areaSqm: "71–73 м²"
 furnishing: "Полная отделка"
 completion: "II–III кв. 2030"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 71,03–72,96 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 19 112 000 ฿ до 23 781 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 71–73 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 19 112 000 ฿ до 23 781 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Срок сдачи: II–III кв. 2030.
 

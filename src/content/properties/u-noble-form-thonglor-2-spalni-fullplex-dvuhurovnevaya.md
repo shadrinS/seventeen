@@ -1,12 +1,12 @@
 ---
-title: "2 спальни Fullplex (двухуровневая), 76,96 м² — Noble Form Thonglor"
+title: "2 спальни Fullplex (двухуровневая), 77 м² — Noble Form Thonglor"
 city: bangkok
 type: novostroyki
 district: "Тонглор (Сукхумвит 55)"
-summary: "2 спальни Fullplex (двухуровневая) в проекте Noble Form Thonglor, 76,96 м², от 19 478 000 ฿ до 19 558 000 ฿."
+summary: "2 спальни Fullplex (двухуровневая) в проекте Noble Form Thonglor, 77 м², от 19 478 000 ฿ до 19 558 000 ฿."
 priceFromTHB: 19478000
 bedrooms: "2 спальни"
-areaSqm: "76,96 м²"
+areaSqm: "77 м²"
 furnishing: "Отделка, встроенная кухня и шкафы"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни Fullplex (двухуровневая)» площадью 76,96 м² в проекте [Noble Form Thonglor](/objects/noble-form-thonglor/). Цена от 19 478 000 ฿ до 19 558 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни Fullplex (двухуровневая)» площадью 77 м² в проекте [Noble Form Thonglor](/objects/noble-form-thonglor/). Цена от 19 478 000 ฿ до 19 558 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Отделка, встроенная кухня и шкафы. Дом уже сдан.
 

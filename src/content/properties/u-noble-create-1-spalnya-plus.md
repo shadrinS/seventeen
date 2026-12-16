@@ -1,12 +1,12 @@
 ---
-title: "1 спальня Plus, 38,84–40,28 м² — Noble Create"
+title: "1 спальня Plus, 38,8–40,3 м² — Noble Create"
 city: bangkok
 type: novostroyki
 district: "Раминдра / Эккамай–Раминдра"
-summary: "1 спальня Plus в проекте Noble Create, 38,84–40,28 м², от 5 231 000 ฿ до 5 937 000 ฿."
+summary: "1 спальня Plus в проекте Noble Create, 38,8–40,3 м², от 5 231 000 ฿ до 5 937 000 ฿."
 priceFromTHB: 5231000
 bedrooms: "1 спальня"
-areaSqm: "38,84–40,28 м²"
+areaSqm: "38,8–40,3 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня Plus» площадью 38,84–40,28 м² в проекте [Noble Create](/objects/noble-create/). Цена от 5 231 000 ฿ до 5 937 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня Plus» площадью 38,8–40,3 м² в проекте [Noble Create](/objects/noble-create/). Цена от 5 231 000 ฿ до 5 937 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 

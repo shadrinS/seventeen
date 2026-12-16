@@ -1,12 +1,12 @@
 ---
-title: "1 спальня L, 30,16–30,61 м² — Noble Create"
+title: "1 спальня L, 30,2–30,6 м² — Noble Create"
 city: bangkok
 type: novostroyki
 district: "Раминдра / Эккамай–Раминдра"
-summary: "1 спальня L в проекте Noble Create, 30,16–30,61 м², от 4 004 000 ฿ до 4 486 000 ฿."
+summary: "1 спальня L в проекте Noble Create, 30,2–30,6 м², от 4 004 000 ฿ до 4 486 000 ฿."
 priceFromTHB: 4004000
 bedrooms: "1 спальня"
-areaSqm: "30,16–30,61 м²"
+areaSqm: "30,2–30,6 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня L» площадью 30,16–30,61 м² в проекте [Noble Create](/objects/noble-create/). Цена от 4 004 000 ฿ до 4 486 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня L» площадью 30,2–30,6 м² в проекте [Noble Create](/objects/noble-create/). Цена от 4 004 000 ฿ до 4 486 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 
