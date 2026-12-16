@@ -9,11 +9,18 @@ const prices = [2_000_000, 3_000_000, 5_000_000, 8_000_000, 15_000_000];
 const thb = new Intl.NumberFormat('ru-RU');
 const TYPES: [string, string][] = [['vtorichnyy-rynok', 'Вторичка'], ['novostroyki', 'Новостройки'], ['doma-i-villy', 'Дома и виллы']];
 const types = TYPES.filter(([k]) => items.some((p) => p.data.type === k));
+const isNew = (p: Property) => p.data.type === 'novostroyki' || (p.data.type === 'doma-i-villy' && !!p.data.developer);
+const showMarket = types.length === 1 && items.some(isNew) && items.some((p) => !isNew(p));
 ---
 <form class="filters" data-filters aria-label="Фильтры" onsubmit="return false">
   {types.length > 1 && (
     <label>Тип
       <select name="type"><option value="">Все</option>{types.map(([k, t]) => <option value={k}>{t}</option>)}</select>
+    </label>
+  )}
+  {showMarket && (
+    <label>Рынок
+      <select name="market"><option value="">Все</option><option value="new">Новостройка</option><option value="resale">Вторичка</option></select>
     </label>
   )}
   <label>Спальни
@@ -43,10 +50,10 @@ const types = TYPES.filter(([k]) => items.some((p) => p.data.type === k));
     const empty = document.querySelector<HTMLElement>('[data-empty]')!;
     const apply = () => {
       const f = new FormData(form);
-      const type = f.get('type'), beds = f.get('beds'), district = f.get('district'), max = Number(f.get('max')) || Infinity, sea = f.get('sea'), sort = f.get('sort');
+      const type = f.get('type'), market = f.get('market'), beds = f.get('beds'), district = f.get('district'), max = Number(f.get('max')) || Infinity, sea = f.get('sea'), sort = f.get('sort');
       let shown = 0;
       for (const c of cards) {
-        const ok = (!type || c.dataset.type === type) && (!beds || c.dataset.beds === beds) && (!district || c.dataset.district === district)
+        const ok = (!type || c.dataset.type === type) && (!market || c.dataset.market === market) && (!beds || c.dataset.beds === beds) && (!district || c.dataset.district === district)
           && (Number(c.dataset.price) || 0) <= max && (!sea || /мор/i.test(c.dataset.view ?? ''));
         c.hidden = !ok; if (ok) shown++;
       }
