@@ -16,23 +16,6 @@ features:
   - "Всего 7–8 квартир на этаже"
   - "Потолки 2,75 м"
   - "Парковка почти для каждой квартиры"
-layouts:
-  - name: "1 спальня"
-    area: "31,44–39,94 м²"
-    priceFromTHB: 8669000
-    priceToTHB: 12994000
-  - name: "2 спальни"
-    area: "71,03–72,96 м²"
-    priceFromTHB: 19112000
-    priceToTHB: 23781000
-  - name: "3 спальни"
-    area: "99,04 м²"
-    priceFromTHB: 26275000
-    priceToTHB: 31220000
-  - name: "4 спальни"
-    area: "131,94 м²"
-    priceFromTHB: 35524000
-    priceToTHB: 41973000
 images:
   - src: "bangkok/novostroyki/noble-emmerse-phrom-phong/01.webp"
     alt: "Noble Emmerse Phrom Phong — гостиная"

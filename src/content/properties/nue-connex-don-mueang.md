@@ -16,17 +16,6 @@ features:
   - "5 минут до аэропорта"
   - "Бассейны, скалодром, фитнес"
   - "Кинозал, караоке, коворкинг"
-layouts:
-  - name: "1 спальня"
-    area: "24,75 м²"
-    priceFromTHB: 1279000
-  - name: "1 спальня L"
-    area: "30,46–30,62 м²"
-    priceFromTHB: 1738000
-    priceToTHB: 1776000
-  - name: "1 спальня Plus"
-    area: "35,26 м²"
-    priceFromTHB: 2178000
 images:
   - src: "bangkok/novostroyki/nue-connex-don-mueang/01.webp"
     alt: "Nue Connex Condo Don Mueang — гостиная"

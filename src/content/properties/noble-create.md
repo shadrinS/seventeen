@@ -16,27 +16,6 @@ features:
   - "Рядом Жёлтая и Серая линии метро"
   - "1 250 квартир в 6 корпусах"
   - "Отдельный pet-friendly корпус"
-layouts:
-  - name: "Студия"
-    area: "22,94–23,04 м²"
-    priceFromTHB: 2912000
-    priceToTHB: 3215000
-  - name: "1 спальня"
-    area: "25,22–27,26 м²"
-    priceFromTHB: 3244000
-    priceToTHB: 3810000
-  - name: "1 спальня L"
-    area: "30,16–30,61 м²"
-    priceFromTHB: 4004000
-    priceToTHB: 4486000
-  - name: "1 спальня L (объединяемая)"
-    area: "30,16–30,56 м²"
-    priceFromTHB: 4071000
-    priceToTHB: 4387000
-  - name: "1 спальня Plus"
-    area: "38,84–40,28 м²"
-    priceFromTHB: 5231000
-    priceToTHB: 5937000
 images:
   - src: "bangkok/novostroyki/noble-create/01.webp"
     alt: "Noble Create — гостиная"

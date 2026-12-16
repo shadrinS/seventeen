@@ -4,14 +4,22 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Picture from '../../components/Picture.astro';
 import ContactBlock from '../../components/ContactBlock.astro';
+import PropertyGrid from '../../components/PropertyGrid.astro';
 import { CITIES, PROPERTY_TYPES, CONTACTS } from '../../config';
 import { getProperties, formatPrice, mediaUrl, type Property } from '../../lib/content';
 
 export async function getStaticPaths() {
   const all = await getProperties();
-  return all.map((property) => ({ params: { slug: property.id }, props: { property } }));
+  return all.map((property) => ({
+    params: { slug: property.id },
+    props: {
+      property,
+      parent: all.find((x) => x.id === property.data.project),
+      units: all.filter((x) => x.data.project === property.id).sort((a, b) => (a.data.priceFromTHB ?? 0) - (b.data.priceFromTHB ?? 0)),
+    },
+  }));
 }
-const { property } = Astro.props as { property: Property };
+const { property, parent, units } = Astro.props as { property: Property; parent?: Property; units: Property[] };
 const p = property.data;
 const { Content } = await render(property);
 const hasText = Boolean(property.body?.trim()) || p.features.length > 0;
@@ -23,7 +31,6 @@ const complex = p.title.split(' — ')[1] ?? p.title;
 const mapQuery = p.mapQuery ?? `${complex}, ${p.city === 'bangkok' ? 'Bangkok' : 'Pattaya'}, Thailand`;
 const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
 const mapEmbed = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed`;
-const nf = new Intl.NumberFormat('ru-RU');
 const images = p.images.map((i) => ({ ...i, url: mediaUrl(i.src) })).filter((i) => i.url);
 
 const facts = [
@@ -69,10 +76,11 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
 ---
 <Base title={`${p.title}, ${p.district} — купить ${c.in}`} description={p.summary} image={images[0]?.url} jsonLd={[ld]} noindex={p.draft}>
   <div class="wrap">
-    <Breadcrumbs items={[{ label: c.name, href: `/${p.city}/` }, { label: t.name, href: `/${p.city}/${p.type}/` }, { label: p.title }]} />
+    <Breadcrumbs items={[{ label: c.name, href: `/${p.city}/` }, { label: t.name, href: `/${p.city}/${p.type}/` }, ...(parent ? [{ label: parent.data.title, href: `/objects/${parent.id}/` }] : []), { label: p.title }]} />
     <header class="page-head">
       <div class="eyebrow">{c.name} · {p.district}</div>
       <h1>{p.title}</h1>
+      {parent && <p class="project-link">Проект: <a href={`/objects/${parent.id}/`}>{parent.data.title}</a></p>}
     </header>
 
     {images.length > 0 && (
@@ -118,21 +126,10 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
         <p class="muted facts__note">Пришлём планировки, актуальные цены и покажем объект по видео.</p>
       </aside>
     </div>
-    {p.layouts.length > 0 && (
-      <section class="section layouts" aria-label="Планировки и цены">
-        <h2 class="h2">Планировки и цены</h2>
-        <div class="layouts__grid">
-          {p.layouts.map((l) => (
-            <div class="layouts__card">
-              <h3 class="layouts__name">{l.name}</h3>
-              <p class="layouts__area">{l.area}</p>
-              <p class="layouts__price">от {nf.format(l.priceFromTHB)} ฿</p>
-              {l.priceToTHB && <p class="muted layouts__to">до {nf.format(l.priceToTHB)} ฿</p>}
-              <a href={CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${encodeURIComponent(`Здравствуйте! Интересует ${p.title}: ${l.name}, ${l.area}`)}` : '/kontakty/'} class="layouts__link">Узнать о квартирах →</a>
-            </div>
-          ))}
-        </div>
-        <p class="muted layouts__note">Цены застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.</p>
+    {units.length > 0 && (
+      <section class="section units" aria-label="Квартиры в проекте">
+        <h2 class="h2">Квартиры в проекте</h2>
+        <PropertyGrid items={units} />
       </section>
     )}
     <section class="section location" aria-label="Расположение">
@@ -184,16 +181,8 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
     .gallery:has(> :nth-child(3)) :global(.gallery__main) { grid-column: 1; grid-row: span 2; }
     .gallery:has(> :nth-child(3)) { grid-template-columns: 2fr 1fr 1fr; }
   }
-  .layouts { display: flex; flex-direction: column; gap: 20px; }
-  .layouts__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
-  .layouts__card { background: var(--surface); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 6px; }
-  .layouts__card p { margin: 0; }
-  .layouts__name { margin: 0; font-size: 18px; }
-  .layouts__area { color: var(--muted); }
-  .layouts__price { font-weight: 700; font-size: 20px; margin-top: 8px !important; }
-  .layouts__to { font-size: 14px; }
-  .layouts__link { margin-top: 10px; font-weight: 600; font-size: 14px; }
-  .layouts__note { margin: 0; font-size: 14px; }
+  .units { display: flex; flex-direction: column; gap: 24px; }
+  .project-link { margin: 8px 0 0; }
   .location { display: flex; flex-direction: column; gap: 16px; }
   .location p { margin: 0; }
   .location__map { width: 100%; height: 380px; border: 0; border-radius: var(--radius); background: var(--surface); }

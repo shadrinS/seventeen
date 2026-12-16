@@ -16,26 +16,6 @@ features:
   - "Квартиры Fullplex с потолками 4,85 м"
   - "Бассейн и Cloud Gym на 45 этаже"
   - "Скай-клуб на 37–38 этажах"
-layouts:
-  - name: "1 спальня Fullplex (двухуровневая)"
-    area: "47,24–47,77 м²"
-    priceFromTHB: 9252000
-    priceToTHB: 9460000
-  - name: "1 спальня Plus"
-    area: "52,46–53,68 м²"
-    priceFromTHB: 10478000
-    priceToTHB: 12940000
-  - name: "2 спальни"
-    area: "64,52 м²"
-    priceFromTHB: 15318000
-  - name: "2 спальни Fullplex (двухуровневая)"
-    area: "76,96 м²"
-    priceFromTHB: 19478000
-    priceToTHB: 19558000
-  - name: "Пентхаус без отделки"
-    area: "151,52–161,36 м²"
-    priceFromTHB: 45414000
-    priceToTHB: 48075000
 images:
   - src: "bangkok/novostroyki/noble-form-thonglor/01.webp"
     alt: "Noble Form Thonglor — гостиная"

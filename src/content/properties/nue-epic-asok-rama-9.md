@@ -16,27 +16,6 @@ features:
   - "Бассейны и скай-лаунжи на крышах"
   - "Коворкинг, фитнес, детская комната"
   - "Pet-friendly корпус"
-layouts:
-  - name: "1 спальня"
-    area: "26,5–30,5 м²"
-    priceFromTHB: 4066000
-    priceToTHB: 4924000
-  - name: "1 спальня Plus"
-    area: "35,5–36 м²"
-    priceFromTHB: 5807000
-    priceToTHB: 6130000
-  - name: "2 спальни"
-    area: "45,5–53,9 м²"
-    priceFromTHB: 7418000
-    priceToTHB: 8060000
-  - name: "2 спальни Plus"
-    area: "76 м²"
-    priceFromTHB: 10362000
-    priceToTHB: 12243000
-  - name: "3 спальни"
-    area: "70,2–100,8 м²"
-    priceFromTHB: 9857000
-    priceToTHB: 15298000
 images:
   - src: "bangkok/novostroyki/nue-epic-asok-rama-9/01.webp"
     alt: "Nue Epic Asok-Rama 9 — гостиная"

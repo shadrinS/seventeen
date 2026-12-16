@@ -15,8 +15,8 @@ const cover = p.images[0];
   </a>
   <dl class="card__facts">
     <div><dt>Цена</dt><dd>{formatPrice(p)}</dd></div>
-    {p.completion && <div><dt>Сдача</dt><dd>{p.completion}</dd></div>}
-    {!p.completion && p.areaSqm && <div><dt>{p.bedrooms ?? 'Площадь'}</dt><dd>{p.areaSqm}{p.floor && `, ${p.floor} этаж`}</dd></div>}
+    {p.completion && !p.project && <div><dt>Сдача</dt><dd>{p.completion}</dd></div>}
+    {(!p.completion || p.project) && p.areaSqm && <div><dt>{p.bedrooms ?? 'Площадь'}</dt><dd>{p.areaSqm}{p.floor && `, ${p.floor} этаж`}</dd></div>}
     {p.view && <div><dt>Вид</dt><dd>{p.view.replace(/^На /, '')}</dd></div>}
   </dl>
 </article>

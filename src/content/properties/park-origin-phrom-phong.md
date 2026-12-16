@@ -15,17 +15,6 @@ features:
   - "Район Пхромпонг, Сукхумвит 24"
   - "Готовый дом"
   - "Квартиры с мебелью"
-layouts:
-  - name: "Студия"
-    area: "33,85 м²"
-    priceFromTHB: 5103000
-  - name: "2 спальни"
-    area: "55,16–55,84 м²"
-    priceFromTHB: 8266000
-    priceToTHB: 9184000
-  - name: "Дуплекс, 2 спальни"
-    area: "87,49 м²"
-    priceFromTHB: 16225000
 images:
   - src: "bangkok/novostroyki/park-origin-phrom-phong/01.webp"
     alt: "Park Origin Phrom Phong — гостиная"
