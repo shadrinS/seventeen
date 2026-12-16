@@ -17,6 +17,8 @@ features:
   - "Бассейн и спортзал на 39 этаже"
   - "Сад на крыше"
 images:
+  - src: "bangkok/novostroyki/noble-around-ari/21.webp"
+    alt: "Noble Around Ari — фасад"
   - src: "bangkok/novostroyki/noble-around-ari/12.webp"
     alt: "Noble Around Ari — вход"
   - src: "bangkok/novostroyki/noble-around-ari/01.webp"
@@ -39,6 +41,8 @@ images:
     alt: "Noble Around Ari — сад на крыше"
   - src: "bangkok/novostroyki/noble-around-ari/20.webp"
     alt: "Noble Around Ari — коворкинг"
+  - src: "bangkok/novostroyki/noble-around-ari/22.webp"
+    alt: "Noble Around Ari — сад"
   - src: "bangkok/novostroyki/noble-around-ari/03.webp"
     alt: "Noble Around Ari — гостиная"
   - src: "bangkok/novostroyki/noble-around-ari/04.webp"

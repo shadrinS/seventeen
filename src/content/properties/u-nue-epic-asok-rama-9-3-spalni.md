@@ -53,6 +53,8 @@ images:
     alt: "Nue Epic Asok-Rama 9 — клубная зона"
   - src: "bangkok/novostroyki/nue-epic-asok-rama-9/20.webp"
     alt: "Nue Epic Asok-Rama 9 — коворкинг"
+  - src: "bangkok/novostroyki/nue-epic-asok-rama-9/21.webp"
+    alt: "Nue Epic Asok-Rama 9 — вид сверху"
 updated: 2026-12-16
 ---
 
