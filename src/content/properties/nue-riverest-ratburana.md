@@ -16,6 +16,23 @@ features:
   - "Три бассейна и фитнес у реки"
   - "Спа, онсэн и парная"
   - "Парк для питомцев и беговая дорожка"
+layouts:
+  - name: "Студия"
+    area: "22,24–22,77 м²"
+    priceFromTHB: 1820000
+    priceToTHB: 2430000
+  - name: "1 спальня"
+    area: "25,58–32,23 м²"
+    priceFromTHB: 2540000
+    priceToTHB: 3900000
+  - name: "1 спальня Plus"
+    area: "34,01–35,46 м²"
+    priceFromTHB: 3330000
+    priceToTHB: 4220000
+  - name: "2 спальни"
+    area: "47,16–54,31 м²"
+    priceFromTHB: 5780000
+    priceToTHB: 7530000
 images:
   - src: "bangkok/novostroyki/nue-riverest-ratburana/01.webp"
     alt: "Nue Riverest Ratburana — гостиная"

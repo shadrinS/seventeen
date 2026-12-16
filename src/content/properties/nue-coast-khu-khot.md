@@ -16,6 +16,23 @@ features:
   - "Торговый центр в составе проекта"
   - "Бассейн с искусственным пляжем"
   - "10 минут до аэропорта Дон Муанг"
+layouts:
+  - name: "Студия"
+    area: "22,85–23,75 м²"
+    priceFromTHB: 1880000
+    priceToTHB: 2090000
+  - name: "1 спальня"
+    area: "27,05–27,4 м²"
+    priceFromTHB: 2170000
+    priceToTHB: 2490000
+  - name: "1 спальня Plus"
+    area: "36,55–38,9 м²"
+    priceFromTHB: 3080000
+    priceToTHB: 3350000
+  - name: "2 спальни"
+    area: "47,3–48,15 м²"
+    priceFromTHB: 4020000
+    priceToTHB: 4320000
 images:
   - src: "bangkok/novostroyki/nue-coast-khu-khot/01.webp"
     alt: "Nue Coast Khu Khot Station — гостиная-столовая"

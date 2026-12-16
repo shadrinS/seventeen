@@ -28,6 +28,8 @@ const properties = defineCollection({
     toBeach: z.string().optional(), // "600 м до пляжа"
     ownership: z.string().optional(), // "Фрихолд (иностранная квота)"
     features: z.array(z.string()).default([]),
+    // Планировки новостройки с ценами застройщика: name "1 спальня", area "26–30 м²"
+    layouts: z.array(z.object({ name: z.string(), area: z.string(), priceFromTHB: z.number(), priceToTHB: z.number().optional() })).default([]),
     images: z.array(z.object({ src: z.string(), alt: z.string() })).default([]), // путь в R2
     featured: z.boolean().default(false), // показать на главной
     draft: z.boolean().default(false), // черновик: виден только при разработке

@@ -16,6 +16,21 @@ features:
   - "Рядом Seacon Square и ночной рынок"
   - "Бассейн и фитнес"
   - "Сад, барбекю и коворкинг на крыше"
+layouts:
+  - name: "Студия"
+    area: "22,59–23,06 м²"
+    priceFromTHB: 1570000
+    priceToTHB: 1612000
+  - name: "1 спальня"
+    area: "28,04 м²"
+    priceFromTHB: 1803000
+  - name: "1 спальня L"
+    area: "30,63–30,68 м²"
+    priceFromTHB: 1820000
+    priceToTHB: 1977000
+  - name: "2 спальни Plus"
+    area: "53,17 м²"
+    priceFromTHB: 3836000
 images:
   - src: "bangkok/novostroyki/nue-z-square-suan-luang/01.webp"
     alt: "Nue Z-Square Suan Luang — гостиная"

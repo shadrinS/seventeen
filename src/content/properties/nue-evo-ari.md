@@ -16,6 +16,19 @@ features:
   - "Более 6 зон отдыха на крыше"
   - "Бассейн, фитнес, коворкинг"
   - "Детский клуб и кинозал"
+layouts:
+  - name: "1 спальня"
+    area: "30,13–30,92 м²"
+    priceFromTHB: 5527000
+    priceToTHB: 6146000
+  - name: "1 спальня Plus"
+    area: "34,78–35 м²"
+    priceFromTHB: 6603000
+    priceToTHB: 7103000
+  - name: "2 спальни"
+    area: "45,21–56,31 м²"
+    priceFromTHB: 8702000
+    priceToTHB: 10347000
 images:
   - src: "bangkok/novostroyki/nue-evo-ari/01.webp"
     alt: "Nue Evo Ari — гостиная"
