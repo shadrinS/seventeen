@@ -3,6 +3,7 @@ title: "2 спальни, 51 м² — Embassy"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Embassy One Pattaya"
 summary: "Квартира, 2 спальни площадью 51 м² на 6-м этаже в Embassy, Джомтьен. Вид: город. Новая мебель."
 priceTHB: 5510000
 bedrooms: "2 спальни"
