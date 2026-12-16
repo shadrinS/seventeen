@@ -7,8 +7,15 @@ const beds = [...new Set(items.map((p) => p.data.bedrooms).filter(Boolean) as st
 const districts = [...new Set(items.map((p) => p.data.district))].sort((a, b) => a.localeCompare(b, 'ru'));
 const prices = [2_000_000, 3_000_000, 5_000_000, 8_000_000, 15_000_000];
 const thb = new Intl.NumberFormat('ru-RU');
+const TYPES: [string, string][] = [['vtorichnyy-rynok', 'Вторичка'], ['novostroyki', 'Новостройки'], ['doma-i-villy', 'Дома и виллы']];
+const types = TYPES.filter(([k]) => items.some((p) => p.data.type === k));
 ---
 <form class="filters" data-filters aria-label="Фильтры" onsubmit="return false">
+  {types.length > 1 && (
+    <label>Тип
+      <select name="type"><option value="">Все</option>{types.map(([k, t]) => <option value={k}>{t}</option>)}</select>
+    </label>
+  )}
   <label>Спальни
     <select name="beds"><option value="">Любые</option>{beds.map((b) => <option value={b}>{b}</option>)}</select>
   </label>
@@ -36,10 +43,10 @@ const thb = new Intl.NumberFormat('ru-RU');
     const empty = document.querySelector<HTMLElement>('[data-empty]')!;
     const apply = () => {
       const f = new FormData(form);
-      const beds = f.get('beds'), district = f.get('district'), max = Number(f.get('max')) || Infinity, sea = f.get('sea'), sort = f.get('sort');
+      const type = f.get('type'), beds = f.get('beds'), district = f.get('district'), max = Number(f.get('max')) || Infinity, sea = f.get('sea'), sort = f.get('sort');
       let shown = 0;
       for (const c of cards) {
-        const ok = (!beds || c.dataset.beds === beds) && (!district || c.dataset.district === district)
+        const ok = (!type || c.dataset.type === type) && (!beds || c.dataset.beds === beds) && (!district || c.dataset.district === district)
           && (Number(c.dataset.price) || 0) <= max && (!sea || /мор/i.test(c.dataset.view ?? ''));
         c.hidden = !ok; if (ok) shown++;
       }
