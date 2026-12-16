@@ -9,7 +9,8 @@ import { SITE, CITIES } from '../config';
 import { getProperties, getGuides, formatDate } from '../lib/content';
 
 const all = await getProperties();
-const featured = (all.some((p) => p.data.featured) ? all.filter((p) => p.data.featured) : all).slice(0, 3);
+const withPhotos = all.filter((p) => p.data.images.length > 0 && !p.data.draft);
+const featured = (all.some((p) => p.data.featured && !p.data.draft) ? all.filter((p) => p.data.featured && !p.data.draft) : withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')).length >= 3 ? withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')) : withPhotos.length ? withPhotos : all).slice(0, 3);
 const guides = (await getGuides()).slice(0, 3);
 
 const cities = [
@@ -56,7 +57,7 @@ const cities = [
   <section class="wrap section" id="objects">
     <div class="section__row">
       <h2 class="h2">Проекты, которые советуем сейчас</h2>
-      <a href="/pattaya/" class="more">Все объекты →</a>
+      <a href="/pattaya/vtorichnyy-rynok/" class="more">Все объекты →</a>
     </div>
     <PropertyGrid items={featured} />
   </section>

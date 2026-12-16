@@ -7,7 +7,7 @@ const { property } = Astro.props;
 const p = property.data;
 const cover = p.images[0];
 ---
-<article class="card">
+<article class="card" data-card data-beds={p.bedrooms ?? ''} data-district={p.district} data-price={p.priceTHB ?? p.priceFromTHB ?? ''} data-area={parseFloat(p.areaSqm ?? '') || ''} data-view={p.view ?? ''}>
   <a href={`/objects/${property.id}/`} class="card__link">
     <Picture src={cover?.src} alt={cover?.alt ?? p.title} label="Фото объекта" />
     <div class="eyebrow card__place">{CITIES[p.city].name} · {p.district}</div>
@@ -16,6 +16,8 @@ const cover = p.images[0];
   <dl class="card__facts">
     <div><dt>Цена</dt><dd>{formatPrice(p)}</dd></div>
     {p.completion && <div><dt>Сдача</dt><dd>{p.completion}</dd></div>}
+    {!p.completion && p.areaSqm && <div><dt>{p.bedrooms ?? 'Площадь'}</dt><dd>{p.areaSqm}{p.floor && `, ${p.floor} этаж`}</dd></div>}
+    {p.view && <div><dt>Вид</dt><dd>{p.view.replace(/^На /, '')}</dd></div>}
   </dl>
 </article>
 <style>

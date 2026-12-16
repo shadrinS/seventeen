@@ -14,6 +14,7 @@ export async function getStaticPaths() {
 const { property } = Astro.props as { property: Property };
 const p = property.data;
 const { Content } = await render(property);
+const hasText = Boolean(property.body?.trim()) || p.features.length > 0;
 const c = CITIES[p.city];
 const t = PROPERTY_TYPES[p.type];
 const site = Astro.site!.href.replace(/\/$/, '');
@@ -24,12 +25,18 @@ const facts = [
   ['Цена', formatPrice(p)],
   ['Район', p.district],
   ['Тип', t.one],
+  ['Спальни', p.bedrooms],
+  ['Площадь', p.areaSqm],
+  ['Участок', p.landSqm],
+  ['Этаж', p.floor],
+  ['Вид', p.view],
+  ['Мебель', p.furnishing],
   ['Сдача', p.completion],
   ['Застройщик', p.developer],
   ['Планировки', p.units],
-  ['Площадь', p.areaSqm],
   ['До пляжа', p.toBeach],
   ['Собственность', p.ownership],
+  ['Налоги и сборы', p.fees],
 ].filter(([, v]) => v) as [string, string][];
 
 const ld = {
@@ -45,24 +52,42 @@ const ld = {
     '@type': p.type === 'doma-i-villy' ? 'SingleFamilyResidence' : 'Apartment',
     name: p.title,
     address: { '@type': 'PostalAddress', addressLocality: p.city === 'pattaya' ? 'Pattaya' : 'Bangkok', addressRegion: p.district, addressCountry: 'TH' },
+    ...(p.areaSqm ? { floorSize: { '@type': 'QuantitativeValue', value: parseFloat(p.areaSqm), unitCode: 'MTK' } } : {}),
+    ...(p.bedrooms ? { numberOfBedrooms: p.bedrooms === 'Студия' ? 0 : parseInt(p.bedrooms) } : {}),
   },
-  ...(p.priceFromTHB
-    ? { offers: { '@type': 'Offer', price: p.priceFromTHB, priceCurrency: 'THB', availability: 'https://schema.org/InStock', url } }
+  ...((p.priceTHB ?? p.priceFromTHB)
+    ? { offers: { '@type': 'Offer', price: p.priceTHB ?? p.priceFromTHB, priceCurrency: 'THB', availability: 'https://schema.org/InStock', url } }
     : {}),
 };
 const waText = encodeURIComponent(`Здравствуйте! Интересует ${p.title} (${c.name}).`);
 const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kontakty/';
 ---
-<Base title={`${p.title} — ${t.one.toLowerCase()} ${c.in}`} description={p.summary} image={images[0]?.url} jsonLd={[ld]} noindex={p.draft}>
+<Base title={`${p.title}, ${p.district} — купить ${c.in}`} description={p.summary} image={images[0]?.url} jsonLd={[ld]} noindex={p.draft}>
   <div class="wrap">
     <Breadcrumbs items={[{ label: c.name, href: `/${p.city}/` }, { label: t.name, href: `/${p.city}/${p.type}/` }, { label: p.title }]} />
     <header class="page-head">
       <div class="eyebrow">{c.name} · {p.district}</div>
       <h1>{p.title}</h1>
-      <p class="lead">{p.summary}</p>
     </header>
 
-    <section class="gallery section" aria-label="Фотографии">
+    {images.length > 0 && (
+      <section class="carousel section" aria-label="Фотографии">
+        <div class="carousel__box" data-carousel>
+        <div class="carousel__track" data-track>
+          {images.map((img, i) => <Picture class="carousel__slide" src={img.src} alt={img.alt} ratio="4 / 3" eager={i === 0} sizes="100vw" />)}
+        </div>
+        {images.length > 1 && (
+          <>
+            <button type="button" class="carousel__btn carousel__btn--prev" data-prev aria-label="Предыдущее фото">‹</button>
+            <button type="button" class="carousel__btn carousel__btn--next" data-next aria-label="Следующее фото">›</button>
+            <div class="carousel__count" aria-live="polite"><span data-index>1</span> / {images.length}</div>
+          </>
+        )}
+        </div>
+      </section>
+    )}
+
+    <section class:list={['gallery section', { 'gallery--desktop': images.length > 0 }]} aria-label="Фотографии">
       {images.length ? (
         images.slice(0, 5).map((img, i) => <Picture class={i === 0 ? 'gallery__main' : ''} src={img.src} alt={img.alt} ratio={i === 0 ? '4 / 3' : '1 / 1'} eager={i === 0} />)
       ) : (
@@ -70,8 +95,8 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
       )}
     </section>
 
-    <div class="layout section">
-      <article class="prose">
+    <div class:list={['layout section', { 'layout--solo': !hasText }]}>
+      {hasText && <article class="prose">
         <Content />
         {p.features.length > 0 && (
           <>
@@ -79,7 +104,7 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
             <ul>{p.features.map((f) => <li>{f}</li>)}</ul>
           </>
         )}
-      </article>
+      </article>}
       <aside class="facts">
         <dl>
           {facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}
@@ -88,16 +113,51 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
         <p class="muted facts__note">Пришлём планировки, актуальные цены и покажем объект по видео.</p>
       </aside>
     </div>
+    {images.length > 5 && (
+      <section class="section more-photos gallery--desktop" aria-label="Все фотографии">
+        <h2 class="h2">Все фото ({images.length})</h2>
+        <div class="more-photos__grid">
+          {images.slice(5).map((img) => <Picture src={img.src} alt={img.alt} ratio="4 / 3" sizes="(max-width: 720px) 50vw, 25vw" />)}
+        </div>
+      </section>
+    )}
   </div>
   <ContactBlock />
 </Base>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
+    const track = root.querySelector<HTMLElement>('[data-track]')!;
+    const idx = root.querySelector<HTMLElement>('[data-index]');
+    const go = (d: number) => track.scrollBy({ left: d * track.clientWidth, behavior: 'smooth' });
+    root.querySelector('[data-prev]')?.addEventListener('click', () => go(-1));
+    root.querySelector('[data-next]')?.addEventListener('click', () => go(1));
+    track.addEventListener('scroll', () => {
+      if (idx) idx.textContent = String(Math.round(track.scrollLeft / track.clientWidth) + 1);
+    }, { passive: true });
+  });
+</script>
 <style>
+  .carousel { display: none; }
+  .carousel__box { position: relative; }
+  .carousel__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: var(--radius); overscroll-behavior-x: contain; }
+  .carousel__track::-webkit-scrollbar { display: none; }
+  .carousel__track :global(.carousel__slide) { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; border-radius: 0; }
+  .carousel__count { position: absolute; right: 12px; bottom: 12px; background: rgba(0,0,0,.6); color: #fff; font-size: 14px; font-weight: 600; padding: 4px 10px; border-radius: 999px; }
+  .carousel__btn { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border: 0; border-radius: 999px; background: rgba(255,255,255,.85); color: #000; font-size: 26px; line-height: 1; cursor: pointer; }
+  .carousel__btn--prev { left: 10px; } .carousel__btn--next { right: 10px; }
+  @media (max-width: 720px) {
+    .carousel { display: block; }
+    .gallery--desktop { display: none !important; }
+    .carousel__btn { display: none; }
+  }
   .gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; }
   .gallery :global(.gallery__main) { grid-column: 1 / -1; }
   @media (min-width: 900px) {
     .gallery:has(> :nth-child(3)) :global(.gallery__main) { grid-column: 1; grid-row: span 2; }
     .gallery:has(> :nth-child(3)) { grid-template-columns: 2fr 1fr 1fr; }
   }
+  .more-photos { display: flex; flex-direction: column; gap: 24px; }
+  .more-photos__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
   .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 48px; align-items: start; }
   .facts { position: sticky; top: 24px; background: var(--surface); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 20px; }
   .facts dl { margin: 0; display: flex; flex-direction: column; }
@@ -105,5 +165,6 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
   .facts dt { color: var(--muted); }
   .facts dd { margin: 0; font-weight: 700; text-align: right; }
   .facts__note { font-size: 14px; }
+  .layout--solo { grid-template-columns: minmax(0, 560px); }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .facts { position: static; } }
 </style>

@@ -1,0 +1,31 @@
+---
+title: "Студия, 45 м² — Markland"
+city: pattaya
+type: vtorichnyy-rynok
+district: "Центр"
+summary: "Студия площадью 45 м² на 11-м этаже в Markland, Центр. Вид: море. Полностью меблирована."
+priceTHB: 4100000
+bedrooms: "Студия"
+areaSqm: "45 м²"
+floor: "11"
+view: "На море"
+furnishing: "Полностью меблирована"
+ownership: "Иностранная квота (фрихолд)"
+fees: "Пополам с продавцом"
+featured: true
+images:
+  - { src: "pattaya/resale/markland-studio-45m-11fl/07.webp", alt: "Студия, 45 м² — Markland — фото 1" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/01.webp", alt: "Студия, 45 м² — Markland — фото 2" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/02.webp", alt: "Студия, 45 м² — Markland — фото 3" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/03.webp", alt: "Студия, 45 м² — Markland — фото 4" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/04.webp", alt: "Студия, 45 м² — Markland — фото 5" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/05.webp", alt: "Студия, 45 м² — Markland — фото 6" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/06.webp", alt: "Студия, 45 м² — Markland — фото 7" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/08.webp", alt: "Студия, 45 м² — Markland — фото 8" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/09.webp", alt: "Студия, 45 м² — Markland — фото 9" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/10.webp", alt: "Студия, 45 м² — Markland — фото 10" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/11.webp", alt: "Студия, 45 м² — Markland — фото 11" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/12.webp", alt: "Студия, 45 м² — Markland — фото 12" }
+  - { src: "pattaya/resale/markland-studio-45m-11fl/13.webp", alt: "Студия, 45 м² — Markland — фото 13" }
+updated: 2026-11-04
+---
