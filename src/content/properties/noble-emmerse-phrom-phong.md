@@ -17,10 +17,10 @@ features:
   - "Потолки 2,75 м"
   - "Парковка почти для каждой квартиры"
 images:
-  - src: "bangkok/novostroyki/noble-emmerse-phrom-phong/11.webp"
-    alt: "Noble Emmerse Phrom Phong — вид на проект"
   - src: "bangkok/novostroyki/noble-emmerse-phrom-phong/12.webp"
     alt: "Noble Emmerse Phrom Phong — фасад"
+  - src: "bangkok/novostroyki/noble-emmerse-phrom-phong/11.webp"
+    alt: "Noble Emmerse Phrom Phong — вид на проект"
   - src: "bangkok/novostroyki/noble-emmerse-phrom-phong/01.webp"
     alt: "Noble Emmerse Phrom Phong — гостиная"
   - src: "bangkok/novostroyki/noble-emmerse-phrom-phong/10.webp"

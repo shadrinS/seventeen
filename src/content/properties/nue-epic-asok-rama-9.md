@@ -17,10 +17,10 @@ features:
   - "Коворкинг, фитнес, детская комната"
   - "Pet-friendly корпус"
 images:
-  - src: "bangkok/novostroyki/nue-epic-asok-rama-9/13.webp"
-    alt: "Nue Epic Asok-Rama 9 — въезд"
   - src: "bangkok/novostroyki/nue-epic-asok-rama-9/14.webp"
     alt: "Nue Epic Asok-Rama 9 — фасад"
+  - src: "bangkok/novostroyki/nue-epic-asok-rama-9/13.webp"
+    alt: "Nue Epic Asok-Rama 9 — въезд"
   - src: "bangkok/novostroyki/nue-epic-asok-rama-9/01.webp"
     alt: "Nue Epic Asok-Rama 9 — гостиная"
   - src: "bangkok/novostroyki/nue-epic-asok-rama-9/15.webp"
