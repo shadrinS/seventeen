@@ -1,11 +1,12 @@
 ---
-title: "Дом A, 3 спальни — Glory Village"
+title: "Дом A, 3 спальни, 450 м² — Glory Village"
 city: "pattaya"
 type: "doma-i-villy"
 district: "Хуай Яй"
-summary: "Дом A, 3 спальни в проекте Glory Village, от 19 280 000 ฿ до 25 420 000 ฿."
+summary: "Дом A, 3 спальни в проекте Glory Village, 450 м², от 19 280 000 ฿ до 25 420 000 ฿."
 priceFromTHB: 19280000
 bedrooms: "3 спальни"
+areaSqm: "450 м²"
 developer: "Thaihe Global Group"
 project: "glory-village"
 mapQuery: "Glory Village Pattaya"
@@ -45,7 +46,7 @@ images:
 updated: 2026-12-16
 ---
 
-«Дом A, 3 спальни» в проекте [Glory Village](/objects/glory-village/). Цена от 19 280 000 ฿ до 25 420 000 ฿. Цена зависит от участка и расположения.
+«Дом A, 3 спальни» площадью 450 м² в проекте [Glory Village](/objects/glory-village/). Цена от 19 280 000 ฿ до 25 420 000 ฿. Цена зависит от участка и расположения.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/glory-village/). Подберём вариант под ваш бюджет.
 

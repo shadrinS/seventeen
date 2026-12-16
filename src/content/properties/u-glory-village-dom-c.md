@@ -1,11 +1,12 @@
 ---
-title: "Дом C, 4 спальни — Glory Village"
+title: "Дом C, 4 спальни, 650 м² — Glory Village"
 city: "pattaya"
 type: "doma-i-villy"
 district: "Хуай Яй"
-summary: "Дом C, 4 спальни в проекте Glory Village, от 32 400 000 ฿ до 47 000 000 ฿."
+summary: "Дом C, 4 спальни в проекте Glory Village, 650 м², от 32 400 000 ฿ до 47 000 000 ฿."
 priceFromTHB: 32400000
 bedrooms: "4 спальни"
+areaSqm: "650 м²"
 developer: "Thaihe Global Group"
 project: "glory-village"
 mapQuery: "Glory Village Pattaya"
@@ -45,7 +46,7 @@ images:
 updated: 2026-12-16
 ---
 
-«Дом C, 4 спальни» в проекте [Glory Village](/objects/glory-village/). Цена от 32 400 000 ฿ до 47 000 000 ฿. Цена зависит от участка и расположения.
+«Дом C, 4 спальни» площадью 650 м² в проекте [Glory Village](/objects/glory-village/). Цена от 32 400 000 ฿ до 47 000 000 ฿. Цена зависит от участка и расположения.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/glory-village/). Подберём вариант под ваш бюджет.
 
