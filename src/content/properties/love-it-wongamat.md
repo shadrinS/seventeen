@@ -10,6 +10,7 @@ developer: "Global Top Group"
 mapQuery: "Love It Wongamat Beach, Pattaya"
 units: "студии, 1 спальня, 2 спальни"
 areaSqm: "26–61 м²"
+featured: true
 furnishing: "Встроенная мебель, кухня и кондиционеры"
 ownership: "Фрихолд (иностранная квота)"
 features:

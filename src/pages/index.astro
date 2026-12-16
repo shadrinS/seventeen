@@ -10,7 +10,7 @@ import { getListings, getGuides, formatDate } from '../lib/content';
 
 const all = await getListings();
 const withPhotos = all.filter((p) => p.data.images.length > 0 && !p.data.draft);
-const featured = (all.some((p) => p.data.featured && !p.data.draft) ? all.filter((p) => p.data.featured && !p.data.draft) : withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')).length >= 3 ? withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')) : withPhotos.length ? withPhotos : all).slice(0, 3);
+const featured = (all.some((p) => p.data.featured && !p.data.draft) ? all.filter((p) => p.data.featured && !p.data.draft).sort((a, b) => Number(b.data.type === 'novostroyki') - Number(a.data.type === 'novostroyki')) : withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')).length >= 3 ? withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')) : withPhotos.length ? withPhotos : all).slice(0, 6);
 const guides = (await getGuides()).slice(0, 3);
 
 const cities = [

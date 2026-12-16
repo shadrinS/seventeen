@@ -10,6 +10,7 @@ developer: "Dusit Groups"
 mapQuery: "Pristine Park 3, Pattaya"
 units: "студии, 1 спальня, 2 спальни"
 areaSqm: "25–67 м²"
+featured: true
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "Шесть малоэтажных корпусов"

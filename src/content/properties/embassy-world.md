@@ -9,6 +9,7 @@ developer: "The Embassy Development"
 mapQuery: "12.88569,100.88694"
 units: "студии, 1 спальня, 2 спальни"
 areaSqm: "25–69 м²"
+featured: true
 furnishing: "Мебельный пакет включён"
 ownership: "Фрихолд (иностранная квота)"
 features:
