@@ -44,11 +44,11 @@ images:
   - src: "pattaya/novostroyki/grand-solaire-noble/12.webp"
     alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 34 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/13.webp"
-    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/14.webp"
-    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/18.webp"
-    alt: "Grand Solaire Noble — шоу-рум студии 22,5 м²"
+    alt: "Grand Solaire Noble — шоу-рум студии 23 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/19.webp"
     alt: "Grand Solaire Noble — ванная в шоу-руме 1BR"
 updated: 2026-12-16
@@ -60,4 +60,4 @@ updated: 2026-12-16
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/grand-solaire-noble/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 09.11.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

@@ -40,7 +40,7 @@ images:
   - src: "pattaya/novostroyki/pristine-park-3/11.webp"
     alt: "Pristine Park 3 — детская комната"
   - src: "pattaya/novostroyki/pristine-park-3/12.webp"
-    alt: "Pristine Park 3 — гостиная в шоу-руме 2BR 65,5 м²"
+    alt: "Pristine Park 3 — гостиная в шоу-руме 2BR 66 м²"
   - src: "pattaya/novostroyki/pristine-park-3/13.webp"
     alt: "Pristine Park 3 — кухня в шоу-руме 2BR"
   - src: "pattaya/novostroyki/pristine-park-3/14.webp"
@@ -58,4 +58,4 @@ updated: 2026-12-16
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/pristine-park-3/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 23.11.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

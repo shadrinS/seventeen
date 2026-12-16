@@ -10,7 +10,7 @@ import { getListings, getGuides, formatDate } from '../lib/content';
 
 const all = await getListings();
 const withPhotos = all.filter((p) => p.data.images.length > 0 && !p.data.draft);
-const featured = (all.some((p) => p.data.featured && !p.data.draft) ? all.filter((p) => p.data.featured && !p.data.draft) : withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')).length >= 3 ? withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')) : withPhotos.length ? withPhotos : all).slice(0, 3);
+const featured = (all.some((p) => p.data.featured && !p.data.draft && p.data.type === 'novostroyki') ? all.filter((p) => p.data.featured && !p.data.draft && p.data.type === 'novostroyki') : withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')).length >= 3 ? withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')) : withPhotos.length ? withPhotos : all).slice(0, 3);
 const guides = (await getGuides()).slice(0, 3);
 
 const cities = [
@@ -57,7 +57,7 @@ const cities = [
   <section class="wrap section" id="objects">
     <div class="section__row">
       <h2 class="h2">Проекты, которые советуем сейчас</h2>
-      <a href="/pattaya/vtorichnyy-rynok/" class="more">Все объекты →</a>
+      <a href="/pattaya/novostroyki/" class="more">Все объекты →</a>
     </div>
     <PropertyGrid items={featured} />
   </section>

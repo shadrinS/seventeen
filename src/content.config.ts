@@ -26,6 +26,7 @@ const properties = defineCollection({
     mapQuery: z.string().optional(), // запрос для Google Карт, если название комплекса не находится
     units: z.string().optional(), // "студии, 1–2 спальни"
     areaSqm: z.string().optional(), // "24–68 м²"
+    unitCount: z.string().optional(), // количество юнитов в проекте: "606"
     toBeach: z.string().optional(), // "600 м до пляжа"
     ownership: z.string().optional(), // "Фрихолд (иностранная квота)"
     features: z.array(z.string()).default([]),

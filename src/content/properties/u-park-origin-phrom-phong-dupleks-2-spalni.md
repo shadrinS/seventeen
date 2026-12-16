@@ -1,12 +1,12 @@
 ---
-title: "Дуплекс, 2 спальни, 87,5 м² — Park Origin Phrom Phong"
+title: "Дуплекс, 2 спальни, 88 м² — Park Origin Phrom Phong"
 city: bangkok
 type: novostroyki
 district: "Пхромпонг (Сукхумвит 24)"
-summary: "Дуплекс, 2 спальни в проекте Park Origin Phrom Phong, 87,5 м², от 16 225 000 ฿."
+summary: "Дуплекс, 2 спальни в проекте Park Origin Phrom Phong, 88 м², от 16 225 000 ฿."
 priceFromTHB: 16225000
 bedrooms: "2 спальни"
-areaSqm: "87,5 м²"
+areaSqm: "88 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Origin Property"
@@ -46,10 +46,10 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «дуплекс, 2 спальни» площадью 87,5 м² в проекте [Park Origin Phrom Phong](/objects/park-origin-phrom-phong/). Цена от 16 225 000 ฿.
+Квартира «дуплекс, 2 спальни» площадью 88 м² в проекте [Park Origin Phrom Phong](/objects/park-origin-phrom-phong/). Цена от 16 225 000 ฿.
 
 С мебелью. Дом уже сдан.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/park-origin-phrom-phong/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 08.12.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

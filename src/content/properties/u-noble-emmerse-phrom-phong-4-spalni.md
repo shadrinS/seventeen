@@ -1,12 +1,12 @@
 ---
-title: "4 спальни, 131,9 м² — Noble Emmerse Phrom Phong"
+title: "4 спальни, 132 м² — Noble Emmerse Phrom Phong"
 city: bangkok
 type: novostroyki
 district: "Пхромпонг (Сукхумвит 30)"
-summary: "4 спальни в проекте Noble Emmerse Phrom Phong, 131,9 м², от 35 524 000 ฿ до 41 973 000 ฿."
+summary: "4 спальни в проекте Noble Emmerse Phrom Phong, 132 м², от 35 524 000 ฿ до 41 973 000 ฿."
 priceFromTHB: 35524000
 bedrooms: "4 спальни"
-areaSqm: "131,9 м²"
+areaSqm: "132 м²"
 furnishing: "Полная отделка"
 completion: "II–III кв. 2030"
 developer: "Noble Development"
@@ -56,10 +56,10 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «4 спальни» площадью 131,9 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 35 524 000 ฿ до 41 973 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «4 спальни» площадью 132 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 35 524 000 ฿ до 41 973 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Срок сдачи: II–III кв. 2030.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/noble-emmerse-phrom-phong/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 08.12.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

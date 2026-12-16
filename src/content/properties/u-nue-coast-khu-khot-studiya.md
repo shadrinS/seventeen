@@ -1,13 +1,13 @@
 ---
-title: "Студия, 22,9–23,8 м² — Nue Coast Khu Khot Station"
+title: "Студия, 23–24 м² — Nue Coast Khu Khot Station"
 city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
 mapQuery: "Nue Coast Khu Khot Station"
-summary: "Студия в проекте Nue Coast Khu Khot Station, 22,9–23,8 м², от 1 880 000 ฿ до 2 090 000 ฿."
+summary: "Студия в проекте Nue Coast Khu Khot Station, 23–24 м², от 1 880 000 ฿ до 2 090 000 ฿."
 priceFromTHB: 1880000
 bedrooms: "Студия"
-areaSqm: "22,9–23,8 м²"
+areaSqm: "23–24 м²"
 furnishing: "С мебелью"
 completion: "III кв. 2027"
 developer: "Noble Development"
@@ -55,10 +55,10 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 22,9–23,8 м² в проекте [Nue Coast Khu Khot Station](/objects/nue-coast-khu-khot/). Цена от 1 880 000 ฿ до 2 090 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «студия» площадью 23–24 м² в проекте [Nue Coast Khu Khot Station](/objects/nue-coast-khu-khot/). Цена от 1 880 000 ฿ до 2 090 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Срок сдачи: III кв. 2027.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/nue-coast-khu-khot/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 08.12.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

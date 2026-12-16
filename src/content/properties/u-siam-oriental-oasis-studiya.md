@@ -1,12 +1,12 @@
 ---
-title: "Студия, 27–30,2 м² — Siam Oriental Oasis"
+title: "Студия, 27–30 м² — Siam Oriental Oasis"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "Студия в проекте Siam Oriental Oasis, 27–30,2 м², от 3 234 702 ฿."
+summary: "Студия в проекте Siam Oriental Oasis, 27–30 м², от 3 234 702 ฿."
 priceFromTHB: 3234702
 bedrooms: "Студия"
-areaSqm: "27–30,2 м²"
+areaSqm: "27–30 м²"
 developer: "Siam Oriental"
 ownership: "Фрихолд (иностранная квота)"
 project: "siam-oriental-oasis"
@@ -49,8 +49,8 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 27–30,2 м² в проекте [Siam Oriental Oasis](/objects/siam-oriental-oasis/). Цена от 3 234 702 ฿.
+Квартира «студия» площадью 27–30 м² в проекте [Siam Oriental Oasis](/objects/siam-oriental-oasis/). Цена от 3 234 702 ฿.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/siam-oriental-oasis/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 05.11.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

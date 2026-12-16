@@ -1,12 +1,12 @@
 ---
-title: "Студия, 22,5 м² — Grand Solaire Noble"
+title: "Студия, 23 м² — Grand Solaire Noble"
 city: "pattaya"
 type: "novostroyki"
 district: "Южная Паттайя"
-summary: "Студия в проекте Grand Solaire Noble, 22,5 м², от 4 250 000 ฿ до 4 480 000 ฿."
+summary: "Студия в проекте Grand Solaire Noble, 23 м², от 4 250 000 ฿ до 4 480 000 ฿."
 priceFromTHB: 4250000
 bedrooms: "Студия"
-areaSqm: "22,5 м²"
+areaSqm: "23 м²"
 completion: "IV кв. 2028"
 developer: "SLR Development"
 ownership: "Фрихолд (иностранная квота)"
@@ -14,7 +14,7 @@ project: "grand-solaire-noble"
 mapQuery: "12.92026,100.87759"
 images:
   - src: "pattaya/novostroyki/grand-solaire-noble/18.webp"
-    alt: "Grand Solaire Noble — шоу-рум студии 22,5 м²"
+    alt: "Grand Solaire Noble — шоу-рум студии 23 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/05.webp"
     alt: "Grand Solaire Noble — гостиная (визуализация)"
   - src: "pattaya/novostroyki/grand-solaire-noble/02.webp"
@@ -40,9 +40,9 @@ images:
   - src: "pattaya/novostroyki/grand-solaire-noble/12.webp"
     alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 34 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/13.webp"
-    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/14.webp"
-    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/15.webp"
     alt: "Grand Solaire Noble — гостиная в шоу-руме 2BR 94 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/16.webp"
@@ -54,10 +54,10 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 22,5 м² в проекте [Grand Solaire Noble](/objects/grand-solaire-noble/). Цена от 4 250 000 ฿ до 4 480 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «студия» площадью 23 м² в проекте [Grand Solaire Noble](/objects/grand-solaire-noble/). Цена от 4 250 000 ฿ до 4 480 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2028.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/grand-solaire-noble/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 09.11.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

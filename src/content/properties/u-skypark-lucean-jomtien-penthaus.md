@@ -1,11 +1,11 @@
 ---
-title: "Пентхаус, 135,8 м² — Skypark Lucean Jomtien"
+title: "Пентхаус, 136 м² — Skypark Lucean Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "Пентхаус в проекте Skypark Lucean Jomtien, 135,8 м², от 37 900 000 ฿."
+summary: "Пентхаус в проекте Skypark Lucean Jomtien, 136 м², от 37 900 000 ฿."
 priceFromTHB: 37900000
-areaSqm: "135,8 м²"
+areaSqm: "136 м²"
 completion: "IV кв. 2028"
 ownership: "Фрихолд (иностранная квота)"
 project: "skypark-lucean-jomtien"
@@ -50,10 +50,10 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «пентхаус» площадью 135,8 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 37 900 000 ฿.
+Квартира «пентхаус» площадью 136 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 37 900 000 ฿.
 
 Сдача: IV кв. 2028.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/skypark-lucean-jomtien/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 28.09.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

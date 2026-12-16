@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 43,2–48,2 м² — Siam Oriental Oasis"
+title: "1 спальня, 43–48 м² — Siam Oriental Oasis"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "1 спальня в проекте Siam Oriental Oasis, 43,2–48,2 м², от 4 061 456 ฿."
+summary: "1 спальня в проекте Siam Oriental Oasis, 43–48 м², от 4 061 456 ฿."
 priceFromTHB: 4061456
 bedrooms: "1 спальня"
-areaSqm: "43,2–48,2 м²"
+areaSqm: "43–48 м²"
 developer: "Siam Oriental"
 ownership: "Фрихолд (иностранная квота)"
 project: "siam-oriental-oasis"
@@ -49,8 +49,8 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 43,2–48,2 м² в проекте [Siam Oriental Oasis](/objects/siam-oriental-oasis/). Цена от 4 061 456 ฿.
+Квартира «1 спальня» площадью 43–48 м² в проекте [Siam Oriental Oasis](/objects/siam-oriental-oasis/). Цена от 4 061 456 ฿.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/siam-oriental-oasis/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 05.11.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

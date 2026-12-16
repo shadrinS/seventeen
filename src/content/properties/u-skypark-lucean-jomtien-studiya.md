@@ -1,12 +1,12 @@
 ---
-title: "Студия, 29,9–32,9 м² — Skypark Lucean Jomtien"
+title: "Студия, 30–33 м² — Skypark Lucean Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "Студия в проекте Skypark Lucean Jomtien, 29,9–32,9 м², от 4 579 516 ฿."
+summary: "Студия в проекте Skypark Lucean Jomtien, 30–33 м², от 4 579 516 ฿."
 priceFromTHB: 4579516
 bedrooms: "Студия"
-areaSqm: "29,9–32,9 м²"
+areaSqm: "30–33 м²"
 completion: "IV кв. 2028"
 ownership: "Фрихолд (иностранная квота)"
 project: "skypark-lucean-jomtien"
@@ -51,10 +51,10 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 29,9–32,9 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 4 579 516 ฿.
+Квартира «студия» площадью 30–33 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 4 579 516 ฿.
 
 Сдача: IV кв. 2028.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/skypark-lucean-jomtien/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
-Цены застройщика на 28.09.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
+Цены от застройщика. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
