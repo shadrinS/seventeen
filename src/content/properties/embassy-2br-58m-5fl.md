@@ -26,7 +26,6 @@ images:
   - { src: "pattaya/resale/embassy-2br-58m-5fl/11.webp", alt: "2 спальни, 58 м² — Embassy — фото 11" }
   - { src: "pattaya/resale/embassy-2br-58m-5fl/12.webp", alt: "2 спальни, 58 м² — Embassy — фото 12" }
   - { src: "pattaya/resale/embassy-2br-58m-5fl/13.webp", alt: "2 спальни, 58 м² — Embassy — фото 13" }
-  - { src: "pattaya/resale/embassy-2br-58m-5fl/14.webp", alt: "2 спальни, 58 м² — Embassy — фото 14" }
-  - { src: "pattaya/resale/embassy-2br-58m-5fl/15.webp", alt: "2 спальни, 58 м² — Embassy — фото 15" }
+  - { src: "pattaya/resale/embassy-2br-58m-5fl/15.webp", alt: "2 спальни, 58 м² — Embassy — фото 14" }
 updated: 2026-11-04
 ---

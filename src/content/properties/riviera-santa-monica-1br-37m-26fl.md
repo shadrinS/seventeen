@@ -19,13 +19,12 @@ images:
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/03.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 4" }
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/05.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 5" }
   - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/06.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 6" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/07.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 7" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/08.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 8" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/09.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 9" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/10.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 10" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/11.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 11" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/12.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 12" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/13.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 13" }
-  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/14.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 14" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/08.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 7" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/09.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 8" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/10.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 9" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/11.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 10" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/12.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 11" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/13.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 12" }
+  - { src: "pattaya/resale/riviera-santa-monica-1br-37m-26fl/14.webp", alt: "1 спальня, 37 м² — Riviera Santa Monica — фото 13" }
 updated: 2026-11-04
 ---

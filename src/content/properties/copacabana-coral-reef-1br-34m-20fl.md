@@ -25,16 +25,15 @@ images:
   - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/10.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 10" }
   - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/11.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 11" }
   - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/12.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 12" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/13.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 13" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/14.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 14" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/15.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 15" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/16.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 16" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/17.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 17" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/18.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 18" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/19.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 19" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/20.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 20" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/21.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 21" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/22.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 22" }
-  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/23.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 23" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/14.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 13" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/15.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 14" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/16.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 15" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/17.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 16" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/18.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 17" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/19.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 18" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/20.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 19" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/21.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 20" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/22.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 21" }
+  - { src: "pattaya/resale/copacabana-coral-reef-1br-34m-20fl/23.webp", alt: "1 спальня, 34 м² — Copacabana Coral Reef — фото 22" }
 updated: 2026-11-04
 ---
