@@ -3,6 +3,7 @@ title: "1 спальня, 27 м² — Edge"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
+mapQuery: "Edge Central Pattaya"
 summary: "Квартира, 1 спальня площадью 27 м² на 9-м этаже в Edge, Центр. Вид: город. Полностью меблирована."
 priceTHB: 5400000
 bedrooms: "1 спальня"

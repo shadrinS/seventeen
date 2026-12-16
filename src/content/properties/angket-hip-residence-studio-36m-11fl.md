@@ -3,6 +3,7 @@ title: "Студия, 36 м² — Angket Hip Residence"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Angket Condominium"
 summary: "Студия площадью 36 м² на 11-м этаже в Angket Hip Residence, Джомтьен. Вид: город. Полностью меблирована."
 priceTHB: 1310000
 bedrooms: "Студия"

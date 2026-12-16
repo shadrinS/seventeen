@@ -3,6 +3,7 @@ title: "2 спальни, 63 м² — Dusit Park 1"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Паттайя"
+mapQuery: "Dusit Grand Park 1"
 summary: "Квартира, 2 спальни площадью 63 м² на 6-м этаже в Dusit Park 1, Паттайя. Вид: бассейн. Меблирована, с ремонтом."
 priceTHB: 4160000
 bedrooms: "2 спальни"

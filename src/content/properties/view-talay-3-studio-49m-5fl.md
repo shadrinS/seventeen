@@ -3,6 +3,7 @@ title: "Студия, 49 м² — View Talay 3"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
+mapQuery: "View Talay Condo 3A, Pattaya"
 summary: "Студия площадью 49 м² на 5-м этаже в View Talay 3, Пратамнак. Вид: море. Полностью меблирована."
 priceTHB: 4100000
 bedrooms: "Студия"

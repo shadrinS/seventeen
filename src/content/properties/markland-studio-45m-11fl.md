@@ -3,6 +3,7 @@ title: "Студия, 45 м² — Markland"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Центр"
+mapQuery: "Markland Seaside Pattaya"
 summary: "Студия площадью 45 м² на 11-м этаже в Markland, Центр. Вид: море. Полностью меблирована."
 priceTHB: 4100000
 bedrooms: "Студия"

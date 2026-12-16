@@ -3,6 +3,7 @@ title: "1 спальня, 33 м² — Embassy"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Embassy One Pattaya"
 summary: "Квартира, 1 спальня площадью 33 м² на 7-м этаже в Embassy, Джомтьен. Вид: бассейн. Полностью меблирована."
 priceTHB: 5240000
 bedrooms: "1 спальня"

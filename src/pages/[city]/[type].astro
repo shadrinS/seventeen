@@ -6,7 +6,7 @@ import PropertyFilters from '../../components/PropertyFilters.astro';
 import ContactBlock from '../../components/ContactBlock.astro';
 import { CITIES, CITY_TYPES, PROPERTY_TYPES, type CityKey, type PropertyTypeKey } from '../../config';
 import { TYPE_COPY } from '../../lib/cityCopy';
-import { getProperties } from '../../lib/content';
+import { getListings } from '../../lib/content';
 
 export function getStaticPaths() {
   return (Object.keys(CITY_TYPES) as CityKey[]).flatMap((city) => CITY_TYPES[city].map((type) => ({ params: { city, type } })));
@@ -16,7 +16,7 @@ const type = Astro.params.type as PropertyTypeKey;
 const c = CITIES[city];
 const t = PROPERTY_TYPES[type];
 const title = `${t.name} ${c.in}`;
-const items = (await getProperties()).filter((p) => p.data.city === city && p.data.type === type);
+const items = (await getListings()).filter((p) => p.data.city === city && p.data.type === type);
 ---
 <Base title={title} description={`${title}: подбор, проверка документов и сделка под ключ с агентством Seventeen. ${TYPE_COPY[type]}`}>
   <div class="wrap">

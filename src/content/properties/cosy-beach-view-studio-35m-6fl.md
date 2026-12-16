@@ -3,6 +3,7 @@ title: "Студия, 35 м² — Cosy Beach View"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
+mapQuery: "12.9189285,100.860382"
 summary: "Студия площадью 35 м² на 6-м этаже в Cosy Beach View, Пратамнак. Вид: море. Полностью меблирована."
 priceTHB: 2220000
 bedrooms: "Студия"

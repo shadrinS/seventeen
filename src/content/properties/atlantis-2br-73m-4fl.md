@@ -3,6 +3,7 @@ title: "2 спальни, 73 м² — Atlantis"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Atlantis Condo Resort, Jomtien, Pattaya"
 summary: "Квартира, 2 спальни площадью 73 м² на 4-м этаже в Atlantis, Джомтьен. Вид: город. Полностью меблирована."
 priceTHB: 4590000
 bedrooms: "2 спальни"

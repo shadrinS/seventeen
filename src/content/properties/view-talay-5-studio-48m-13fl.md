@@ -3,6 +3,7 @@ title: "Студия, 48 м² — View Talay 5"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "View Talay Residence 5, Jomtien, Pattaya"
 summary: "Студия площадью 48 м² на 13-м этаже в View Talay 5, Джомтьен. Вид: море/город. Полностью меблирована."
 priceTHB: 2810000
 bedrooms: "Студия"

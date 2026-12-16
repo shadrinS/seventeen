@@ -6,9 +6,9 @@ import Steps from '../components/Steps.astro';
 import ContactBlock from '../components/ContactBlock.astro';
 import PropertyGrid from '../components/PropertyGrid.astro';
 import { SITE, CITIES } from '../config';
-import { getProperties, getGuides, formatDate } from '../lib/content';
+import { getListings, getGuides, formatDate } from '../lib/content';
 
-const all = await getProperties();
+const all = await getListings();
 const withPhotos = all.filter((p) => p.data.images.length > 0 && !p.data.draft);
 const featured = (all.some((p) => p.data.featured && !p.data.draft) ? all.filter((p) => p.data.featured && !p.data.draft) : withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')).length >= 3 ? withPhotos.filter((p) => /мор/i.test(p.data.view ?? '')) : withPhotos.length ? withPhotos : all).slice(0, 3);
 const guides = (await getGuides()).slice(0, 3);

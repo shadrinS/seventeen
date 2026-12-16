@@ -3,6 +3,7 @@ title: "1 спальня, 33 м² — Siam Oriental Elegance 1"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Пратамнак"
+mapQuery: "12.9137795,100.8615524"
 summary: "Квартира, 1 спальня площадью 33 м² на 4-м этаже в Siam Oriental Elegance 1, Пратамнак. Вид: город. Полностью меблирована."
 priceTHB: 2060000
 bedrooms: "1 спальня"

@@ -9,6 +9,11 @@ export async function getProperties() {
   return recommend(all.sort((a, b) => a.data.title.localeCompare(b.data.title, 'ru')));
 }
 
+/** Объявления для каталогов: без квартир внутри проектов (они показываются на странице проекта). */
+export async function getListings() {
+  return (await getProperties()).filter((p) => !p.data.project);
+}
+
 const POPULAR = ['Пратамнак', 'Вонгамат', 'Джомтьен'];
 /** Комплексы, которые Степан попросил не показывать вверху списка. */
 const LOWER = ['Copacabana Coral Reef', 'Grand Solaire'];

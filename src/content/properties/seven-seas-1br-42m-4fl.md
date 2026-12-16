@@ -3,6 +3,7 @@ title: "1 спальня, 42 м² — Seven Seas"
 city: pattaya
 type: vtorichnyy-rynok
 district: "Джомтьен"
+mapQuery: "Seven Seas Condo Resort Jomtien, Pattaya"
 summary: "Квартира, 1 спальня площадью 42 м² на 4-м этаже в Seven Seas, Джомтьен. Вид: бассейн."
 priceTHB: 2760000
 bedrooms: "1 спальня"
