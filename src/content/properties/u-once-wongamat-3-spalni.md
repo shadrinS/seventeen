@@ -1,0 +1,62 @@
+---
+title: "3 спальни, 123,5–171,7 м² — Once Wongamat"
+city: "pattaya"
+type: "novostroyki"
+district: "Вонгамат"
+summary: "3 спальни в проекте Once Wongamat, 123,5–171,7 м², от 34 041 000 ฿ до 60 753 000 ฿."
+priceFromTHB: 34041000
+bedrooms: "3 спальни"
+areaSqm: "123,5–171,7 м²"
+developer: "Honour Thailand"
+ownership: "Фрихолд (иностранная квота)"
+project: "once-wongamat"
+mapQuery: "Once Wongamat, Pattaya"
+images:
+  - src: "pattaya/novostroyki/once-wongamat/16.webp"
+    alt: "Once Wongamat — гостиная-столовая 3BR"
+  - src: "pattaya/novostroyki/once-wongamat/01.webp"
+    alt: "Once Wongamat — башня комплекса"
+  - src: "pattaya/novostroyki/once-wongamat/02.webp"
+    alt: "Once Wongamat — инфинити-бассейн с видом на Паттайский залив"
+  - src: "pattaya/novostroyki/once-wongamat/03.webp"
+    alt: "Once Wongamat — башня и залив вечером"
+  - src: "pattaya/novostroyki/once-wongamat/04.webp"
+    alt: "Once Wongamat — лобби"
+  - src: "pattaya/novostroyki/once-wongamat/05.webp"
+    alt: "Once Wongamat — гостиная 2BR с видом на залив"
+  - src: "pattaya/novostroyki/once-wongamat/06.webp"
+    alt: "Once Wongamat — бассейн на крыше с видом на море"
+  - src: "pattaya/novostroyki/once-wongamat/07.webp"
+    alt: "Once Wongamat — бассейн с водной горкой"
+  - src: "pattaya/novostroyki/once-wongamat/08.webp"
+    alt: "Once Wongamat — комплекс ночью"
+  - src: "pattaya/novostroyki/once-wongamat/09.webp"
+    alt: "Once Wongamat — фитнес-зал"
+  - src: "pattaya/novostroyki/once-wongamat/10.webp"
+    alt: "Once Wongamat — гольф-симулятор"
+  - src: "pattaya/novostroyki/once-wongamat/11.webp"
+    alt: "Once Wongamat — игровая комната"
+  - src: "pattaya/novostroyki/once-wongamat/12.webp"
+    alt: "Once Wongamat — детская комната"
+  - src: "pattaya/novostroyki/once-wongamat/13.webp"
+    alt: "Once Wongamat — кинозал"
+  - src: "pattaya/novostroyki/once-wongamat/14.webp"
+    alt: "Once Wongamat — ко-ливинг лаунж"
+  - src: "pattaya/novostroyki/once-wongamat/15.webp"
+    alt: "Once Wongamat — зал для йоги с видом на море"
+  - src: "pattaya/novostroyki/once-wongamat/17.webp"
+    alt: "Once Wongamat — гостиная-столовая в угловой 2BR"
+  - src: "pattaya/novostroyki/once-wongamat/18.webp"
+    alt: "Once Wongamat — угловая квартира 1BR"
+  - src: "pattaya/novostroyki/once-wongamat/19.webp"
+    alt: "Once Wongamat — спальня 1BR с верандой и видом на море"
+  - src: "pattaya/novostroyki/once-wongamat/20.webp"
+    alt: "Once Wongamat — спальня 2BR"
+updated: 2026-12-16
+---
+
+Квартира «3 спальни» площадью 123,5–171,7 м² в проекте [Once Wongamat](/objects/once-wongamat/). Цена от 34 041 000 ฿ до 60 753 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+
+Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/once-wongamat/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
+
+Цены застройщика на 08.11.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.
