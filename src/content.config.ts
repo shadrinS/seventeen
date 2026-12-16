@@ -22,6 +22,7 @@ const properties = defineCollection({
     priceNote: z.string().optional(), // например "по запросу"
     completion: z.string().optional(), // срок сдачи: "IV кв. 2027" или "Сдан"
     developer: z.string().optional(),
+    mapQuery: z.string().optional(), // запрос для Google Карт, если название комплекса не находится
     units: z.string().optional(), // "студии, 1–2 спальни"
     areaSqm: z.string().optional(), // "24–68 м²"
     toBeach: z.string().optional(), // "600 м до пляжа"

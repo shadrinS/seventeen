@@ -19,6 +19,10 @@ const c = CITIES[p.city];
 const t = PROPERTY_TYPES[p.type];
 const site = Astro.site!.href.replace(/\/$/, '');
 const url = `${site}/objects/${property.id}/`;
+const complex = p.title.split(' — ')[1] ?? p.title;
+const mapQuery = p.mapQuery ?? `${complex}, ${p.city === 'bangkok' ? 'Bangkok' : 'Pattaya'}, Thailand`;
+const mapLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`;
+const mapEmbed = `https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed`;
 const images = p.images.map((i) => ({ ...i, url: mediaUrl(i.src) })).filter((i) => i.url);
 
 const facts = [
@@ -113,6 +117,12 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
         <p class="muted facts__note">Пришлём планировки, актуальные цены и покажем объект по видео.</p>
       </aside>
     </div>
+    <section class="section location" aria-label="Расположение">
+      <h2 class="h2">Расположение</h2>
+      <p class="muted">{complex}, {p.district}, {c.name}</p>
+      <iframe class="location__map" src={mapEmbed} title={`${complex} на карте`} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a href={mapLink} class="btn btn--ghost location__btn" target="_blank" rel="noopener">Открыть в Google Картах</a>
+    </section>
     {images.length > 5 && (
       <section class="section more-photos gallery--desktop" aria-label="Все фотографии">
         <h2 class="h2">Все фото ({images.length})</h2>
@@ -156,6 +166,11 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
     .gallery:has(> :nth-child(3)) :global(.gallery__main) { grid-column: 1; grid-row: span 2; }
     .gallery:has(> :nth-child(3)) { grid-template-columns: 2fr 1fr 1fr; }
   }
+  .location { display: flex; flex-direction: column; gap: 16px; }
+  .location p { margin: 0; }
+  .location__map { width: 100%; height: 380px; border: 0; border-radius: var(--radius); background: var(--surface); }
+  .location__btn { align-self: flex-start; }
+  @media (max-width: 720px) { .location__map { height: 280px; } }
   .more-photos { display: flex; flex-direction: column; gap: 24px; }
   .more-photos__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
   .layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 48px; align-items: start; }
