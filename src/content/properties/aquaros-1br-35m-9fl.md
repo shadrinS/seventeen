@@ -32,7 +32,6 @@ images:
   - { src: "pattaya/resale/aquaros-1br-35m-9fl/17.webp", alt: "1 спальня, 35 м² — Aquaros — фото 17" }
   - { src: "pattaya/resale/aquaros-1br-35m-9fl/18.webp", alt: "1 спальня, 35 м² — Aquaros — фото 18" }
   - { src: "pattaya/resale/aquaros-1br-35m-9fl/19.webp", alt: "1 спальня, 35 м² — Aquaros — фото 19" }
-  - { src: "pattaya/resale/aquaros-1br-35m-9fl/20.webp", alt: "1 спальня, 35 м² — Aquaros — фото 20" }
-  - { src: "pattaya/resale/aquaros-1br-35m-9fl/21.webp", alt: "1 спальня, 35 м² — Aquaros — фото 21" }
+  - { src: "pattaya/resale/aquaros-1br-35m-9fl/21.webp", alt: "1 спальня, 35 м² — Aquaros — фото 20" }
 updated: 2026-11-04
 ---

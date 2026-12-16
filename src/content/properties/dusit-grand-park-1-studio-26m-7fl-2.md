@@ -22,6 +22,5 @@ images:
   - { src: "pattaya/resale/dusit-grand-park-1-studio-26m-7fl-2/07.webp", alt: "Студия, 26 м² — Dusit Grand Park 1 — фото 8" }
   - { src: "pattaya/resale/dusit-grand-park-1-studio-26m-7fl-2/08.webp", alt: "Студия, 26 м² — Dusit Grand Park 1 — фото 9" }
   - { src: "pattaya/resale/dusit-grand-park-1-studio-26m-7fl-2/10.webp", alt: "Студия, 26 м² — Dusit Grand Park 1 — фото 10" }
-  - { src: "pattaya/resale/dusit-grand-park-1-studio-26m-7fl-2/11.webp", alt: "Студия, 26 м² — Dusit Grand Park 1 — фото 11" }
 updated: 2026-11-02
 ---

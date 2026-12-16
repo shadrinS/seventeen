@@ -22,7 +22,6 @@ images:
   - { src: "pattaya/resale/espana-condo-1br-35m-3fl/06.webp", alt: "1 спальня, 35 м² — Espana Condo — фото 7" }
   - { src: "pattaya/resale/espana-condo-1br-35m-3fl/07.webp", alt: "1 спальня, 35 м² — Espana Condo — фото 8" }
   - { src: "pattaya/resale/espana-condo-1br-35m-3fl/08.webp", alt: "1 спальня, 35 м² — Espana Condo — фото 9" }
-  - { src: "pattaya/resale/espana-condo-1br-35m-3fl/09.webp", alt: "1 спальня, 35 м² — Espana Condo — фото 10" }
-  - { src: "pattaya/resale/espana-condo-1br-35m-3fl/10.webp", alt: "1 спальня, 35 м² — Espana Condo — фото 11" }
+  - { src: "pattaya/resale/espana-condo-1br-35m-3fl/10.webp", alt: "1 спальня, 35 м² — Espana Condo — фото 10" }
 updated: 2026-11-04
 ---

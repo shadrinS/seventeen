@@ -39,12 +39,11 @@ images:
   - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/24.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 24" }
   - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/25.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 25" }
   - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/26.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 26" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/27.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 27" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/28.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 28" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/29.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 29" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/30.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 30" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/31.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 31" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/32.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 32" }
-  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/33.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 33" }
+  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/28.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 27" }
+  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/29.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 28" }
+  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/30.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 29" }
+  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/31.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 30" }
+  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/32.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 31" }
+  - { src: "pattaya/resale/once-womgamat-1br-34m-10fl/33.webp", alt: "1 спальня, 34 м² — Once Womgamat — фото 32" }
 updated: 2026-11-04
 ---

@@ -29,6 +29,5 @@ images:
   - { src: "pattaya/resale/dusit-grand-park-1-1br-35m-8fl-2/15.webp", alt: "1 спальня, 35 м² — Dusit Grand Park 1 — фото 15" }
   - { src: "pattaya/resale/dusit-grand-park-1-1br-35m-8fl-2/16.webp", alt: "1 спальня, 35 м² — Dusit Grand Park 1 — фото 16" }
   - { src: "pattaya/resale/dusit-grand-park-1-1br-35m-8fl-2/17.webp", alt: "1 спальня, 35 м² — Dusit Grand Park 1 — фото 17" }
-  - { src: "pattaya/resale/dusit-grand-park-1-1br-35m-8fl-2/18.webp", alt: "1 спальня, 35 м² — Dusit Grand Park 1 — фото 18" }
 updated: 2026-11-02
 ---

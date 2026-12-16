@@ -19,8 +19,7 @@ images:
   - { src: "pattaya/resale/embassy-1br-33m-7fl-2/04.webp", alt: "1 спальня, 33 м² — Embassy — фото 4" }
   - { src: "pattaya/resale/embassy-1br-33m-7fl-2/05.webp", alt: "1 спальня, 33 м² — Embassy — фото 5" }
   - { src: "pattaya/resale/embassy-1br-33m-7fl-2/06.webp", alt: "1 спальня, 33 м² — Embassy — фото 6" }
-  - { src: "pattaya/resale/embassy-1br-33m-7fl-2/07.webp", alt: "1 спальня, 33 м² — Embassy — фото 7" }
-  - { src: "pattaya/resale/embassy-1br-33m-7fl-2/08.webp", alt: "1 спальня, 33 м² — Embassy — фото 8" }
-  - { src: "pattaya/resale/embassy-1br-33m-7fl-2/09.webp", alt: "1 спальня, 33 м² — Embassy — фото 9" }
+  - { src: "pattaya/resale/embassy-1br-33m-7fl-2/08.webp", alt: "1 спальня, 33 м² — Embassy — фото 7" }
+  - { src: "pattaya/resale/embassy-1br-33m-7fl-2/09.webp", alt: "1 спальня, 33 м² — Embassy — фото 8" }
 updated: 2026-11-04
 ---

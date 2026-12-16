@@ -12,19 +12,19 @@ furnishing: "Полностью меблирована"
 fees: "Пополам с продавцом"
 featured: true
 images:
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/29.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 1" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/01.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 2" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/02.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 3" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/03.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 4" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/04.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 5" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/05.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 6" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/06.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 7" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/07.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 8" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/08.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 9" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/09.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 10" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/10.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 11" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/11.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 12" }
-  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/12.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 13" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/12.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 1" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/29.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 2" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/01.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 3" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/02.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 4" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/03.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 5" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/04.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 6" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/05.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 7" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/06.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 8" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/07.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 9" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/08.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 10" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/09.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 11" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/10.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 12" }
+  - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/11.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 13" }
   - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/13.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 14" }
   - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/14.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 15" }
   - { src: "pattaya/resale/baan-dusit-pattaya-view-3br-150m/15.webp", alt: "Вилла 150 м² — Baan Dusit Pattaya View — фото 16" }

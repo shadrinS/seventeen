@@ -26,6 +26,5 @@ images:
   - { src: "pattaya/resale/seven-seas-1br-38m-8fl-2/12.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 12" }
   - { src: "pattaya/resale/seven-seas-1br-38m-8fl-2/13.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 13" }
   - { src: "pattaya/resale/seven-seas-1br-38m-8fl-2/14.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 14" }
-  - { src: "pattaya/resale/seven-seas-1br-38m-8fl-2/15.webp", alt: "1 спальня, 38 м² — Seven Seas — фото 15" }
 updated: 2026-11-02
 ---
