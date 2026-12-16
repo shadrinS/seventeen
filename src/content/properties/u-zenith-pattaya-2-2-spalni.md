@@ -1,0 +1,60 @@
+---
+title: "2 спальни, 46–75 м² — Zenith Pattaya 2"
+city: "pattaya"
+type: "novostroyki"
+district: "Джомтьен"
+summary: "2 спальни в проекте Zenith Pattaya 2, 46–75 м², от 5 980 000 ฿ до 12 750 000 ฿."
+priceFromTHB: 5980000
+bedrooms: "2 спальни"
+areaSqm: "46–75 м²"
+developer: "SLR Development"
+ownership: "Фрихолд (иностранная квота)"
+project: "zenith-pattaya-2"
+mapQuery: "12.91046,100.87373"
+images:
+  - src: "pattaya/novostroyki/zenith-pattaya-2/05.webp"
+    alt: "Zenith Pattaya 2 — гостиная 2BR с выходом к бассейну"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/15.webp"
+    alt: "Zenith Pattaya 2 — кухня и столовая"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/18.webp"
+    alt: "Zenith Pattaya 2 — терраса с выходом к бассейну"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/19.webp"
+    alt: "Zenith Pattaya 2 — ванная комната"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/01.webp"
+    alt: "Zenith Pattaya 2 — корпуса и бассейны комплекса"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/02.webp"
+    alt: "Zenith Pattaya 2 — главный корпус и въезд"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/03.webp"
+    alt: "Zenith Pattaya 2 — лагуна-бассейн"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/04.webp"
+    alt: "Zenith Pattaya 2 — лобби"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/06.webp"
+    alt: "Zenith Pattaya 2 — комплекс с высоты"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/07.webp"
+    alt: "Zenith Pattaya 2 — бассейны вечером"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/08.webp"
+    alt: "Zenith Pattaya 2 — онсэн на крыше"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/09.webp"
+    alt: "Zenith Pattaya 2 — лаунж-зона"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/10.webp"
+    alt: "Zenith Pattaya 2 — фитнес-зал"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/11.webp"
+    alt: "Zenith Pattaya 2 — коворкинг"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/12.webp"
+    alt: "Zenith Pattaya 2 — терраса на крыше"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/13.webp"
+    alt: "Zenith Pattaya 2 — гостиная 1BR pool access"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/14.webp"
+    alt: "Zenith Pattaya 2 — спальня 1BR pool access"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/16.webp"
+    alt: "Zenith Pattaya 2 — спальня 3BR"
+  - src: "pattaya/novostroyki/zenith-pattaya-2/17.webp"
+    alt: "Zenith Pattaya 2 — гостиная 3BR"
+updated: 2026-12-16
+---
+
+Квартира «2 спальни» площадью 46–75 м² в проекте [Zenith Pattaya 2](/objects/zenith-pattaya-2/). Цена от 5 980 000 ฿ до 12 750 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+
+Инфраструктура, условия оплаты и расходы на содержание описаны на [странице проекта](/objects/zenith-pattaya-2/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
+
+Цены застройщика на 27.10.2026. Наличие и цену конкретной квартиры подтверждаем перед бронированием.

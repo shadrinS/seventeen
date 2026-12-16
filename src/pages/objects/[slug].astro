@@ -20,6 +20,7 @@ export async function getStaticPaths() {
   }));
 }
 const { property, parent, units } = Astro.props as { property: Property; parent?: Property; units: Property[] };
+const unitsTitle = property.data.type === 'doma-i-villy' ? 'Виллы в проекте' : 'Квартиры в проекте';
 const p = property.data;
 const { Content } = await render(property);
 const hasText = Boolean(property.body?.trim()) || p.features.length > 0;
@@ -127,8 +128,8 @@ const waHref = CONTACTS.whatsapp ? `${CONTACTS.whatsapp}?text=${waText}` : '/kon
       </aside>
     </div>
     {units.length > 0 && (
-      <section class="section units" aria-label="Квартиры в проекте">
-        <h2 class="h2">Квартиры в проекте</h2>
+      <section class="section units" aria-label={unitsTitle}>
+        <h2 class="h2">{unitsTitle}</h2>
         <PropertyGrid items={units} />
       </section>
     )}
