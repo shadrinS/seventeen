@@ -9,6 +9,7 @@ completion: "II кв. 2029"
 mapQuery: "Celine Wongamat, Pattaya"
 units: "1 спальня, 2 спальни"
 areaSqm: "40–82,9 м²"
+unitCount: "126"
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "Инфинити-бассейн на крыше"

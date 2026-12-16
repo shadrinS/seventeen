@@ -9,6 +9,7 @@ developer: "La Sagesse Developments"
 mapQuery: "Layan Bangsare Beach"
 units: "3 спальни"
 areaSqm: "272–348 м²"
+unitCount: "23"
 ownership: "Лизхолд или суперфиций"
 features:
   - "Рядом с морем"

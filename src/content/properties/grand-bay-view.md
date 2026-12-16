@@ -10,6 +10,7 @@ developer: "Avenue Boutique"
 mapQuery: "12.92554,100.88196"
 units: "студии, 1 спальня, 2 спальни, 3 спальни, 4 спальни, пентхаусы"
 areaSqm: "23–227 м²"
+unitCount: "1 114"
 furnishing: "Отделка, встроенная кухня и шкафы"
 ownership: "Фрихолд (иностранная квота)"
 features:

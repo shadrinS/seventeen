@@ -8,6 +8,7 @@ priceFromTHB: 19280000
 developer: "Thaihe Global Group"
 mapQuery: "Glory Village Pattaya"
 units: "3 спальни, 4 спальни"
+unitCount: "151"
 features:
   - "Парк у озера около 10 000 м²"
   - "Клуб, ресторан, торговая улица"

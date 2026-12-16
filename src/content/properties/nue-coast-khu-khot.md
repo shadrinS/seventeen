@@ -10,6 +10,7 @@ completion: "III кв. 2027"
 developer: "Noble Development"
 units: "студии, 1–2 спальни"
 areaSqm: "23–48 м²"
+unitCount: "692"
 furnishing: "С мебелью"
 ownership: "Фрихолд"
 features:

@@ -10,6 +10,7 @@ developer: "AssetWise"
 mapQuery: "12.88797,100.88212"
 units: "1 спальня, 2 спальни, 3 спальни"
 areaSqm: "34,7–173,8 м²"
+unitCount: "606"
 toBeach: "около 500 м до пляжа"
 ownership: "Фрихолд (иностранная квота)"
 features:

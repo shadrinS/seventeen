@@ -9,6 +9,7 @@ completion: "Сдан"
 developer: "Noble Development"
 units: "студии, 1 спальня"
 areaSqm: "23–40 м²"
+unitCount: "1 250"
 furnishing: "С мебелью"
 ownership: "Фрихолд"
 features:

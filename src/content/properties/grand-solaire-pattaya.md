@@ -9,6 +9,7 @@ developer: "SLR Development"
 mapQuery: "Grand Solaire Pattaya, Thappraya"
 units: "1 спальня, 2 спальни"
 areaSqm: "29–148 м²"
+unitCount: "около 2 326"
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "67 этажей"

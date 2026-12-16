@@ -9,6 +9,7 @@ completion: "II–III кв. 2030"
 developer: "Noble Development"
 units: "1–4 спальни"
 areaSqm: "31–132 м²"
+unitCount: "358"
 furnishing: "Полная отделка"
 ownership: "Фрихолд"
 features:

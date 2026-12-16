@@ -10,6 +10,7 @@ developer: "SLR Development"
 mapQuery: "12.92026,100.87759"
 units: "студии, 1 спальня, 2 спальни"
 areaSqm: "22,5–112 м²"
+unitCount: "1 750"
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "SkyPool 360° на 44-м этаже"

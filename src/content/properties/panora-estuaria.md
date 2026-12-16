@@ -10,6 +10,7 @@ developer: "MIDA Asset"
 mapQuery: "The Panora Estuaria, Pattaya"
 units: "1 спальня, 2 спальни, 3 спальни"
 areaSqm: "46,9–165,1 м²"
+unitCount: "264"
 toBeach: "первая линия"
 ownership: "Фрихолд (иностранная квота)"
 features:

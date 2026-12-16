@@ -9,6 +9,7 @@ completion: "Сдан"
 developer: "Noble Development"
 units: "1–2 спальни, пентхаусы"
 areaSqm: "47–161 м²"
+unitCount: "451"
 furnishing: "Отделка, встроенная кухня и шкафы"
 ownership: "Фрихолд"
 features:

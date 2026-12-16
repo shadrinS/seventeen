@@ -9,6 +9,7 @@ completion: "III кв. 2028"
 mapQuery: "LEVEL Pratumnak, Pattaya"
 units: "студии, 1 спальня, 2 спальни"
 areaSqm: "27,8–74,1 м²"
+unitCount: "139"
 furnishing: "Полная отделка"
 ownership: "Фрихолд (иностранная квота)"
 features:

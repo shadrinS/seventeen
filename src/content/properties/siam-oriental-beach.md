@@ -10,6 +10,7 @@ developer: "Siam Oriental"
 mapQuery: "12.91054,100.86167"
 units: "студии, 1 спальня"
 areaSqm: "24,6–39,2 м²"
+unitCount: "175"
 toBeach: "около 400 м до пляжа"
 ownership: "Фрихолд (иностранная квота)"
 features:

@@ -9,6 +9,7 @@ developer: "SLR Development"
 mapQuery: "12.90798,100.87329"
 units: "1 спальня, 2 спальни"
 areaSqm: "30–130 м²"
+unitCount: "547"
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "Три корпуса по 7 этажей"

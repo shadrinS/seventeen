@@ -9,6 +9,7 @@ developer: "Avenue Boutique"
 mapQuery: "Avenue Boutique Condominium, Pattaya"
 units: "студии, 1 спальня, 2 спальни"
 areaSqm: "25,6–84,5 м²"
+unitCount: "около 276"
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "Два корпуса по 8 этажей"

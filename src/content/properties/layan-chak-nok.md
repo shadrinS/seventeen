@@ -8,6 +8,7 @@ priceFromTHB: 10490000
 developer: "La Sagesse Developments"
 mapQuery: "Layan Chak Nok, Pattaya"
 units: "3 спальни, 4 спальни"
+unitCount: "20"
 ownership: "Лизхолд или суперфиций"
 features:
   - "Частный бассейн и сад"

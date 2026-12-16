@@ -9,6 +9,7 @@ completion: "I кв. 2029"
 developer: "Noble Development"
 units: "1–3 спальни"
 areaSqm: "26–101 м²"
+unitCount: "3 107"
 furnishing: "С мебелью"
 ownership: "Фрихолд"
 features:

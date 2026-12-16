@@ -10,6 +10,7 @@ developer: "Sisaran Group"
 mapQuery: "Eco Resort Bang Saray"
 units: "студии, 1 спальня, 2 спальни, пентхаусы"
 areaSqm: "25,3–123,6 м²"
+unitCount: "234"
 toBeach: "около 560 м до пляжа"
 ownership: "Фрихолд (иностранная квота)"
 features:

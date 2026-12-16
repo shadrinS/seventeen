@@ -9,6 +9,7 @@ developer: "Grand Paradise Villa"
 mapQuery: "The Prospect Pattaya"
 units: "3 спальни, 4 спальни"
 areaSqm: "307–469 м²"
+unitCount: "80"
 furnishing: "С мебелью"
 features:
   - "Охрана 24/7 и двойной КПП"
