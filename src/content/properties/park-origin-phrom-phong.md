@@ -16,16 +16,6 @@ features:
   - "Готовый дом"
   - "Квартиры с мебелью"
 images:
-  - src: "bangkok/novostroyki/park-origin-phrom-phong/01.webp"
-    alt: "Park Origin Phrom Phong — гостиная"
-  - src: "bangkok/novostroyki/park-origin-phrom-phong/02.webp"
-    alt: "Park Origin Phrom Phong — гостиная"
-  - src: "bangkok/novostroyki/park-origin-phrom-phong/03.webp"
-    alt: "Park Origin Phrom Phong — гостиная"
-  - src: "bangkok/novostroyki/park-origin-phrom-phong/04.webp"
-    alt: "Park Origin Phrom Phong — гостиная дуплекса"
-  - src: "bangkok/novostroyki/park-origin-phrom-phong/05.webp"
-    alt: "Park Origin Phrom Phong — кухня-столовая"
   - src: "bangkok/novostroyki/park-origin-phrom-phong/06.webp"
     alt: "Park Origin Phrom Phong — фасад ночью"
   - src: "bangkok/novostroyki/park-origin-phrom-phong/07.webp"
@@ -46,6 +36,16 @@ images:
     alt: "Park Origin Phrom Phong — лобби-лаунж"
   - src: "bangkok/novostroyki/park-origin-phrom-phong/15.webp"
     alt: "Park Origin Phrom Phong — фитнес"
+  - src: "bangkok/novostroyki/park-origin-phrom-phong/01.webp"
+    alt: "Park Origin Phrom Phong — гостиная"
+  - src: "bangkok/novostroyki/park-origin-phrom-phong/02.webp"
+    alt: "Park Origin Phrom Phong — гостиная"
+  - src: "bangkok/novostroyki/park-origin-phrom-phong/03.webp"
+    alt: "Park Origin Phrom Phong — гостиная"
+  - src: "bangkok/novostroyki/park-origin-phrom-phong/04.webp"
+    alt: "Park Origin Phrom Phong — гостиная дуплекса"
+  - src: "bangkok/novostroyki/park-origin-phrom-phong/05.webp"
+    alt: "Park Origin Phrom Phong — кухня-столовая"
 updated: 2026-12-16
 ---
 
