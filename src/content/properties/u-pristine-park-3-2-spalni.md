@@ -14,7 +14,7 @@ project: "pristine-park-3"
 mapQuery: "Pristine Park 3, Pattaya"
 images:
   - src: "pattaya/novostroyki/pristine-park-3/12.webp"
-    alt: "Pristine Park 3 — гостиная в шоу-руме 2BR 65,5 м²"
+    alt: "Pristine Park 3 — гостиная в шоу-руме 2BR 66 м²"
   - src: "pattaya/novostroyki/pristine-park-3/14.webp"
     alt: "Pristine Park 3 — спальня в шоу-руме 2BR"
   - src: "pattaya/novostroyki/pristine-park-3/13.webp"

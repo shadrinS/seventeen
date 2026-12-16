@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 77–90,6 м² — Lucean Bay Jomtien"
+title: "2 спальни, 77–91 м² — Lucean Bay Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "2 спальни в проекте Lucean Bay Jomtien, 77–90,6 м², от 11 595 000 ฿ до 21 372 160 ฿."
+summary: "2 спальни в проекте Lucean Bay Jomtien, 77–91 м², от 11 595 000 ฿ до 21 372 160 ฿."
 priceFromTHB: 11595000
 bedrooms: "2 спальни"
-areaSqm: "77–90,6 м²"
+areaSqm: "77–91 м²"
 completion: "IV кв. 2031"
 ownership: "Фрихолд (иностранная квота)"
 project: "lucean-bay-jomtien"
@@ -55,7 +55,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 77–90,6 м² в проекте [Lucean Bay Jomtien](/objects/lucean-bay-jomtien/). Цена от 11 595 000 ฿ до 21 372 160 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 77–91 м² в проекте [Lucean Bay Jomtien](/objects/lucean-bay-jomtien/). Цена от 11 595 000 ฿ до 21 372 160 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2031.
 

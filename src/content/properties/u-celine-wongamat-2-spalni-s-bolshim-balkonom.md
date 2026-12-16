@@ -1,12 +1,12 @@
 ---
-title: "2 спальни с большим балконом, 82,9 м² — Celine Wongamat"
+title: "2 спальни с большим балконом, 83 м² — Celine Wongamat"
 city: "pattaya"
 type: "novostroyki"
 district: "Вонгамат"
-summary: "2 спальни с большим балконом в проекте Celine Wongamat, 82,9 м², от 10 411 000 ฿ до 12 630 000 ฿."
+summary: "2 спальни с большим балконом в проекте Celine Wongamat, 83 м², от 10 411 000 ฿ до 12 630 000 ฿."
 priceFromTHB: 10411000
 bedrooms: "2 спальни"
-areaSqm: "82,9 м²"
+areaSqm: "83 м²"
 completion: "II кв. 2029"
 ownership: "Фрихолд (иностранная квота)"
 project: "celine-wongamat"
@@ -55,7 +55,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни с большим балконом» площадью 82,9 м² в проекте [Celine Wongamat](/objects/celine-wongamat/). Цена от 10 411 000 ฿ до 12 630 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни с большим балконом» площадью 83 м² в проекте [Celine Wongamat](/objects/celine-wongamat/). Цена от 10 411 000 ฿ до 12 630 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: II кв. 2029.
 

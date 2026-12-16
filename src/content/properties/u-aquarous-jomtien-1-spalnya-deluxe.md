@@ -1,12 +1,12 @@
 ---
-title: "1 спальня Deluxe, 43,8–61,3 м² — Aquarous Jomtien"
+title: "1 спальня Deluxe, 44–61 м² — Aquarous Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "1 спальня Deluxe в проекте Aquarous Jomtien, 43,8–61,3 м², от 6 890 000 ฿ до 14 390 000 ฿."
+summary: "1 спальня Deluxe в проекте Aquarous Jomtien, 44–61 м², от 6 890 000 ฿ до 14 390 000 ฿."
 priceFromTHB: 6890000
 bedrooms: "1 спальня"
-areaSqm: "43,8–61,3 м²"
+areaSqm: "44–61 м²"
 completion: "IV кв. 2027"
 developer: "AssetWise"
 ownership: "Фрихолд (иностранная квота)"
@@ -60,7 +60,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня Deluxe» площадью 43,8–61,3 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена от 6 890 000 ฿ до 14 390 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня Deluxe» площадью 44–61 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена от 6 890 000 ฿ до 14 390 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2027.
 

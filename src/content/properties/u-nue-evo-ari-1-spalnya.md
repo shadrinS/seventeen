@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 30,1–30,9 м² — Nue Evo Ari"
+title: "1 спальня, 30–31 м² — Nue Evo Ari"
 city: bangkok
 type: novostroyki
 district: "Ари"
-summary: "1 спальня в проекте Nue Evo Ari, 30,1–30,9 м², от 5 527 000 ฿ до 6 146 000 ฿."
+summary: "1 спальня в проекте Nue Evo Ari, 30–31 м², от 5 527 000 ฿ до 6 146 000 ฿."
 priceFromTHB: 5527000
 bedrooms: "1 спальня"
-areaSqm: "30,1–30,9 м²"
+areaSqm: "30–31 м²"
 furnishing: "Полная отделка"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 30,1–30,9 м² в проекте [Nue Evo Ari](/objects/nue-evo-ari/). Цена от 5 527 000 ฿ до 6 146 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 30–31 м² в проекте [Nue Evo Ari](/objects/nue-evo-ari/). Цена от 5 527 000 ฿ до 6 146 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Дом уже сдан.
 

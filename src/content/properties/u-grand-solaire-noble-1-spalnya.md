@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 34–43,5 м² — Grand Solaire Noble"
+title: "1 спальня, 34–44 м² — Grand Solaire Noble"
 city: "pattaya"
 type: "novostroyki"
 district: "Южная Паттайя"
-summary: "1 спальня в проекте Grand Solaire Noble, 34–43,5 м², от 6 870 000 ฿ до 9 530 000 ฿."
+summary: "1 спальня в проекте Grand Solaire Noble, 34–44 м², от 6 870 000 ฿ до 9 530 000 ฿."
 priceFromTHB: 6870000
 bedrooms: "1 спальня"
-areaSqm: "34–43,5 м²"
+areaSqm: "34–44 м²"
 completion: "IV кв. 2028"
 developer: "SLR Development"
 ownership: "Фрихолд (иностранная квота)"
@@ -16,11 +16,11 @@ images:
   - src: "pattaya/novostroyki/grand-solaire-noble/10.webp"
     alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 34 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/13.webp"
-    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/12.webp"
     alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 34 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/14.webp"
-    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/11.webp"
     alt: "Grand Solaire Noble — кухня в шоу-руме 1BR 34 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/19.webp"
@@ -50,11 +50,11 @@ images:
   - src: "pattaya/novostroyki/grand-solaire-noble/17.webp"
     alt: "Grand Solaire Noble — спальня в шоу-руме 2BR 94 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/18.webp"
-    alt: "Grand Solaire Noble — шоу-рум студии 22,5 м²"
+    alt: "Grand Solaire Noble — шоу-рум студии 23 м²"
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 34–43,5 м² в проекте [Grand Solaire Noble](/objects/grand-solaire-noble/). Цена от 6 870 000 ฿ до 9 530 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 34–44 м² в проекте [Grand Solaire Noble](/objects/grand-solaire-noble/). Цена от 6 870 000 ฿ до 9 530 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2028.
 

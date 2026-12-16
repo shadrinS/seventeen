@@ -1,12 +1,12 @@
 ---
-title: "3 спальни, 146,4 м² — Copacabana Coral Reef"
+title: "3 спальни, 146 м² — Copacabana Coral Reef"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "3 спальни в проекте Copacabana Coral Reef, 146,4 м², от 27 393 343 ฿ до 31 956 485 ฿."
+summary: "3 спальни в проекте Copacabana Coral Reef, 146 м², от 27 393 343 ฿ до 31 956 485 ฿."
 priceFromTHB: 27393343
 bedrooms: "3 спальни"
-areaSqm: "146,4 м²"
+areaSqm: "146 м²"
 completion: "III кв. 2027"
 developer: "Copacabana Group"
 ownership: "Фрихолд (иностранная квота)"
@@ -14,7 +14,7 @@ project: "copacabana-coral-reef"
 mapQuery: "Copacabana Coral Reef, Pattaya"
 images:
   - src: "pattaya/novostroyki/copacabana-coral-reef/05.webp"
-    alt: "Copacabana Coral Reef — гостиная в квартире 71,5 м² с личным бассейном"
+    alt: "Copacabana Coral Reef — гостиная в квартире 72 м² с личным бассейном"
   - src: "pattaya/novostroyki/copacabana-coral-reef/01.webp"
     alt: "Copacabana Coral Reef — комплекс на закате"
   - src: "pattaya/novostroyki/copacabana-coral-reef/02.webp"
@@ -40,19 +40,19 @@ images:
   - src: "pattaya/novostroyki/copacabana-coral-reef/13.webp"
     alt: "Copacabana Coral Reef — гостиная 1BR 38 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/14.webp"
-    alt: "Copacabana Coral Reef — гостиная 2BR 64,9 м²"
+    alt: "Copacabana Coral Reef — гостиная 2BR 65 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/15.webp"
-    alt: "Copacabana Coral Reef — спальня 2BR 67,6 м²"
+    alt: "Copacabana Coral Reef — спальня 2BR 68 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/16.webp"
-    alt: "Copacabana Coral Reef — кухня-столовая 71,5 м²"
+    alt: "Copacabana Coral Reef — кухня-столовая 72 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/17.webp"
-    alt: "Copacabana Coral Reef — спальня 2BR 64,9 м²"
+    alt: "Copacabana Coral Reef — спальня 2BR 65 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/18.webp"
     alt: "Copacabana Coral Reef — ванная комната 1BR 38 м²"
 updated: 2026-12-16
 ---
 
-Квартира «3 спальни» площадью 146,4 м² в проекте [Copacabana Coral Reef](/objects/copacabana-coral-reef/). Цена от 27 393 343 ฿ до 31 956 485 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «3 спальни» площадью 146 м² в проекте [Copacabana Coral Reef](/objects/copacabana-coral-reef/). Цена от 27 393 343 ฿ до 31 956 485 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: III кв. 2027.
 

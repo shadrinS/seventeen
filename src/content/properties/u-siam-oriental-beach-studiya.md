@@ -1,12 +1,12 @@
 ---
-title: "Студия, 24,6 м² — Siam Oriental Beach"
+title: "Студия, 25 м² — Siam Oriental Beach"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "Студия в проекте Siam Oriental Beach, 24,6 м², 2 821 500 ฿."
+summary: "Студия в проекте Siam Oriental Beach, 25 м², 2 821 500 ฿."
 priceFromTHB: 2821500
 bedrooms: "Студия"
-areaSqm: "24,6 м²"
+areaSqm: "25 м²"
 completion: "I кв. 2029"
 developer: "Siam Oriental"
 ownership: "Фрихолд (иностранная квота)"
@@ -40,7 +40,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 24,6 м² в проекте [Siam Oriental Beach](/objects/siam-oriental-beach/). Цена 2 821 500 ฿.
+Квартира «студия» площадью 25 м² в проекте [Siam Oriental Beach](/objects/siam-oriental-beach/). Цена 2 821 500 ฿.
 
 Сдача: I кв. 2029.
 

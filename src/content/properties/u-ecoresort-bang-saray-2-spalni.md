@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 43,4–68,7 м² — Ecoresort Bang Saray"
+title: "2 спальни, 43–69 м² — Ecoresort Bang Saray"
 city: "pattaya"
 type: "novostroyki"
 district: "Банг Сарай"
-summary: "2 спальни в проекте Ecoresort Bang Saray, 43,4–68,7 м², от 6 399 000 ฿ до 9 799 000 ฿."
+summary: "2 спальни в проекте Ecoresort Bang Saray, 43–69 м², от 6 399 000 ฿ до 9 799 000 ฿."
 priceFromTHB: 6399000
 bedrooms: "2 спальни"
-areaSqm: "43,4–68,7 м²"
+areaSqm: "43–69 м²"
 completion: "Сдан"
 developer: "Sisaran Group"
 ownership: "Фрихолд (иностранная квота)"
@@ -52,7 +52,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 43,4–68,7 м² в проекте [Ecoresort Bang Saray](/objects/ecoresort-bang-saray/). Цена от 6 399 000 ฿ до 9 799 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 43–69 м² в проекте [Ecoresort Bang Saray](/objects/ecoresort-bang-saray/). Цена от 6 399 000 ฿ до 9 799 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Дом уже сдан.
 

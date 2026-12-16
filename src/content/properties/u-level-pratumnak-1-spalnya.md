@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 41,6–49,2 м² — Level Pratumnak"
+title: "1 спальня, 42–49 м² — Level Pratumnak"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "1 спальня в проекте Level Pratumnak, 41,6–49,2 м², от 4 450 000 ฿ до 5 390 000 ฿."
+summary: "1 спальня в проекте Level Pratumnak, 42–49 м², от 4 450 000 ฿ до 5 390 000 ฿."
 priceFromTHB: 4450000
 bedrooms: "1 спальня"
-areaSqm: "41,6–49,2 м²"
+areaSqm: "42–49 м²"
 furnishing: "Полная отделка"
 completion: "III кв. 2028"
 ownership: "Фрихолд (иностранная квота)"
@@ -50,7 +50,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 41,6–49,2 м² в проекте [Level Pratumnak](/objects/level-pratumnak/). Цена от 4 450 000 ฿ до 5 390 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 42–49 м² в проекте [Level Pratumnak](/objects/level-pratumnak/). Цена от 4 450 000 ฿ до 5 390 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Сдача: III кв. 2028.
 

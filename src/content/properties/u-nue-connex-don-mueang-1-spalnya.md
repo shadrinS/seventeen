@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 24,8 м² — Nue Connex Condo Don Mueang"
+title: "1 спальня, 25 м² — Nue Connex Condo Don Mueang"
 city: bangkok
 type: novostroyki
 district: "Дон Муанг"
-summary: "1 спальня в проекте Nue Connex Condo Don Mueang, 24,8 м², от 1 279 000 ฿."
+summary: "1 спальня в проекте Nue Connex Condo Don Mueang, 25 м², от 1 279 000 ฿."
 priceFromTHB: 1279000
 bedrooms: "1 спальня"
-areaSqm: "24,8 м²"
+areaSqm: "25 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 24,8 м² в проекте [Nue Connex Condo Don Mueang](/objects/nue-connex-don-mueang/). Цена от 1 279 000 ฿.
+Квартира «1 спальня» площадью 25 м² в проекте [Nue Connex Condo Don Mueang](/objects/nue-connex-don-mueang/). Цена от 1 279 000 ฿.
 
 С мебелью. Дом уже сдан.
 

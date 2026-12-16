@@ -1,12 +1,12 @@
 ---
-title: "Студия, 22,9–23 м² — Noble Create"
+title: "Студия, 23 м² — Noble Create"
 city: bangkok
 type: novostroyki
 district: "Раминдра / Эккамай–Раминдра"
-summary: "Студия в проекте Noble Create, 22,9–23 м², от 2 912 000 ฿ до 3 215 000 ฿."
+summary: "Студия в проекте Noble Create, 23 м², от 2 912 000 ฿ до 3 215 000 ฿."
 priceFromTHB: 2912000
 bedrooms: "Студия"
-areaSqm: "22,9–23 м²"
+areaSqm: "23 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 22,9–23 м² в проекте [Noble Create](/objects/noble-create/). Цена от 2 912 000 ฿ до 3 215 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «студия» площадью 23 м² в проекте [Noble Create](/objects/noble-create/). Цена от 2 912 000 ฿ до 3 215 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 

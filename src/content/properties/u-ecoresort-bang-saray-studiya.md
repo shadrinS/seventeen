@@ -1,12 +1,12 @@
 ---
-title: "Студия, 25,3–25,8 м² — Ecoresort Bang Saray"
+title: "Студия, 25–26 м² — Ecoresort Bang Saray"
 city: "pattaya"
 type: "novostroyki"
 district: "Банг Сарай"
-summary: "Студия в проекте Ecoresort Bang Saray, 25,3–25,8 м², от 2 999 000 ฿ до 3 299 000 ฿."
+summary: "Студия в проекте Ecoresort Bang Saray, 25–26 м², от 2 999 000 ฿ до 3 299 000 ฿."
 priceFromTHB: 2999000
 bedrooms: "Студия"
-areaSqm: "25,3–25,8 м²"
+areaSqm: "25–26 м²"
 completion: "Сдан"
 developer: "Sisaran Group"
 ownership: "Фрихолд (иностранная квота)"
@@ -52,7 +52,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 25,3–25,8 м² в проекте [Ecoresort Bang Saray](/objects/ecoresort-bang-saray/). Цена от 2 999 000 ฿ до 3 299 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «студия» площадью 25–26 м² в проекте [Ecoresort Bang Saray](/objects/ecoresort-bang-saray/). Цена от 2 999 000 ฿ до 3 299 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Дом уже сдан.
 

@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 34,6–56,9 м² — Avenue Boutique"
+title: "1 спальня, 35–57 м² — Avenue Boutique"
 city: "pattaya"
 type: "novostroyki"
 district: "Центр"
-summary: "1 спальня в проекте Avenue Boutique, 34,6–56,9 м², от 4 154 189 ฿."
+summary: "1 спальня в проекте Avenue Boutique, 35–57 м², от 4 154 189 ฿."
 priceFromTHB: 4154189
 bedrooms: "1 спальня"
-areaSqm: "34,6–56,9 м²"
+areaSqm: "35–57 м²"
 developer: "Avenue Boutique"
 ownership: "Фрихолд (иностранная квота)"
 project: "avenue-boutique"
@@ -49,7 +49,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 34,6–56,9 м² в проекте [Avenue Boutique](/objects/avenue-boutique/). Цена от 4 154 189 ฿.
+Квартира «1 спальня» площадью 35–57 м² в проекте [Avenue Boutique](/objects/avenue-boutique/). Цена от 4 154 189 ฿.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/avenue-boutique/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 

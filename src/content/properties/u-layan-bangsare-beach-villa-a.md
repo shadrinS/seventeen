@@ -7,7 +7,7 @@ summary: "Вилла A, 3 спальни в проекте Layan Bangsare Beach,
 priceFromTHB: 10970000
 bedrooms: "3 спальни"
 areaSqm: "272–312 м²"
-landSqm: "232–256,7 м²"
+landSqm: "232–257 м²"
 developer: "La Sagesse Developments"
 ownership: "Лизхолд или суперфиций"
 project: "layan-bangsare-beach"

@@ -9,7 +9,7 @@ completion: "III кв. 2027"
 developer: "Copacabana Group"
 mapQuery: "Copacabana Coral Reef, Pattaya"
 units: "1 спальня, 2 спальни, 3 спальни"
-areaSqm: "34,3–146,4 м²"
+areaSqm: "34–146 м²"
 ownership: "Фрихолд (иностранная квота)"
 features:
   - "Бассейн на крыше"
@@ -25,7 +25,7 @@ images:
   - src: "pattaya/novostroyki/copacabana-coral-reef/04.webp"
     alt: "Copacabana Coral Reef — лобби"
   - src: "pattaya/novostroyki/copacabana-coral-reef/05.webp"
-    alt: "Copacabana Coral Reef — гостиная в квартире 71,5 м² с личным бассейном"
+    alt: "Copacabana Coral Reef — гостиная в квартире 72 м² с личным бассейном"
   - src: "pattaya/novostroyki/copacabana-coral-reef/06.webp"
     alt: "Copacabana Coral Reef — бассейн с шезлонгами"
   - src: "pattaya/novostroyki/copacabana-coral-reef/07.webp"
@@ -43,13 +43,13 @@ images:
   - src: "pattaya/novostroyki/copacabana-coral-reef/13.webp"
     alt: "Copacabana Coral Reef — гостиная 1BR 38 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/14.webp"
-    alt: "Copacabana Coral Reef — гостиная 2BR 64,9 м²"
+    alt: "Copacabana Coral Reef — гостиная 2BR 65 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/15.webp"
-    alt: "Copacabana Coral Reef — спальня 2BR 67,6 м²"
+    alt: "Copacabana Coral Reef — спальня 2BR 68 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/16.webp"
-    alt: "Copacabana Coral Reef — кухня-столовая 71,5 м²"
+    alt: "Copacabana Coral Reef — кухня-столовая 72 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/17.webp"
-    alt: "Copacabana Coral Reef — спальня 2BR 64,9 м²"
+    alt: "Copacabana Coral Reef — спальня 2BR 65 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/18.webp"
     alt: "Copacabana Coral Reef — ванная комната 1BR 38 м²"
 updated: 2026-12-16
@@ -61,11 +61,11 @@ updated: 2026-12-16
 
 | Тип | Площадь | Цена |
 |---|---|---|
-| 1 спальня | 34,3–52,8 м² | от 5 380 184 до 9 522 374 ฿ |
-| 1 спальня с бассейном | 71,5–79,6 м² | от 13 144 346 до 15 234 434 ฿ |
-| 2 спальни | 63,4–87,7 м² | от 9 438 612 до 14 040 401 ฿ |
-| 2 спальни с бассейном | 110,2 м² | от 18 249 451 до 18 517 898 ฿ |
-| 3 спальни | 146,4 м² | от 27 393 343 до 31 956 485 ฿ |
+| 1 спальня | 34–53 м² | от 5 380 184 до 9 522 374 ฿ |
+| 1 спальня с бассейном | 72–80 м² | от 13 144 346 до 15 234 434 ฿ |
+| 2 спальни | 63–88 м² | от 9 438 612 до 14 040 401 ฿ |
+| 2 спальни с бассейном | 110 м² | от 18 249 451 до 18 517 898 ฿ |
+| 3 спальни | 146 м² | от 27 393 343 до 31 956 485 ฿ |
 
 **Условия рассрочки:**
 

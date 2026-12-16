@@ -1,13 +1,13 @@
 ---
-title: "2 спальни, 47,3–48,2 м² — Nue Coast Khu Khot Station"
+title: "2 спальни, 47–48 м² — Nue Coast Khu Khot Station"
 city: bangkok
 type: novostroyki
 district: "Ку Кот (север Бангкока)"
 mapQuery: "Nue Coast Khu Khot Station"
-summary: "2 спальни в проекте Nue Coast Khu Khot Station, 47,3–48,2 м², от 4 020 000 ฿ до 4 320 000 ฿."
+summary: "2 спальни в проекте Nue Coast Khu Khot Station, 47–48 м², от 4 020 000 ฿ до 4 320 000 ฿."
 priceFromTHB: 4020000
 bedrooms: "2 спальни"
-areaSqm: "47,3–48,2 м²"
+areaSqm: "47–48 м²"
 furnishing: "С мебелью"
 completion: "III кв. 2027"
 developer: "Noble Development"
@@ -55,7 +55,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 47,3–48,2 м² в проекте [Nue Coast Khu Khot Station](/objects/nue-coast-khu-khot/). Цена от 4 020 000 ฿ до 4 320 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 47–48 м² в проекте [Nue Coast Khu Khot Station](/objects/nue-coast-khu-khot/). Цена от 4 020 000 ฿ до 4 320 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Срок сдачи: III кв. 2027.
 

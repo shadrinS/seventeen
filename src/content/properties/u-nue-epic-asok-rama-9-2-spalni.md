@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 45,5–53,9 м² — Nue Epic Asok-Rama 9"
+title: "2 спальни, 46–54 м² — Nue Epic Asok-Rama 9"
 city: bangkok
 type: novostroyki
 district: "Рама 9 / Асок"
-summary: "2 спальни в проекте Nue Epic Asok-Rama 9, 45,5–53,9 м², от 7 418 000 ฿ до 8 060 000 ฿."
+summary: "2 спальни в проекте Nue Epic Asok-Rama 9, 46–54 м², от 7 418 000 ฿ до 8 060 000 ฿."
 priceFromTHB: 7418000
 bedrooms: "2 спальни"
-areaSqm: "45,5–53,9 м²"
+areaSqm: "46–54 м²"
 furnishing: "С мебелью"
 completion: "I кв. 2029"
 developer: "Noble Development"
@@ -58,7 +58,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 45,5–53,9 м² в проекте [Nue Epic Asok-Rama 9](/objects/nue-epic-asok-rama-9/). Цена от 7 418 000 ฿ до 8 060 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 46–54 м² в проекте [Nue Epic Asok-Rama 9](/objects/nue-epic-asok-rama-9/). Цена от 7 418 000 ฿ до 8 060 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Срок сдачи: I кв. 2029.
 

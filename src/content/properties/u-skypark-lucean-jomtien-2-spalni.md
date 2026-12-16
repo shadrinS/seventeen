@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 65,3–88,9 м² — Skypark Lucean Jomtien"
+title: "2 спальни, 65–89 м² — Skypark Lucean Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "2 спальни в проекте Skypark Lucean Jomtien, 65,3–88,9 м², от 12 090 676 ฿."
+summary: "2 спальни в проекте Skypark Lucean Jomtien, 65–89 м², от 12 090 676 ฿."
 priceFromTHB: 12090676
 bedrooms: "2 спальни"
-areaSqm: "65,3–88,9 м²"
+areaSqm: "65–89 м²"
 completion: "IV кв. 2028"
 ownership: "Фрихолд (иностранная квота)"
 project: "skypark-lucean-jomtien"
@@ -51,7 +51,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 65,3–88,9 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 12 090 676 ฿.
+Квартира «2 спальни» площадью 65–89 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 12 090 676 ฿.
 
 Сдача: IV кв. 2028.
 

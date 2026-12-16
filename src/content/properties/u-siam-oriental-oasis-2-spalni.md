@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 57,9–70,3 м² — Siam Oriental Oasis"
+title: "2 спальни, 58–70 м² — Siam Oriental Oasis"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "2 спальни в проекте Siam Oriental Oasis, 57,9–70,3 м², от 6 304 247 ฿ до 9 727 725 ฿."
+summary: "2 спальни в проекте Siam Oriental Oasis, 58–70 м², от 6 304 247 ฿ до 9 727 725 ฿."
 priceFromTHB: 6304247
 bedrooms: "2 спальни"
-areaSqm: "57,9–70,3 м²"
+areaSqm: "58–70 м²"
 developer: "Siam Oriental"
 ownership: "Фрихолд (иностранная квота)"
 project: "siam-oriental-oasis"
@@ -49,7 +49,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 57,9–70,3 м² в проекте [Siam Oriental Oasis](/objects/siam-oriental-oasis/). Цена от 6 304 247 ฿ до 9 727 725 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 58–70 м² в проекте [Siam Oriental Oasis](/objects/siam-oriental-oasis/). Цена от 6 304 247 ฿ до 9 727 725 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/siam-oriental-oasis/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 

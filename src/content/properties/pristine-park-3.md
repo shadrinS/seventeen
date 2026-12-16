@@ -38,7 +38,7 @@ images:
   - src: "pattaya/novostroyki/pristine-park-3/11.webp"
     alt: "Pristine Park 3 — детская комната"
   - src: "pattaya/novostroyki/pristine-park-3/12.webp"
-    alt: "Pristine Park 3 — гостиная в шоу-руме 2BR 65,5 м²"
+    alt: "Pristine Park 3 — гостиная в шоу-руме 2BR 66 м²"
   - src: "pattaya/novostroyki/pristine-park-3/13.webp"
     alt: "Pristine Park 3 — кухня в шоу-руме 2BR"
   - src: "pattaya/novostroyki/pristine-park-3/14.webp"

@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 31,4–39,9 м² — Noble Emmerse Phrom Phong"
+title: "1 спальня, 31–40 м² — Noble Emmerse Phrom Phong"
 city: bangkok
 type: novostroyki
 district: "Пхромпонг (Сукхумвит 30)"
-summary: "1 спальня в проекте Noble Emmerse Phrom Phong, 31,4–39,9 м², от 8 669 000 ฿ до 12 994 000 ฿."
+summary: "1 спальня в проекте Noble Emmerse Phrom Phong, 31–40 м², от 8 669 000 ฿ до 12 994 000 ฿."
 priceFromTHB: 8669000
 bedrooms: "1 спальня"
-areaSqm: "31,4–39,9 м²"
+areaSqm: "31–40 м²"
 furnishing: "Полная отделка"
 completion: "II–III кв. 2030"
 developer: "Noble Development"
@@ -56,7 +56,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 31,4–39,9 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 8 669 000 ฿ до 12 994 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 31–40 м² в проекте [Noble Emmerse Phrom Phong](/objects/noble-emmerse-phrom-phong/). Цена от 8 669 000 ฿ до 12 994 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Срок сдачи: II–III кв. 2030.
 

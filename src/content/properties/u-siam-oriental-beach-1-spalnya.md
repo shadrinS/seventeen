@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 28–39,2 м² — Siam Oriental Beach"
+title: "1 спальня, 28–39 м² — Siam Oriental Beach"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "1 спальня в проекте Siam Oriental Beach, 28–39,2 м², от 2 929 500 ฿ до 4 495 500 ฿."
+summary: "1 спальня в проекте Siam Oriental Beach, 28–39 м², от 2 929 500 ฿ до 4 495 500 ฿."
 priceFromTHB: 2929500
 bedrooms: "1 спальня"
-areaSqm: "28–39,2 м²"
+areaSqm: "28–39 м²"
 completion: "I кв. 2029"
 developer: "Siam Oriental"
 ownership: "Фрихолд (иностранная квота)"
@@ -40,7 +40,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 28–39,2 м² в проекте [Siam Oriental Beach](/objects/siam-oriental-beach/). Цена от 2 929 500 ฿ до 4 495 500 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 28–39 м² в проекте [Siam Oriental Beach](/objects/siam-oriental-beach/). Цена от 2 929 500 ฿ до 4 495 500 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: I кв. 2029.
 

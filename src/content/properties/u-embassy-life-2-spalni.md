@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 52–55,5 м² — Embassy Life"
+title: "2 спальни, 52–56 м² — Embassy Life"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "2 спальни в проекте Embassy Life, 52–55,5 м², от 8 690 000 ฿ до 9 890 000 ฿."
+summary: "2 спальни в проекте Embassy Life, 52–56 м², от 8 690 000 ฿ до 9 890 000 ฿."
 priceFromTHB: 8690000
 bedrooms: "2 спальни"
-areaSqm: "52–55,5 м²"
+areaSqm: "52–56 м²"
 furnishing: "С мебелью"
 developer: "The Embassy Development"
 ownership: "Фрихолд (иностранная квота)"
@@ -54,7 +54,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 52–55,5 м² в проекте [Embassy Life](/objects/embassy-life/). Цена от 8 690 000 ฿ до 9 890 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 52–56 м² в проекте [Embassy Life](/objects/embassy-life/). Цена от 8 690 000 ฿ до 9 890 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью.
 

@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 34,3–52,8 м² — Copacabana Coral Reef"
+title: "1 спальня, 34–53 м² — Copacabana Coral Reef"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "1 спальня в проекте Copacabana Coral Reef, 34,3–52,8 м², от 5 380 184 ฿ до 9 522 374 ฿."
+summary: "1 спальня в проекте Copacabana Coral Reef, 34–53 м², от 5 380 184 ฿ до 9 522 374 ฿."
 priceFromTHB: 5380184
 bedrooms: "1 спальня"
-areaSqm: "34,3–52,8 м²"
+areaSqm: "34–53 м²"
 completion: "III кв. 2027"
 developer: "Copacabana Group"
 ownership: "Фрихолд (иностранная квота)"
@@ -32,7 +32,7 @@ images:
   - src: "pattaya/novostroyki/copacabana-coral-reef/04.webp"
     alt: "Copacabana Coral Reef — лобби"
   - src: "pattaya/novostroyki/copacabana-coral-reef/05.webp"
-    alt: "Copacabana Coral Reef — гостиная в квартире 71,5 м² с личным бассейном"
+    alt: "Copacabana Coral Reef — гостиная в квартире 72 м² с личным бассейном"
   - src: "pattaya/novostroyki/copacabana-coral-reef/06.webp"
     alt: "Copacabana Coral Reef — бассейн с шезлонгами"
   - src: "pattaya/novostroyki/copacabana-coral-reef/07.webp"
@@ -42,17 +42,17 @@ images:
   - src: "pattaya/novostroyki/copacabana-coral-reef/09.webp"
     alt: "Copacabana Coral Reef — личный бассейн у квартиры"
   - src: "pattaya/novostroyki/copacabana-coral-reef/14.webp"
-    alt: "Copacabana Coral Reef — гостиная 2BR 64,9 м²"
+    alt: "Copacabana Coral Reef — гостиная 2BR 65 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/15.webp"
-    alt: "Copacabana Coral Reef — спальня 2BR 67,6 м²"
+    alt: "Copacabana Coral Reef — спальня 2BR 68 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/16.webp"
-    alt: "Copacabana Coral Reef — кухня-столовая 71,5 м²"
+    alt: "Copacabana Coral Reef — кухня-столовая 72 м²"
   - src: "pattaya/novostroyki/copacabana-coral-reef/17.webp"
-    alt: "Copacabana Coral Reef — спальня 2BR 64,9 м²"
+    alt: "Copacabana Coral Reef — спальня 2BR 65 м²"
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 34,3–52,8 м² в проекте [Copacabana Coral Reef](/objects/copacabana-coral-reef/). Цена от 5 380 184 ฿ до 9 522 374 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 34–53 м² в проекте [Copacabana Coral Reef](/objects/copacabana-coral-reef/). Цена от 5 380 184 ฿ до 9 522 374 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: III кв. 2027.
 

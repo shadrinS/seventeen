@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 94,7–117,6 м² — Panora Estuaria"
+title: "2 спальни, 95–118 м² — Panora Estuaria"
 city: "pattaya"
 type: "novostroyki"
 district: "На Джомтьен"
-summary: "2 спальни в проекте Panora Estuaria, 94,7–117,6 м², от 20 271 300 ฿ до 28 042 200 ฿."
+summary: "2 спальни в проекте Panora Estuaria, 95–118 м², от 20 271 300 ฿ до 28 042 200 ฿."
 priceFromTHB: 20271300
 bedrooms: "2 спальни"
-areaSqm: "94,7–117,6 м²"
+areaSqm: "95–118 м²"
 completion: "IV кв. 2026"
 developer: "MIDA Asset"
 ownership: "Фрихолд (иностранная квота)"
@@ -62,7 +62,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 94,7–117,6 м² в проекте [Panora Estuaria](/objects/panora-estuaria/). Цена от 20 271 300 ฿ до 28 042 200 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 95–118 м² в проекте [Panora Estuaria](/objects/panora-estuaria/). Цена от 20 271 300 ฿ до 28 042 200 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2026.
 

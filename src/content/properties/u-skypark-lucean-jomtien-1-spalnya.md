@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 39,1–47,5 м² — Skypark Lucean Jomtien"
+title: "1 спальня, 39–48 м² — Skypark Lucean Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "1 спальня в проекте Skypark Lucean Jomtien, 39,1–47,5 м², от 5 987 067 ฿."
+summary: "1 спальня в проекте Skypark Lucean Jomtien, 39–48 м², от 5 987 067 ฿."
 priceFromTHB: 5987067
 bedrooms: "1 спальня"
-areaSqm: "39,1–47,5 м²"
+areaSqm: "39–48 м²"
 completion: "IV кв. 2028"
 ownership: "Фрихолд (иностранная квота)"
 project: "skypark-lucean-jomtien"
@@ -51,7 +51,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 39,1–47,5 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 5 987 067 ฿.
+Квартира «1 спальня» площадью 39–48 м² в проекте [Skypark Lucean Jomtien](/objects/skypark-lucean-jomtien/). Цена от 5 987 067 ฿.
 
 Сдача: IV кв. 2028.
 

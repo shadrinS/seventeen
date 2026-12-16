@@ -1,12 +1,12 @@
 ---
-title: "Студия, 22,6–23,6 м² — Embassy Life"
+title: "Студия, 23–24 м² — Embassy Life"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "Студия в проекте Embassy Life, 22,6–23,6 м², 4 490 000 ฿."
+summary: "Студия в проекте Embassy Life, 23–24 м², 4 490 000 ฿."
 priceFromTHB: 4490000
 bedrooms: "Студия"
-areaSqm: "22,6–23,6 м²"
+areaSqm: "23–24 м²"
 furnishing: "С мебелью"
 developer: "The Embassy Development"
 ownership: "Фрихолд (иностранная квота)"
@@ -54,7 +54,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 22,6–23,6 м² в проекте [Embassy Life](/objects/embassy-life/). Цена 4 490 000 ฿.
+Квартира «студия» площадью 23–24 м² в проекте [Embassy Life](/objects/embassy-life/). Цена 4 490 000 ฿.
 
 С мебелью.
 

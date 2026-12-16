@@ -1,12 +1,12 @@
 ---
-title: "1 спальня с большим балконом, 41,4 м² — Celine Wongamat"
+title: "1 спальня с большим балконом, 41 м² — Celine Wongamat"
 city: "pattaya"
 type: "novostroyki"
 district: "Вонгамат"
-summary: "1 спальня с большим балконом в проекте Celine Wongamat, 41,4 м², от 5 377 000 ฿ до 5 547 000 ฿."
+summary: "1 спальня с большим балконом в проекте Celine Wongamat, 41 м², от 5 377 000 ฿ до 5 547 000 ฿."
 priceFromTHB: 5377000
 bedrooms: "1 спальня"
-areaSqm: "41,4 м²"
+areaSqm: "41 м²"
 completion: "II кв. 2029"
 ownership: "Фрихолд (иностранная квота)"
 project: "celine-wongamat"
@@ -55,7 +55,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня с большим балконом» площадью 41,4 м² в проекте [Celine Wongamat](/objects/celine-wongamat/). Цена от 5 377 000 ฿ до 5 547 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня с большим балконом» площадью 41 м² в проекте [Celine Wongamat](/objects/celine-wongamat/). Цена от 5 377 000 ฿ до 5 547 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: II кв. 2029.
 

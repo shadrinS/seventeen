@@ -1,12 +1,12 @@
 ---
-title: "Студия, 27,8–28 м² — Level Pratumnak"
+title: "Студия, 28 м² — Level Pratumnak"
 city: "pattaya"
 type: "novostroyki"
 district: "Пратамнак"
-summary: "Студия в проекте Level Pratumnak, 27,8–28 м², от 2 990 000 ฿ до 3 150 000 ฿."
+summary: "Студия в проекте Level Pratumnak, 28 м², от 2 990 000 ฿ до 3 150 000 ฿."
 priceFromTHB: 2990000
 bedrooms: "Студия"
-areaSqm: "27,8–28 м²"
+areaSqm: "28 м²"
 furnishing: "Полная отделка"
 completion: "III кв. 2028"
 ownership: "Фрихолд (иностранная квота)"
@@ -50,7 +50,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 27,8–28 м² в проекте [Level Pratumnak](/objects/level-pratumnak/). Цена от 2 990 000 ฿ до 3 150 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «студия» площадью 28 м² в проекте [Level Pratumnak](/objects/level-pratumnak/). Цена от 2 990 000 ฿ до 3 150 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Полная отделка. Сдача: III кв. 2028.
 

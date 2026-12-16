@@ -1,12 +1,12 @@
 ---
-title: "1 спальня Plus, 35,5–36 м² — Nue Epic Asok-Rama 9"
+title: "1 спальня Plus, 36 м² — Nue Epic Asok-Rama 9"
 city: bangkok
 type: novostroyki
 district: "Рама 9 / Асок"
-summary: "1 спальня Plus в проекте Nue Epic Asok-Rama 9, 35,5–36 м², от 5 807 000 ฿ до 6 130 000 ฿."
+summary: "1 спальня Plus в проекте Nue Epic Asok-Rama 9, 36 м², от 5 807 000 ฿ до 6 130 000 ฿."
 priceFromTHB: 5807000
 bedrooms: "1 спальня"
-areaSqm: "35,5–36 м²"
+areaSqm: "36 м²"
 furnishing: "С мебелью"
 completion: "I кв. 2029"
 developer: "Noble Development"
@@ -58,7 +58,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня Plus» площадью 35,5–36 м² в проекте [Nue Epic Asok-Rama 9](/objects/nue-epic-asok-rama-9/). Цена от 5 807 000 ฿ до 6 130 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня Plus» площадью 36 м² в проекте [Nue Epic Asok-Rama 9](/objects/nue-epic-asok-rama-9/). Цена от 5 807 000 ฿ до 6 130 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Срок сдачи: I кв. 2029.
 

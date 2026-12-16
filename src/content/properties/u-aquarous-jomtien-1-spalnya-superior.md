@@ -1,12 +1,12 @@
 ---
-title: "1 спальня Superior, 34,7–37,7 м² — Aquarous Jomtien"
+title: "1 спальня Superior, 35–38 м² — Aquarous Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "1 спальня Superior в проекте Aquarous Jomtien, 34,7–37,7 м², от 6 390 000 ฿ до 7 190 000 ฿."
+summary: "1 спальня Superior в проекте Aquarous Jomtien, 35–38 м², от 6 390 000 ฿ до 7 190 000 ฿."
 priceFromTHB: 6390000
 bedrooms: "1 спальня"
-areaSqm: "34,7–37,7 м²"
+areaSqm: "35–38 м²"
 completion: "IV кв. 2027"
 developer: "AssetWise"
 ownership: "Фрихолд (иностранная квота)"
@@ -60,7 +60,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня Superior» площадью 34,7–37,7 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена от 6 390 000 ฿ до 7 190 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня Superior» площадью 35–38 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена от 6 390 000 ฿ до 7 190 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2027.
 

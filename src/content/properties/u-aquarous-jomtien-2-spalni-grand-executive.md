@@ -1,12 +1,12 @@
 ---
-title: "2 спальни Grand Executive, 99,7–141,3 м² — Aquarous Jomtien"
+title: "2 спальни Grand Executive, 100–141 м² — Aquarous Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "2 спальни Grand Executive в проекте Aquarous Jomtien, 99,7–141,3 м², от 21 290 000 ฿ до 35 890 000 ฿."
+summary: "2 спальни Grand Executive в проекте Aquarous Jomtien, 100–141 м², от 21 290 000 ฿ до 35 890 000 ฿."
 priceFromTHB: 21290000
 bedrooms: "2 спальни"
-areaSqm: "99,7–141,3 м²"
+areaSqm: "100–141 м²"
 completion: "IV кв. 2027"
 developer: "AssetWise"
 ownership: "Фрихолд (иностранная квота)"
@@ -60,7 +60,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни Grand Executive» площадью 99,7–141,3 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена от 21 290 000 ฿ до 35 890 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни Grand Executive» площадью 100–141 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена от 21 290 000 ฿ до 35 890 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Сдача: IV кв. 2027.
 

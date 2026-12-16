@@ -1,12 +1,12 @@
 ---
-title: "2 спальни, 55,2–84,5 м² — Avenue Boutique"
+title: "2 спальни, 55–85 м² — Avenue Boutique"
 city: "pattaya"
 type: "novostroyki"
 district: "Центр"
-summary: "2 спальни в проекте Avenue Boutique, 55,2–84,5 м², от 7 605 185 ฿ до 12 837 578 ฿."
+summary: "2 спальни в проекте Avenue Boutique, 55–85 м², от 7 605 185 ฿ до 12 837 578 ฿."
 priceFromTHB: 7605185
 bedrooms: "2 спальни"
-areaSqm: "55,2–84,5 м²"
+areaSqm: "55–85 м²"
 developer: "Avenue Boutique"
 ownership: "Фрихолд (иностранная квота)"
 project: "avenue-boutique"
@@ -49,7 +49,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «2 спальни» площадью 55,2–84,5 м² в проекте [Avenue Boutique](/objects/avenue-boutique/). Цена от 7 605 185 ฿ до 12 837 578 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «2 спальни» площадью 55–85 м² в проекте [Avenue Boutique](/objects/avenue-boutique/). Цена от 7 605 185 ฿ до 12 837 578 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/avenue-boutique/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 

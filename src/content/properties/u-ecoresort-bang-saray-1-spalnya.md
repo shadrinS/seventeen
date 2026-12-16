@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 32–43,9 м² — Ecoresort Bang Saray"
+title: "1 спальня, 32–44 м² — Ecoresort Bang Saray"
 city: "pattaya"
 type: "novostroyki"
 district: "Банг Сарай"
-summary: "1 спальня в проекте Ecoresort Bang Saray, 32–43,9 м², от 3 999 000 ฿ до 5 899 000 ฿."
+summary: "1 спальня в проекте Ecoresort Bang Saray, 32–44 м², от 3 999 000 ฿ до 5 899 000 ฿."
 priceFromTHB: 3999000
 bedrooms: "1 спальня"
-areaSqm: "32–43,9 м²"
+areaSqm: "32–44 м²"
 completion: "Сдан"
 developer: "Sisaran Group"
 ownership: "Фрихолд (иностранная квота)"
@@ -52,7 +52,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «1 спальня» площадью 32–43,9 м² в проекте [Ecoresort Bang Saray](/objects/ecoresort-bang-saray/). Цена от 3 999 000 ฿ до 5 899 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 32–44 м² в проекте [Ecoresort Bang Saray](/objects/ecoresort-bang-saray/). Цена от 3 999 000 ฿ до 5 899 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Дом уже сдан.
 

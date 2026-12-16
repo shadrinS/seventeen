@@ -1,12 +1,12 @@
 ---
-title: "3 спальни Premier Suite, 173,8 м² — Aquarous Jomtien"
+title: "3 спальни Premier Suite, 174 м² — Aquarous Jomtien"
 city: "pattaya"
 type: "novostroyki"
 district: "Джомтьен"
-summary: "3 спальни Premier Suite в проекте Aquarous Jomtien, 173,8 м², 43 990 000 ฿."
+summary: "3 спальни Premier Suite в проекте Aquarous Jomtien, 174 м², 43 990 000 ฿."
 priceFromTHB: 43990000
 bedrooms: "3 спальни"
-areaSqm: "173,8 м²"
+areaSqm: "174 м²"
 completion: "IV кв. 2027"
 developer: "AssetWise"
 ownership: "Фрихолд (иностранная квота)"
@@ -60,7 +60,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «3 спальни Premier Suite» площадью 173,8 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена 43 990 000 ฿.
+Квартира «3 спальни Premier Suite» площадью 174 м² в проекте [Aquarous Jomtien](/objects/aquarous-jomtien/). Цена 43 990 000 ฿.
 
 Сдача: IV кв. 2027.
 

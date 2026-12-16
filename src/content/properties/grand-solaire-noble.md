@@ -9,7 +9,7 @@ completion: "IV кв. 2028"
 developer: "SLR Development"
 mapQuery: "12.92026,100.87759"
 units: "студии, 1 спальня, 2 спальни"
-areaSqm: "22,5–112 м²"
+areaSqm: "23–112 м²"
 unitCount: "1 750"
 ownership: "Фрихолд (иностранная квота)"
 features:
@@ -42,9 +42,9 @@ images:
   - src: "pattaya/novostroyki/grand-solaire-noble/12.webp"
     alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 34 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/13.webp"
-    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — гостиная в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/14.webp"
-    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 43,5 м²"
+    alt: "Grand Solaire Noble — спальня в шоу-руме 1BR 44 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/15.webp"
     alt: "Grand Solaire Noble — гостиная в шоу-руме 2BR 94 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/16.webp"
@@ -52,7 +52,7 @@ images:
   - src: "pattaya/novostroyki/grand-solaire-noble/17.webp"
     alt: "Grand Solaire Noble — спальня в шоу-руме 2BR 94 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/18.webp"
-    alt: "Grand Solaire Noble — шоу-рум студии 22,5 м²"
+    alt: "Grand Solaire Noble — шоу-рум студии 23 м²"
   - src: "pattaya/novostroyki/grand-solaire-noble/19.webp"
     alt: "Grand Solaire Noble — ванная в шоу-руме 1BR"
 updated: 2026-12-16
@@ -64,8 +64,8 @@ updated: 2026-12-16
 
 | Тип | Площадь | Цена |
 |---|---|---|
-| Студия | 22,5 м² | от 4 250 000 до 4 480 000 ฿ |
-| 1 спальня | 34–43,5 м² | от 6 870 000 до 9 530 000 ฿ |
+| Студия | 23 м² | от 4 250 000 до 4 480 000 ฿ |
+| 1 спальня | 34–44 м² | от 6 870 000 до 9 530 000 ฿ |
 | 2 спальни | 60–112 м² | от 11 940 000 до 23 400 000 ฿ |
 
 **Условия рассрочки:**

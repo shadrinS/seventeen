@@ -1,12 +1,12 @@
 ---
-title: "Студия, 25,6 м² — Avenue Boutique"
+title: "Студия, 26 м² — Avenue Boutique"
 city: "pattaya"
 type: "novostroyki"
 district: "Центр"
-summary: "Студия в проекте Avenue Boutique, 25,6 м², от 3 727 488 ฿."
+summary: "Студия в проекте Avenue Boutique, 26 м², от 3 727 488 ฿."
 priceFromTHB: 3727488
 bedrooms: "Студия"
-areaSqm: "25,6 м²"
+areaSqm: "26 м²"
 developer: "Avenue Boutique"
 ownership: "Фрихолд (иностранная квота)"
 project: "avenue-boutique"
@@ -49,7 +49,7 @@ images:
 updated: 2026-12-16
 ---
 
-Квартира «студия» площадью 25,6 м² в проекте [Avenue Boutique](/objects/avenue-boutique/). Цена от 3 727 488 ฿.
+Квартира «студия» площадью 26 м² в проекте [Avenue Boutique](/objects/avenue-boutique/). Цена от 3 727 488 ฿.
 
 Инфраструктура, условия рассрочки и расходы на содержание описаны на [странице проекта](/objects/avenue-boutique/). Подберём конкретную квартиру под ваш бюджет и пришлём её планировку.
 
