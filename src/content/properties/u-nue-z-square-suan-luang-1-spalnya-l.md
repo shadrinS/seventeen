@@ -3,7 +3,7 @@ title: "1 спальня L, 31 м² — Nue Z-Square Suan Luang"
 city: bangkok
 type: novostroyki
 district: "Суан Луанг / Рама 9"
-summary: "1 спальня L в проекте Nue Z-Square Suan Luang, 31 м², от 1 820 000 ฿ до 1 977 000 ฿."
+summary: "1 спальня L в проекте Nue Z-Square Suan Luang, 31 м², от 1 820 000 ฿ до 1 849 000 ฿."
 priceFromTHB: 1820000
 bedrooms: "1 спальня"
 areaSqm: "31 м²"
@@ -53,10 +53,10 @@ images:
     alt: "Nue Z-Square Suan Luang — коворкинг"
   - src: "bangkok/novostroyki/nue-z-square-suan-luang/20.webp"
     alt: "Nue Z-Square Suan Luang — фитнес"
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
-Квартира «1 спальня L» площадью 31 м² в проекте [Nue Z-Square Suan Luang](/objects/nue-z-square-suan-luang/). Цена от 1 820 000 ฿ до 1 977 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня L» площадью 31 м² в проекте [Nue Z-Square Suan Luang](/objects/nue-z-square-suan-luang/). Цена от 1 820 000 ฿ до 1 849 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 
