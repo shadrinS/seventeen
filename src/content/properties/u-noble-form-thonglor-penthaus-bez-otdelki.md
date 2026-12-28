@@ -1,11 +1,11 @@
 ---
-title: "Пентхаус без отделки, 152–161 м² — Noble Form Thonglor"
+title: "Пентхаус без отделки, 152 м² — Noble Form Thonglor"
 city: bangkok
 type: novostroyki
 district: "Тонглор (Сукхумвит 55)"
-summary: "Пентхаус без отделки в проекте Noble Form Thonglor, 152–161 м², от 45 414 000 ฿ до 48 075 000 ฿."
-priceFromTHB: 45414000
-areaSqm: "152–161 м²"
+summary: "Пентхаус без отделки в проекте Noble Form Thonglor, 152 м², от 36 129 000 ฿ до 44 772 000 ฿."
+priceFromTHB: 36129000
+areaSqm: "152 м²"
 furnishing: "Отделка, встроенная кухня и шкафы"
 completion: "Сдан"
 developer: "Noble Development"
@@ -52,10 +52,10 @@ images:
     alt: "Noble Form Thonglor — бар"
   - src: "bangkok/novostroyki/noble-form-thonglor/20.webp"
     alt: "Noble Form Thonglor — библиотека"
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
-Квартира «пентхаус без отделки» площадью 152–161 м² в проекте [Noble Form Thonglor](/objects/noble-form-thonglor/). Цена от 45 414 000 ฿ до 48 075 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «пентхаус без отделки» площадью 152 м² в проекте [Noble Form Thonglor](/objects/noble-form-thonglor/). Цена от 36 129 000 ฿ до 44 772 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 Отделка, встроенная кухня и шкафы. Дом уже сдан.
 

@@ -3,8 +3,8 @@ title: "Студия, 22–23 м² — Nue Riverest Ratburana"
 city: bangkok
 type: novostroyki
 district: "Ратбурана (река Чао Прайя)"
-summary: "Студия в проекте Nue Riverest Ratburana, 22–23 м², от 1 820 000 ฿ до 2 430 000 ฿."
-priceFromTHB: 1820000
+summary: "Студия в проекте Nue Riverest Ratburana, 22–23 м², от 2 300 000 ฿ до 2 430 000 ฿."
+priceFromTHB: 2300000
 bedrooms: "Студия"
 areaSqm: "22–23 м²"
 furnishing: "С мебелью"
@@ -53,10 +53,10 @@ images:
     alt: "Nue Riverest Ratburana — скай-бар"
   - src: "bangkok/novostroyki/nue-riverest-ratburana/20.webp"
     alt: "Nue Riverest Ratburana — фитнес"
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
-Квартира «студия» площадью 22–23 м² в проекте [Nue Riverest Ratburana](/objects/nue-riverest-ratburana/). Цена от 1 820 000 ฿ до 2 430 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «студия» площадью 22–23 м² в проекте [Nue Riverest Ratburana](/objects/nue-riverest-ratburana/). Цена от 2 300 000 ฿ до 2 430 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 

@@ -1,12 +1,12 @@
 ---
-title: "1 спальня, 26–32 м² — Nue Riverest Ratburana"
+title: "1 спальня, 25–32 м² — Nue Riverest Ratburana"
 city: bangkok
 type: novostroyki
 district: "Ратбурана (река Чао Прайя)"
-summary: "1 спальня в проекте Nue Riverest Ratburana, 26–32 м², от 2 540 000 ฿ до 3 900 000 ฿."
-priceFromTHB: 2540000
+summary: "1 спальня в проекте Nue Riverest Ratburana, 25–32 м², от 2 460 000 ฿ до 3 790 000 ฿."
+priceFromTHB: 2460000
 bedrooms: "1 спальня"
-areaSqm: "26–32 м²"
+areaSqm: "25–32 м²"
 furnishing: "С мебелью"
 completion: "Сдан"
 developer: "Noble Development"
@@ -53,10 +53,10 @@ images:
     alt: "Nue Riverest Ratburana — скай-бар"
   - src: "bangkok/novostroyki/nue-riverest-ratburana/20.webp"
     alt: "Nue Riverest Ratburana — фитнес"
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
-Квартира «1 спальня» площадью 26–32 м² в проекте [Nue Riverest Ratburana](/objects/nue-riverest-ratburana/). Цена от 2 540 000 ฿ до 3 900 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
+Квартира «1 спальня» площадью 25–32 м² в проекте [Nue Riverest Ratburana](/objects/nue-riverest-ratburana/). Цена от 2 460 000 ฿ до 3 790 000 ฿. Цена зависит от этажа, вида и расположения квартиры.
 
 С мебелью. Дом уже сдан.
 

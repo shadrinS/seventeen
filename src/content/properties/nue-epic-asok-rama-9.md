@@ -8,7 +8,7 @@ priceFromTHB: 4066000
 completion: "I кв. 2029"
 developer: "Noble Development"
 units: "1–3 спальни"
-areaSqm: "26–101 м²"
+areaSqm: "27–101 м²"
 unitCount: "3 107"
 furnishing: "С мебелью"
 ownership: "Фрихолд"
@@ -60,7 +60,7 @@ images:
     alt: "Nue Epic Asok-Rama 9 — спальня"
   - src: "bangkok/novostroyki/nue-epic-asok-rama-9/12.webp"
     alt: "Nue Epic Asok-Rama 9 — спальня"
-updated: 2026-12-16
+updated: 2026-12-28
 ---
 
 Четыре башни высотой до 47 этажей на участке 15 рай в новом деловом центре Бангкока. Рядом метро, Central Rama 9 и офисные кварталы, поэтому квартиры здесь хорошо подходят для сдачи в аренду. Один из корпусов разрешает жить с питомцами.
